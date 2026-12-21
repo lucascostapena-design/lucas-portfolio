@@ -31,7 +31,7 @@ img{display:block;max-width:100%;height:auto}
 /* header */
 .head{padding:clamp(56px,8vw,112px) 0 48px}
 .kind{font-size:14px;color:var(--soft);margin-bottom:24px}
-h1{font-size:clamp(2.4rem,5.4vw,4.75rem);font-weight:500;line-height:1;letter-spacing:-.045em;max-width:15ch}
+h1{font-size:clamp(2.4rem,5.4vw,4.75rem);font-weight:500;line-height:1;letter-spacing:-.045em;max-width:19ch}
 .intro{max-width:640px;margin-top:28px;font-size:18px;color:var(--soft)}
 .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
 .facts dt{color:var(--soft)}
@@ -77,9 +77,9 @@ h3 .g{color:var(--gh)}
 .learn{font-size:clamp(1.6rem,3vw,2.5rem);font-weight:500;line-height:1.15;letter-spacing:-.035em;max-width:24ch}
 .learn .g{color:var(--gh)}
 
-.end{margin-top:clamp(96px,12vw,160px);border-top:1px solid var(--line);padding:28px 0 56px;display:grid;grid-template-columns:1fr auto;gap:24px;font-size:14px}
-.end .note{color:var(--soft)}
-.end .links{display:flex;gap:24px;font-weight:500}
+.close{margin-top:clamp(96px,12vw,160px);border-top:1px solid var(--line);padding:28px 0 56px;display:grid;grid-template-columns:1fr auto;gap:24px;font-size:14px}
+.close .note{color:var(--soft)}
+.close .links{display:flex;gap:24px;font-weight:500}
 
 a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 
@@ -93,7 +93,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
   .dec figure{grid-column:1}
   .pair{grid-template-columns:1fr}
   .result li{grid-template-columns:1fr;gap:4px}
-  .end{grid-template-columns:1fr}
+  .close{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -244,7 +244,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
     </div>
   </section>
 
-  <footer class="wrap end" id="contact">
+  <footer class="wrap close" id="contact">
     <p class="note">More screens, the documentation and the backlog are in a full walkthrough, in an interview.</p>
     <div class="links"><a class="plus" href="mailto:lucascostapena@gmail.com">Write to me</a><a class="plus" href="https://www.linkedin.com/in/lucascostapena/" target="_blank" rel="noopener">LinkedIn</a><a class="plus" href="./#work">All work</a></div>
   </footer>
