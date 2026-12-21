@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
 <title>Services Portal — Lucas Costa Pena</title>
-<meta name="description" content="Case study: one front door to a regional government’s public services. Lead Product Designer with Product Owner responsibilities, from the tender to launch.">
+<meta name="description" content="Case study: one front door to a regional government’s public services. Lead Product Designer with Product Owner responsibilities, from requirements to launch.">
 <meta property="og:title" content="Services Portal — Lucas Costa Pena">
-<meta property="og:description" content="From a 130-page tender to a validated platform for 50+ public bodies.">
+<meta property="og:description" content="From 130 pages of requirements to a validated platform for 50+ public entities.">
 <link rel="icon" href="favicon.ico">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -108,6 +108,18 @@ h3 .g{color:var(--gh)}
 .learn{font-size:clamp(1.6rem,3vw,2.5rem);font-weight:500;line-height:1.15;letter-spacing:-.035em;max-width:24ch}
 .learn .g{color:var(--gh)}
 
+
+.next{margin-top:clamp(72px,9vw,120px);border-top:1px solid var(--line);padding-top:32px}
+.next .label{margin-bottom:16px;color:var(--soft)}
+.next-link{display:block;font-size:clamp(2rem,4.6vw,4rem);font-weight:500;letter-spacing:-.045em;line-height:1.05;max-width:22ch}
+.next-link span:first-child{background-image:linear-gradient(var(--ink),var(--ink));background-position:0 92%;background-repeat:no-repeat;background-size:0 2px;transition:background-size .5s var(--out);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.next-link:hover span:first-child{background-size:100% 2px}
+.next-link .arr{display:inline-block;margin-left:.25em;transition:transform .4s var(--out)}
+.next-link:hover .arr{transform:translateX(8px)}
+.up{display:inline-block}
+a:hover>.up{animation:hop .6s var(--out)}
+@keyframes hop{0%{transform:none}35%{transform:translateY(-5px)}100%{transform:none}}
+
 /* full case */
 .full{margin-top:clamp(96px,12vw,160px);background:var(--panel);border-radius:6px;padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end}
 .full h2{font-size:clamp(1.5rem,2.6vw,2.1rem);font-weight:500;letter-spacing:-.04em;line-height:1.1}
@@ -159,11 +171,12 @@ h3 .g{color:var(--gh)}
 </nav>
 
 <main id="main">
+  <span id="top"></span>
   <header class="head">
     <div class="wrap">
       <p class="kind">Public sector · Case study</p>
       <h1>One front door to a regional government’s public services</h1>
-      <p class="intro">50+ public bodies, each with its own forms and its own process. I led the product from the tender to a validated platform where citizens request any service, and where each body publishes new services without a developer.</p>
+      <p class="intro">50+ public entities, each with its own forms and its own process. I led the product from the first requirement to a validated platform where citizens request any service, and where each entity publishes new services without a developer.</p>
       <dl class="facts">
         <div><dt>Role</dt><dd>Lead Product Designer, with Product Owner responsibilities</dd></div>
         <div><dt>Team</dt><dd>6 designers I led, 12 developers</dd></div>
@@ -180,7 +193,7 @@ h3 .g{color:var(--gh)}
     <p class="note">Recreated from the real product. Layout, content and flows are the same; colours, type, names and data are changed.</p>
 
     <div class="quick" aria-label="Quick read" data-sr>
-      <div><h2>The problem</h2><p>Citizens had to know which of 50+ public bodies owned their request. Every new digital service meant a new development project.</p></div>
+      <div><h2>The problem</h2><p>Citizens had to know which of 50+ public entities owned their request. Every new digital service meant a new development project.</p></div>
       <div><h2>My role</h2><p>I owned the product end to end: scope, structure, design team, backlog and delivery with the developers.</p></div>
       <div><h2>The outcome</h2><p>Validated by the client, with 150 services ready for launch. The same client then asked me to lead their next product.</p></div>
     </div>
@@ -190,9 +203,9 @@ h3 .g{color:var(--gh)}
     <div class="wrap grid">
       <p class="label">My role</p>
       <div class="body">
-        <h3 id="role" data-sr>What I owned <span class="g">from tender to production.</span></h3>
+        <h3 id="role" data-sr>What I owned, <span class="g">from scope to production.</span></h3>
         <ul class="owned" data-sr>
-          <li><b>Scope</b>Read the 130-page tender, led discovery with the public bodies and service operators, and challenged what the tender asked for.</li>
+          <li><b>Scope</b>Mapped 130 pages of requirements, led discovery with the public entities and service operators, and challenged the initial scope.</li>
           <li><b>Structure</b>Defined one request lifecycle, seven user profiles and how services are published.</li>
           <li><b>Team</b>Led six designers through low-fi, hi-fi and the design system, and reviewed every screen with the client.</li>
           <li><b>Backlog</b>Wrote the user stories, acceptance criteria and business rules, and prioritised them with the client.</li>
@@ -205,10 +218,10 @@ h3 .g{color:var(--gh)}
 
   <section aria-labelledby="e2e">
     <div class="wrap">
-      <div class="grid"><p class="label">End to end</p><h3 id="e2e" data-sr>From a tender <span class="g">to a validated platform.</span></h3></div>
+      <div class="grid"><p class="label">End to end</p><h3 id="e2e" data-sr>From requirements <span class="g">to a validated platform.</span></h3></div>
       <ol class="steps" data-sr>
-        <li><p class="t">Tender</p><b>3 days</b><span>to map 130 pages of requirements, with AI, against an estimated two weeks by hand</span></li>
-        <li><p class="t">Discovery</p><b>12</b><span>requirements workshops with the public bodies and service operators</span></li>
+        <li><p class="t">Requirements</p><b>130</b><span>pages of requirements mapped feature by feature and profile by profile</span></li>
+        <li><p class="t">Discovery</p><b>12</b><span>requirements workshops with the public entities and service operators</span></li>
         <li><p class="t">Scope</p><b>~15%</b><span>of the main requirements removed, and more than 25% rewritten</span></li>
         <li><p class="t">Structure</p><b>~90</b><span>low-fi screens across 7 product areas, all reviewed with the client</span></li>
         <li><p class="t">Design</p><b>8</b><span>co-creation sessions in high fidelity, on an accessible design system</span></li>
@@ -226,11 +239,11 @@ h3 .g{color:var(--gh)}
           <div data-sr>
             <p class="n">1</p>
             <h4>Question the scope before designing it</h4>
-            <p>The tender listed features. Discovery showed what citizens and operators needed. <b>Every requirement cut before visual design was one less thing to design, build and test.</b></p>
+            <p>The brief listed features. Discovery showed what citizens and operators needed. <b>Every requirement cut before visual design was one less thing to design, build and test.</b></p>
           </div>
           <figure data-curtain>
-            <div class="frame"><img src="assets/sp/hf-req-matrix.webp" alt="Requirements matrix mapping each tender requirement to features per user profile" width="1800" height="1148" loading="lazy"></div>
-            <figcaption>Each tender requirement mapped to features and user profiles.</figcaption>
+            <div class="frame"><img src="assets/sp/hf-req-matrix.webp" alt="Requirements matrix mapping each requirement to features per user profile" width="1800" height="1148" loading="lazy"></div>
+            <figcaption>Each requirement mapped to features and user profiles.</figcaption>
           </figure>
         </div>
 
@@ -253,7 +266,7 @@ h3 .g{color:var(--gh)}
           <div data-sr>
             <p class="n">3</p>
             <h4>Publish services by configuration</h4>
-            <p>A form builder and one publishing flow let each body add a service with its own fields, rules and approvals. <b>Going from 150 to 300 services in a year only works if a new service is a setting, not a project.</b></p>
+            <p>A form builder and one publishing flow let each entity add a service with its own fields, rules and approvals. <b>Going from 150 to 300 services in a year only works if a new service is a setting, not a project.</b></p>
           </div>
           <figure data-curtain>
             <div class="frame"><img src="assets/sp/hf-req-flow.webp" alt="Process map of publishing a service across six systems" width="990" height="707" loading="lazy"></div>
@@ -267,12 +280,12 @@ h3 .g{color:var(--gh)}
 
   <section aria-labelledby="self">
     <div class="wrap">
-      <div class="grid"><p class="label">Self-service</p><div class="body"><h3 id="self" data-sr>A new service, <span class="g">without a developer.</span></h3><p data-sr>This is what makes 300 services possible. Each public body digitises its own service in the back office, sends it for approval and launches it, using the same publishing flow as everyone else.</p></div></div>
+      <div class="grid"><p class="label">Self-service</p><div class="body"><h3 id="self" data-sr>A new service, <span class="g">without a developer.</span></h3><p data-sr>This is what makes 300 services possible. Each public entity digitises its own service in the back office, sends it for approval and launches it, using the same publishing flow as everyone else.</p></div></div>
       <ol class="flow">
-        <li data-sr><div class="frame"><img src="assets/sp/hf-cfg-builder.webp" alt="Form builder in the back office, with fields dragged into the form and editors chosen" width="1800" height="1366" loading="lazy"></div><p class="cap"><b>Build the form</b><span>The body drags fields into the form and invites colleagues to edit it.</span></p></li>
+        <li data-sr><div class="frame"><img src="assets/sp/hf-cfg-builder.webp" alt="Form builder in the back office, with fields dragged into the form and editors chosen" width="1800" height="1366" loading="lazy"></div><p class="cap"><b>Build the form</b><span>The entity drags fields into the form and invites colleagues to edit it.</span></p></li>
         <li data-sr><div class="frame"><img src="assets/sp/hf-g-frm-list.webp" alt="Forms list with draft, in validation and published states, and versions" width="1800" height="1403" loading="lazy"></div><p class="cap"><b>Send it for approval</b><span>Every form goes through validation, and every version keeps its state.</span></p></li>
         <li data-sr><div class="frame"><img src="assets/sp/hf-g-frm-associate.webp" alt="Dialog linking an approved form to a service in the catalogue" width="1800" height="1125" loading="lazy"></div><p class="cap"><b>Link it to a service</b><span>Once approved, the form is attached to a service in the catalogue.</span></p></li>
-        <li data-sr><div class="frame"><img src="assets/sp/hf-cfg-service.webp" alt="Service settings with homepage highlight, SLA and alerts" width="1800" height="1441" loading="lazy"></div><p class="cap"><b>Configure and launch</b><span>The body sets the deadlines, alerts and homepage highlight, and the service goes live.</span></p></li>
+        <li data-sr><div class="frame"><img src="assets/sp/hf-cfg-service.webp" alt="Service settings with homepage highlight, SLA and alerts" width="1800" height="1441" loading="lazy"></div><p class="cap"><b>Configure and launch</b><span>The entity sets the deadlines, alerts and homepage highlight, and the service goes live.</span></p></li>
       </ol>
     </div>
   </section>
@@ -295,8 +308,8 @@ h3 .g{color:var(--gh)}
       <div class="grid"><p class="label">Outcome</p><h3 id="outcome" data-sr>Validated, <span class="g">launching January 2027.</span></h3></div>
       <ul class="nums" data-sr>
         <li><b>150</b><span>public services ready for launch in January 2027</span></li>
-        <li><b>300</b><span>services on the roadmap by January 2028, published by the bodies themselves</span></li>
-        <li><b>50+</b><span>public bodies publishing their services on one platform</span></li>
+        <li><b>300</b><span>services on the roadmap by January 2028, published by the entities themselves</span></li>
+        <li><b>50+</b><span>public entities publishing their services on one platform</span></li>
         <li><b>7</b><span>user profiles, from citizen to platform admin, each with its own permissions</span></li>
         <li><b>6</b><span>connected products: portal, app, chatbot, assisted desk, back office and form builder</span></li>
         <li><b>~70%</b><span>less time to audit the inherited design system, with Claude connected to Figma (estimate)</span></li>
@@ -318,14 +331,19 @@ h3 .g{color:var(--gh)}
     <aside class="full" id="full-case" aria-labelledby="full-title">
       <div>
         <h2 id="full-title">Want the full case?</h2>
-        <p>The low-fi flows, every screen, the design-system audit and how the backlog was built. I’ll send it to you.</p>
+        <p>If you have the time (we rarely do), I’ll send you the full case: the low-fi flows, every screen and a sample of the documentation.</p>
       </div>
       <a class="btn" href="mailto:lucascostapena@gmail.com?subject=Full%20case%3A%20Services%20Portal">Ask for the full case <span aria-hidden="true">→</span></a>
     </aside>
 
+    <nav class="next" aria-label="Next case">
+      <p class="label">Next case</p>
+      <a class="next-link" href="employee-portal.html"><span>Ten modules in ten weeks, approved sprint by sprint</span> <span class="arr" aria-hidden="true">→</span></a>
+    </nav>
+
     <footer class="close">
       <a href="./#work"><span class="pl">+</span> All work</a>
-      <div class="links"><a href="mailto:lucascostapena@gmail.com"><span class="pl">+</span> Write to me</a><a href="https://www.linkedin.com/in/lucascostapena/" target="_blank" rel="noopener"><span class="pl">+</span> LinkedIn</a></div>
+      <div class="links"><a href="mailto:lucascostapena@gmail.com"><span class="pl">+</span> Write to me</a><a href="https://www.linkedin.com/in/lucascostapena/" target="_blank" rel="noopener"><span class="pl">+</span> LinkedIn</a><a href="#top">Back to top <span class="up">↑</span></a></div>
     </footer>
   </div>
 </main>

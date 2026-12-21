@@ -108,6 +108,18 @@ h3 .g{color:var(--gh)}
 .learn{font-size:clamp(1.6rem,3vw,2.5rem);font-weight:500;line-height:1.15;letter-spacing:-.035em;max-width:24ch}
 .learn .g{color:var(--gh)}
 
+
+.next{margin-top:clamp(72px,9vw,120px);border-top:1px solid var(--line);padding-top:32px}
+.next .label{margin-bottom:16px;color:var(--soft)}
+.next-link{display:block;font-size:clamp(2rem,4.6vw,4rem);font-weight:500;letter-spacing:-.045em;line-height:1.05;max-width:22ch}
+.next-link span:first-child{background-image:linear-gradient(var(--ink),var(--ink));background-position:0 92%;background-repeat:no-repeat;background-size:0 2px;transition:background-size .5s var(--out);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.next-link:hover span:first-child{background-size:100% 2px}
+.next-link .arr{display:inline-block;margin-left:.25em;transition:transform .4s var(--out)}
+.next-link:hover .arr{transform:translateX(8px)}
+.up{display:inline-block}
+a:hover>.up{animation:hop .6s var(--out)}
+@keyframes hop{0%{transform:none}35%{transform:translateY(-5px)}100%{transform:none}}
+
 /* full case */
 .full{margin-top:clamp(96px,12vw,160px);background:var(--panel);border-radius:6px;padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end}
 .full h2{font-size:clamp(1.5rem,2.6vw,2.1rem);font-weight:500;letter-spacing:-.04em;line-height:1.1}
@@ -187,6 +199,7 @@ h3 .g{color:var(--gh)}
 </nav>
 
 <main id="main">
+  <span id="top"></span>
   <header class="head">
     <div class="wrap">
       <p class="kind">Public sector · Leadership · Case study</p>
@@ -272,7 +285,7 @@ h3 .g{color:var(--gh)}
         <div data-sr>
           <p class="n">Decision</p>
           <h4>Employees first, then the APIs</h4>
-          <p>The dashboard depended on data from many government bodies. I met each one: only about one in five APIs existed. <b>We designed from what employees needed, then defined how each API had to be built.</b> Engineering estimated more than 45% less integration effort.</p>
+          <p>The dashboard depended on data from many government entities. I met each one: only about one in five APIs existed. <b>We designed from what employees needed, then defined how each API had to be built.</b> Engineering estimated more than 45% less integration effort.</p>
           <p>To avoid writing everything twice, the client’s sprint report became the developers’ Jira stories, drafted with AI and reviewed by me.</p>
         </div>
         <figure data-curtain>
@@ -314,14 +327,19 @@ h3 .g{color:var(--gh)}
     <aside class="full" id="full-case" aria-labelledby="full-title">
       <div>
         <h2 id="full-title">Want the full case?</h2>
-        <p>The sprint plan, the permissions matrix, the approval journeys and every module. I’ll send it to you.</p>
+        <p>If you have the time (we rarely do), I’ll send you the full case: the sprint plan, every module, the permissions matrix and a sample of the documentation.</p>
       </div>
       <a class="btn" href="mailto:lucascostapena@gmail.com?subject=Full%20case%3A%20Employee%20Portal">Ask for the full case <span aria-hidden="true">→</span></a>
     </aside>
 
+    <nav class="next" aria-label="Next case">
+      <p class="label">Previous case</p>
+      <a class="next-link" href="services-portal.html"><span>One front door to a regional government’s public services</span> <span class="arr" aria-hidden="true">→</span></a>
+    </nav>
+
     <footer class="close">
       <a href="./#work"><span class="pl">+</span> All work</a>
-      <div class="links"><a href="services-portal.html"><span class="pl">+</span> Services Portal case</a><a href="mailto:lucascostapena@gmail.com"><span class="pl">+</span> Write to me</a><a href="https://www.linkedin.com/in/lucascostapena/" target="_blank" rel="noopener"><span class="pl">+</span> LinkedIn</a></div>
+      <div class="links"><a href="mailto:lucascostapena@gmail.com"><span class="pl">+</span> Write to me</a><a href="https://www.linkedin.com/in/lucascostapena/" target="_blank" rel="noopener"><span class="pl">+</span> LinkedIn</a><a href="#top">Back to top <span class="up">↑</span></a></div>
     </footer>
   </div>
 </main>
