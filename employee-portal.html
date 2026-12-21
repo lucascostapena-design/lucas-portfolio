@@ -61,7 +61,7 @@ a.ul{text-decoration:underline;text-decoration-thickness:1px;text-underline-offs
 a.ul:hover{text-decoration-color:var(--ink)}
 
 /* sections */
-section{padding:clamp(72px,9vw,128px) 0 0}
+section{padding:clamp(104px,12vw,176px) 0 0}
 .grid{display:grid;grid-template-columns:1fr 2fr;gap:clamp(32px,5.5vw,80px)}
 .label{font-size:15px;font-weight:500;letter-spacing:-.02em}
 h3{font-size:clamp(1.8rem,3.4vw,2.9rem);font-weight:500;line-height:1.05;letter-spacing:-.04em}
@@ -214,7 +214,7 @@ a:hover>.up{animation:hop .6s var(--out)}
     <div class="wrap">
       <p class="kind">Public sector · Leadership · Case study</p>
       <h1>Ten modules in ten weeks, approved sprint by sprint</h1>
-      <p class="intro">An employee portal for a whole regional administration, for a potential 18,000 civil servants. The client asked for me by name to lead it. I set up how the team worked, led the design team, owned the backlog and handed each module to engineering as soon as the client approved it.</p>
+      <p class="intro">An employee portal for a whole regional administration, for a potential 18,000 civil servants. The client asked for me by name to lead it: the product, the team and the way we worked with engineering.</p>
       <dl class="facts">
         <div><dt>Role</dt><dd>Lead Product Designer,<br>also acting as Product Owner</dd></div>
         <div><dt>Team</dt><dd>2 designers I led,<br>5 developers</dd></div>
@@ -249,7 +249,7 @@ a:hover>.up{animation:hop .6s var(--out)}
 
   <section aria-labelledby="rhythm">
     <div class="wrap">
-      <div class="grid"><p class="label">The rhythm</p><div class="body"><h3 id="rhythm" data-sr>Four rituals, <span class="g">each with a purpose.</span></h3><p data-sr>I created the team’s framework and wrote every invite. Each ritual had three key questions, so meetings stayed short and ended with something decided.</p></div></div>
+      <div class="grid"><p class="label">The rhythm</p><div class="body"><h3 id="rhythm" data-sr>Four rituals, <span class="g">each with a purpose.</span></h3><p data-sr>Before the first sprint, I defined the team’s operating model: four rituals, each with a purpose and three fixed questions. Meetings stayed short and ended with a decision, which a ten-week deadline needed.</p></div></div>
       <ul class="rituals" data-sr>
         <li><p class="w">Day 1 · 30 min</p><b>Sprint Planning</b><ol><li>What is our North Star for this sprint?</li><li>Which tasks look like the biggest mountains?</li><li>How will we know we’re done?</li></ol></li>
         <li><p class="w">Every morning · 30 min</p><b>Morning Kick-off</b><ol><li>What’s my top focus today?</li><li>What’s blocking me?</li><li>Where can I ask for backup?</li></ol></li>
@@ -261,7 +261,7 @@ a:hover>.up{animation:hop .6s var(--out)}
 
   <section aria-labelledby="eng">
     <div class="wrap">
-      <div class="grid"><p class="label">Dual-track</p><div class="body"><h3 id="eng" data-sr>Design and development <span class="g">ran one sprint apart.</span></h3><p data-sr>Every Sprint Review was also a hand-over. Developers built a module while the design team moved on to the next one.</p></div></div>
+      <div class="grid"><p class="label">Dual-track</p><div class="body"><h3 id="eng" data-sr>Design and development <span class="g">ran one sprint apart.</span></h3><p data-sr>Every Sprint Review was also a hand-over. Developers built a module while the design team moved on to the next one. To avoid writing everything twice, the sprint report for the client became the developers’ Jira stories, drafted with AI and reviewed by me.</p></div></div>
       <div class="tracks" data-sr role="img" aria-label="Design sprints S1 to S6, each followed one step later by the development sprint for the same modules">
         <span class="h">Design</span>
         <span class="s d"><span class="n">S1</span>Content</span><span class="s d"><span class="n">S2</span>Directory · back office</span><span class="s d"><span class="n">S3</span>Search · feedback</span><span class="s d"><span class="n">S4</span>Notifications · documents</span><span class="s d"><span class="n">S5</span>Dashboards · service desk</span><span class="s d"><span class="n">S6</span>Quick links</span><span class="s e"></span>
@@ -273,17 +273,16 @@ a:hover>.up{animation:hop .6s var(--out)}
         <li><b>Monday · their planning</b>I joined the development sprint planning to answer questions on the spot.</li>
         <li><b>Monday · our planning</b>Then the design team planned the next module, with the developers’ feedback fresh.</li>
       </ul>
-      <div class="dec" style="margin-top:56px;border-top:1px solid var(--line);padding-top:40px">
-        <div data-sr>
-          <h3>Employees first, then the APIs</h3>
-          <p>The dashboard depended on data from many government entities, and only about one in five of the APIs existed. Instead of raw-data dashboards, we designed curated widgets from what employees needed, then defined how each API had to be built. <b>Engineering estimated more than 45% less integration effort, in exchange for less customisation.</b></p>
-          <p>To avoid writing everything twice, the sprint report for the client became the developers’ Jira stories, drafted with AI and reviewed by me.</p>
-        </div>
-        <figure data-curtain>
-          <div class="frame"><img src="assets/ep/k-widgets-top.webp" alt="Widget library grouped by source system: services portal and human resources" width="1600" height="1350" loading="lazy"></div>
-          <figcaption>Widgets grouped by the system that feeds them, each one with an API defined for it.</figcaption>
-        </figure>
-      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="trade">
+    <div class="wrap">
+      <div class="grid"><p class="label">The trade-off</p><div class="body"><h3 id="trade" data-sr>Employees first, <span class="g">then the APIs.</span></h3><p data-sr>The dashboard depended on data from many government entities, and only about one in five of the APIs existed. The initial concept was raw-data dashboards. I proposed curated widgets designed from what employees needed, and defined with engineering how each API had to be built. <b>Engineering estimated more than 45% less integration effort. The price was less customisation, and the client accepted it.</b></p></div></div>
+      <div class="grid" style="margin-top:48px"><div></div><figure data-curtain>
+        <div class="frame"><img src="assets/ep/k-widgets-top.webp" alt="Widget library grouped by source system: services portal and human resources" width="1600" height="1350" loading="lazy"></div>
+        <figcaption>Widgets grouped by the system that feeds them, each one with an API defined for it.</figcaption>
+      </figure></div>
     </div>
   </section>
 
@@ -299,13 +298,13 @@ a:hover>.up{animation:hop .6s var(--out)}
 
   <section aria-labelledby="team">
     <div class="wrap grid">
-      <p class="label">The team</p>
+      <p class="label">Leading the team</p>
       <div class="body">
-        <h3 id="team" data-sr>The more they owned, <span class="g">the further we went.</span></h3>
-        <p data-sr>I led a mid designer and a junior designer hired for this project. By the later sprints, the mid designer made many calls without me.</p>
+        <h3 id="team" data-sr>Critique in both directions, <span class="g">ownership in front of the client.</span></h3>
+        <p data-sr>I led two designers hired for this project. I gave them real pieces of the product to own, and asked them to judge my work as much as I judged theirs.</p>
         <ul class="lead-list" data-sr>
-          <li><b>Critique, both ways</b><span>Three critique sessions where the designers reviewed the work, the method and my role as lead.</span></li>
-          <li><b>Delegation</b><span>The mid designer designed the employee workspace, presented it to the client and got it approved in the first round.</span></li>
+          <li><b>Critique, both ways</b><span>Three critique sessions in which the designers reviewed the work, the method and my role as lead.</span></li>
+          <li><b>Ownership</b><span>I handed one designer the employee workspace, from design to the client presentation. It was approved in the first round.</span></li>
           <li><b>Growth</b><span>She was promoted after the project, with my feedback to management.</span></li>
         </ul>
       </div>
@@ -319,11 +318,11 @@ a:hover>.up{animation:hop .6s var(--out)}
         <li><b>6</b><span>design sprints, each approved by the client before the next one started</span></li>
         <li><b>10</b><span>modules designed, documented and handed over in ten weeks</span></li>
         <li><b>&lt;3</b><span>months for engineering to build it, with me alongside until the end</span></li>
-        <li><b>45%+</b><span>less integration effort, estimated by engineering, after we redefined the APIs</span></li>
+        <li><b>&gt;45%</b><span>less integration effort, estimated by engineering, after we redefined the APIs</span></li>
         <li><b>16</b><span>sessions with the client: 8 on requirements, 8 co-creating the screens</span></li>
         <li><b>~15</b><span>permission combinations, from 4 levels of hierarchy and 6 cumulative profiles</span></li>
-        <li><b>5</b><span>formal delivery reports, all approved, and a formal hand-over</span></li>
-        <li><b>1</b><span>designer promoted after the project</span></li>
+        <li><b>7</b><span>deployments to the client’s environments</span></li>
+        <li><b>5</b><span>formal delivery reports, all approved by the client, and a formal hand-over</span></li>
       </ul>
       <p class="note">Usage figures come after go-live.</p>
     </div>
