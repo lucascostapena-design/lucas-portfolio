@@ -23,6 +23,9 @@ img{display:block;max-width:100%}
 .wrap{max-width:calc(var(--max) + var(--pad)*2);margin:0 auto;padding:0 var(--pad)}
 .pl{display:inline-block;transition:transform .3s var(--out)}
 a:hover>.pl{transform:rotate(90deg)}
+.up{display:inline-block}
+a:hover>.up{animation:hop .6s var(--out)}
+@keyframes hop{0%{transform:none}35%{transform:translateY(-5px)}100%{transform:none}}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 
 /* nav */
@@ -103,11 +106,12 @@ a.work:hover h3 span{background-size:100% 1px}
 
 /* recommendations */
 .recs{columns:2;column-gap:32px}
-.rec{break-inside:avoid;display:grid;grid-template-columns:32px 1fr;gap:12px;margin:0 0 28px}
+.rec{transition:opacity .35s var(--out);break-inside:avoid;display:grid;grid-template-columns:32px 1fr;gap:12px;margin:0 0 28px}
 .av{width:32px;height:32px;border-radius:50%;overflow:hidden;background:#E5E7EB;display:grid;place-items:center;font-size:11px;font-weight:600;color:var(--soft)}
 .av img{width:100%;height:100%;object-fit:cover}
 .bubble{background:#F3F4F6;border-radius:14px;padding:14px 16px;font-size:15px;line-height:1.45;letter-spacing:-.015em;color:var(--ink)}
 .who{grid-column:2;margin-top:-2px;font-size:13px;color:var(--soft);padding-left:16px}
+.recs:hover .rec:not(:hover){opacity:.35}
 .recs-more{font-size:14px;color:var(--soft);margin-top:8px}
 .recs-more a{color:var(--ink);font-weight:500}
 
@@ -276,13 +280,13 @@ footer{overflow:hidden}
     <div>
       <h2 data-sr>Consultancy, studios <span class="g">and the classroom.</span></h2>
       <ul class="exp" data-sr>
-        <li class="job"><span class="logo" aria-hidden="true">a</span><div class="jh"><b>askblue</b><span class="role">Lead Product Designer</span><span class="dots"></span></div><time>2023 — 2026</time><p>Led design for a regional government’s digital services, a global seed company and a global engineering company. Senior Consultant from 2025.</p></li>
-        <li class="job"><span class="logo" aria-hidden="true">L</span><div class="jh"><b>Lisbon School of Design</b><span class="role">UX/UI Design Lecturer</span><span class="dots"></span></div><time>2022 — 2024</time><p>Taught product and service design and usability to 100+ students.</p></li>
-        <li class="job"><span class="logo" aria-hidden="true">M</span><div class="jh"><b>Monday</b><span class="role">Design Consultant &amp; Trainer</span><span class="dots"></span></div><time>2023</time><p>Ran Design Thinking, Design Sprint and Lean UX workshops inside large companies in Europe, Africa and South America.</p></li>
-        <li class="job"><span class="logo" aria-hidden="true">M</span><div class="jh"><b>Mói Studio</b><span class="role">UX/UI Design Consultant</span><span class="dots"></span></div><time>2022 — 2023</time><p>Research and digital product design for banking, health and education clients, and brand identities for start-ups.</p></li>
-        <li class="job"><span class="logo" aria-hidden="true">G</span><div class="jh"><b>GUDA</b><span class="role">Senior Designer</span><span class="dots"></span></div><time>2019 — 2022</time><p>Service and strategic design on European-funded innovation projects, with participatory design.</p></li>
-        <li class="job"><span class="logo" aria-hidden="true">I</span><div class="jh"><b>ISMAT</b><span class="role">Design Lecturer</span><span class="dots"></span></div><time>2020 — 2022</time><p>Taught design technology and final-degree projects.</p></li>
-        <li class="job"><span class="logo" aria-hidden="true">C</span><div class="jh"><b>CiEC</b><span class="role">Senior Researcher in Design Thinking</span><span class="dots"></span></div><time>2018 — 2022</time><p>Design Thinking research, and 80+ workshops.</p></li>
+        <li class="job"><span class="logo" aria-hidden="true">a</span><div class="jh"><b>askblue</b><span class="role">SC / Lead Product Designer</span><span class="dots"></span></div><time>2023 — 2026</time><p>Led the design of enterprise and B2B products for public administration and international companies.</p></li>
+        <li class="job"><span class="logo" aria-hidden="true">L</span><div class="jh"><b>Lisbon School of Design</b><span class="role">UX/UI Design Lecturer</span><span class="dots"></span></div><time>2022 — 2024</time><p>Taught usability, UX and interface design to 100+ students, from user-centred methods to accessibility, and led their design sprints.</p></li>
+        <li class="job"><span class="logo" aria-hidden="true">M</span><div class="jh"><b>Monday</b><span class="role">Trainer · Human-Centred Design</span><span class="dots"></span></div><time>2023</time><p>Trained teams inside large companies in Design Thinking, Design Sprint and Lean UX, in Europe, Africa and South America.</p></li>
+        <li class="job"><span class="logo" aria-hidden="true">M</span><div class="jh"><b>Mói Studio</b><span class="role">UX/UI Design Consultant</span><span class="dots"></span></div><time>2022 — 2023</time><p>User research, UX and UI for banking, media and health clients, presented to stakeholders in workshops.</p></li>
+        <li class="job"><span class="logo" aria-hidden="true">G</span><div class="jh"><b>GUDA</b><span class="role">Senior Designer</span><span class="dots"></span></div><time>2019 — 2023</time><p>Design strategy and graphic design for national and international organisations, including European-funded projects.</p></li>
+        <li class="job"><span class="logo" aria-hidden="true">I</span><div class="jh"><b>ISMAT</b><span class="role">Design Lecturer</span><span class="dots"></span></div><time>2020 — 2023</time><p>Taught digital design on the design degree: UI for apps, creative code, motion and the final-degree project.</p></li>
+        <li class="job"><span class="logo" aria-hidden="true">C</span><div class="jh"><b>CiEC</b><span class="role">Senior Researcher in Design Thinking</span><span class="dots"></span></div><time>2018 — 2022</time><p>Design Thinking workshops with teachers from 20+ school groups, in an EU-funded education project.</p></li>
       </ul>
       <p class="edu" data-sr>MA Design, University for the Creative Arts (UK) · Communication Design, Universidade Lusófona (PT)</p>
     </div>
@@ -291,45 +295,45 @@ footer{overflow:hidden}
 
 <section id="recommendations">
   <div class="wrap inner grid">
-    <p class="label" data-sr>Recommendations</p>
+    <p class="label" data-sr>What people say</p>
     <div>
-      <div class="recs">
-      <figure class="rec" data-sr>
-        <span class="av"><span aria-hidden="true">ÉF</span></span>
+      <div class="recs" data-sr>
+      <figure class="rec">
+        <span class="av"><img src="assets/people/elia.webp" alt="" width="32" height="32" loading="lazy"></span>
         <blockquote class="bubble">He stands out for his ability to tackle complex challenges, structure problems effectively and translate them into clear, meaningful solutions that address both people’s needs and business objectives.</blockquote>
         <figcaption class="who">Élia Faustino, Head of Management Consulting at askblue</figcaption>
       </figure>
-      <figure class="rec" data-sr>
+      <figure class="rec">
         <span class="av"><img src="assets/people/caio.webp" alt="" width="32" height="32" loading="lazy"></span>
         <blockquote class="bubble">Lucas is a strong product designer, and it shows in the way he teaches. He makes complex topics clear, shares his knowledge generously and backs it up with real project experience.</blockquote>
         <figcaption class="who">Caio Posse, Visual Designer at Google · former student</figcaption>
       </figure>
-      <figure class="rec" data-sr>
-        <span class="av"><span aria-hidden="true">MN</span></span>
+      <figure class="rec">
+        <span class="av"><img src="assets/people/mariana.webp" alt="" width="32" height="32" loading="lazy"></span>
         <blockquote class="bubble">On one of the projects, he also took on product ownership responsibilities alongside creative direction, showing that he can understand the client’s needs, turn them into concrete solutions and bridge the gap with the development teams.</blockquote>
         <figcaption class="who">Mariana Neves, Manager at askblue · translated from Portuguese</figcaption>
       </figure>
-      <figure class="rec" data-sr>
+      <figure class="rec">
         <span class="av"><img src="assets/people/joana.webp" alt="" width="32" height="32" loading="lazy"></span>
         <blockquote class="bubble">He is highly committed to the product, always keeping a close eye on priorities and making sure requirements are clearly understood and delivered.</blockquote>
         <figcaption class="who">Joana Montezuma, Strategy &amp; Business Consultant</figcaption>
       </figure>
-      <figure class="rec" data-sr>
+      <figure class="rec">
         <span class="av"><img src="assets/people/susana.webp" alt="" width="32" height="32" loading="lazy"></span>
         <blockquote class="bubble">Lucas knows how to recognise people’s potential and give them the space and autonomy to take on responsibilities, demonstrate their skills and develop professionally.</blockquote>
         <figcaption class="who">Susana Almada, UX/UI &amp; Product Designer</figcaption>
       </figure>
-      <figure class="rec" data-sr>
+      <figure class="rec">
         <span class="av"><img src="assets/people/andre.webp" alt="" width="32" height="32" loading="lazy"></span>
         <blockquote class="bubble">Lucas is a pragmatic, empathetic, fun, and creative mind who effortlessly supports clients across multiple industries.</blockquote>
         <figcaption class="who">André Nunes, Design Guru at Critical TechWorks</figcaption>
       </figure>
-      <figure class="rec" data-sr>
+      <figure class="rec">
         <span class="av"><img src="assets/people/patricia.webp" alt="" width="32" height="32" loading="lazy"></span>
         <blockquote class="bubble">He knows how to engage with different people, create alignment and keep conversations productive.</blockquote>
         <figcaption class="who">Patrícia Guerreiro, Senior Strategy &amp; Business Consultant</figcaption>
       </figure>
-      <figure class="rec" data-sr>
+      <figure class="rec">
         <span class="av"><img src="assets/people/sandra.webp" alt="" width="32" height="32" loading="lazy"></span>
         <blockquote class="bubble">He is always willing to support others, share his knowledge and help those around him grow.</blockquote>
         <figcaption class="who">Sandra Barra, UX/UI Designer</figcaption>
@@ -347,7 +351,7 @@ footer{overflow:hidden}
     <div class="foot">
       <span class="now">Badajoz · <time id="clock">—</time></span>
       <a href="mailto:lucascostapena@gmail.com"><span class="pl">+</span> send me a message</a>
-      <span class="end"><a href="https://www.linkedin.com/in/lucascostapena/" target="_blank" rel="noopener"><span class="pl">+</span> LinkedIn</a><a href="#top">Back to top <span class="pl">↑</span></a></span>
+      <span class="end"><a href="https://www.linkedin.com/in/lucascostapena/" target="_blank" rel="noopener"><span class="pl">+</span> LinkedIn</a><a href="#top">Back to top <span class="up">↑</span></a></span>
     </div>
     <a class="giant" href="mailto:lucascostapena@gmail.com" data-cursor="Send me a message" aria-label="Send me a message">LUCAS</a>
   </div>
