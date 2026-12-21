@@ -2,6 +2,26 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/digital/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/design/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/digital/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/digital/index.en.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/digital",
       "destination": "/",
       "permanent": true
