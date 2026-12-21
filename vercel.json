@@ -1,3 +1,85 @@
 {
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/digital",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/digital/services-portal.html",
+      "destination": "/services-portal.html",
+      "permanent": true
+    },
+    {
+      "source": "/digital/services-portal.en.html",
+      "destination": "/services-portal.html",
+      "permanent": true
+    },
+    {
+      "source": "/digital/employee-portal.html",
+      "destination": "/employee-portal.html",
+      "permanent": true
+    },
+    {
+      "source": "/digital/employee-portal.en.html",
+      "destination": "/employee-portal.html",
+      "permanent": true
+    },
+    {
+      "source": "/digital/batch-selection.html",
+      "destination": "/batch-selection.html",
+      "permanent": true
+    },
+    {
+      "source": "/digital/batch-selection.en.html",
+      "destination": "/batch-selection.html",
+      "permanent": true
+    },
+    {
+      "source": "/digital/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/design",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/design/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index.es.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services-portal.es.html",
+      "destination": "/services-portal.html",
+      "permanent": true
+    },
+    {
+      "source": "/employee-portal.es.html",
+      "destination": "/employee-portal.html",
+      "permanent": true
+    },
+    {
+      "source": "/batch-selection.es.html",
+      "destination": "/batch-selection.html",
+      "permanent": true
+    },
+    {
+      "source": "/cv.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cv.es.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
 }
