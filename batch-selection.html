@@ -144,10 +144,10 @@ a:hover>.up{animation:hop .6s var(--out)}
 .close .links{display:flex;gap:24px}
 
 /* reveal, as on the home page */
-.js [data-sr]{opacity:0;transition:opacity 1s var(--out)}
+.js [data-sr]{opacity:0;transition:opacity .5s var(--out)}
 .js [data-sr].in{opacity:1}
 [data-curtain]{position:relative;overflow:hidden}
-.js [data-curtain]::after{content:"";position:absolute;inset:0;z-index:2;background:#fff;transform-origin:center bottom;transform:scaleY(1);transition:transform .9s var(--curtain)}
+.js [data-curtain]::after{content:"";position:absolute;inset:0;z-index:2;background:#fff;transform-origin:center bottom;transform:scaleY(1);transition:transform .6s var(--curtain)}
 .js [data-curtain].in::after{transform:scaleY(0)}
 
 @media (max-width:1000px){.steps{grid-template-columns:repeat(3,1fr)}.steps li:nth-child(4){padding-left:0;border-left:0}.steps li:nth-child(n+4){border-top:1px solid var(--line);margin-top:20px}}
