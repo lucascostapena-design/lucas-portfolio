@@ -107,6 +107,9 @@ h3 .g{color:var(--gh)}
 .nums{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:40px;border-top:1px solid var(--line)}
 .nums li{padding:24px 24px 24px 0;border-bottom:1px solid var(--line)}
 .nums li:not(:nth-child(4n+1)){padding-left:24px;border-left:1px solid var(--line)}
+.nums.three{grid-template-columns:repeat(3,1fr)}
+.nums.three li:not(:nth-child(4n+1)){padding-left:0;border-left:0}
+.nums.three li:not(:nth-child(3n+1)){padding-left:24px;border-left:1px solid var(--line)}
 .nums b{display:block;font-size:clamp(2rem,3.6vw,3rem);font-weight:500;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
 .nums span{display:block;margin-top:10px;font-size:14px;color:var(--body);max-width:30ch}
 .note{margin-top:16px;font-size:13px;color:var(--soft)}
@@ -160,6 +163,7 @@ a:hover>.up{animation:hop .6s var(--out)}
   .full{grid-template-columns:1fr}
   .close{flex-direction:column}
 }
+@media (max-width:900px){.nums.three{grid-template-columns:1fr 1fr}.nums.three li:not(:nth-child(3n+1)){padding-left:0;border-left:0}.nums.three li:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}}
 @media (max-width:600px){.rituals,.cons{grid-template-columns:1fr}}
 @media (max-width:560px){.steps{grid-template-columns:1fr 1fr}.steps li{padding-left:0!important;border-left:0!important}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}[data-sr]{opacity:1!important}[data-curtain]::after{display:none}}
@@ -314,14 +318,12 @@ a:hover>.up{animation:hop .6s var(--out)}
   <section aria-labelledby="outcome">
     <div class="wrap">
       <div class="grid"><p class="label">Outcome</p><h3 id="outcome" data-sr>Delivered, <span class="g">awaiting go-live.</span></h3></div>
-      <ul class="nums" data-sr>
+      <ul class="nums three" data-sr>
         <li><b>6</b><span>design sprints, each approved by the client before the next one started</span></li>
         <li><b>10</b><span>modules designed, documented and handed over in ten weeks</span></li>
         <li><b>&lt;3</b><span>months for engineering to build it, with me alongside until the end</span></li>
         <li><b>&gt;45%</b><span>less integration effort, estimated by engineering, after we redefined the APIs</span></li>
-        <li><b>16</b><span>sessions with the client: 8 on requirements, 8 co-creating the screens</span></li>
         <li><b>~15</b><span>permission combinations, from 4 levels of hierarchy and 6 cumulative profiles</span></li>
-        <li><b>7</b><span>deployments to the client’s environments</span></li>
         <li><b>5</b><span>formal delivery reports, all approved by the client, and a formal hand-over</span></li>
       </ul>
       <p class="note">Usage figures come after go-live.</p>
