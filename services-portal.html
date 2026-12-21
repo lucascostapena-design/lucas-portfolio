@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
 <title>Services Portal — Lucas Costa Pena</title>
-<meta name="description" content="Case study: one front door to a regional government’s public services. Lead Product Designer with Product Owner responsibilities, from requirements to launch.">
+<meta name="description" content="Case study: one front door to a regional government’s public services. Lead Product Designer, also acting as Product Owner, from requirements to launch.">
 <meta property="og:title" content="Services Portal — Lucas Costa Pena">
 <meta property="og:description" content="From 130 pages of requirements to a validated platform for 50+ public entities.">
 <link rel="icon" href="favicon.ico">
@@ -24,7 +24,8 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .skip{position:absolute;left:12px;top:-48px;z-index:50;background:var(--ink);color:#fff;padding:8px 12px;border-radius:6px;font-size:14px}
 .skip:focus{top:12px}
 [id]{scroll-margin-top:88px}
-h1,h2,h3,h4{text-wrap:pretty}
+h1,h2,h3,h4{text-wrap:balance}
+p,li,dd,figcaption{text-wrap:pretty}
 .wrap{max-width:calc(1200px + var(--pad)*2);margin:0 auto;padding:0 var(--pad)}
 .pl{display:inline-block;transition:transform .3s var(--out)}
 a:hover>.pl{transform:rotate(90deg)}
@@ -39,7 +40,7 @@ a:hover>.pl{transform:rotate(90deg)}
 /* header */
 .head{padding:clamp(56px,8vw,112px) 0 48px}
 .kind{font-size:14px;color:var(--soft);margin-bottom:24px}
-h1{font-size:clamp(2.4rem,5.4vw,4.75rem);font-weight:500;line-height:1;letter-spacing:-.045em;max-width:19ch}
+h1{font-size:clamp(2.4rem,5.4vw,4.75rem);font-weight:500;line-height:1;letter-spacing:-.045em;max-width:17ch}
 .intro{max-width:640px;margin-top:28px;font-size:18px;color:var(--body)}
 .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
 .facts dt{color:var(--soft)}
@@ -56,6 +57,8 @@ figcaption{margin-top:12px;font-size:13px;color:var(--soft);max-width:640px}
 .quick div+div{padding-left:24px;border-left:1px solid var(--line)}
 .quick h2{font-size:14px;font-weight:500;letter-spacing:-.01em}
 .quick p{margin-top:10px;font-size:17px;line-height:1.45}
+a.ul{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--gh);transition:text-decoration-color .2s}
+a.ul:hover{text-decoration-color:var(--ink)}
 
 /* sections */
 section{padding:clamp(72px,9vw,128px) 0 0}
@@ -84,16 +87,19 @@ h3 .g{color:var(--gh)}
 .dec{display:grid;grid-template-columns:1fr 2fr;gap:clamp(32px,5.5vw,80px);padding:40px 0;border-top:1px solid var(--line)}
 .dec:first-child{border-top:0;padding-top:8px}
 .dec .n{font-size:14px;color:var(--soft)}
-.dec h4{margin-top:8px;font-size:24px;font-weight:500;line-height:1.2;letter-spacing:-.03em}
+.dec h3{margin-top:0;font-size:24px;font-weight:500;line-height:1.2;letter-spacing:-.03em}
 .dec p{margin-top:14px;color:var(--body);font-size:15px}
 .dec p b{color:var(--ink);font-weight:500}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pair .frame,.flow .frame{aspect-ratio:4/3;overflow:hidden}
+.pair .frame,.flow .frame{display:grid;place-items:center}
+.pair .frame img,.flow .frame img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
 
 
 /* self-service flow */
 .flow{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:40px 24px;margin-top:48px;counter-reset:f}
 .flow li{counter-increment:f}
-.flow .cap{margin-top:16px;display:grid;grid-template-columns:28px 1fr;gap:4px 8px;font-size:15px;color:var(--body)}
+.flow .cap{margin-top:20px;display:grid;grid-template-columns:28px 1fr;gap:4px 8px;font-size:15px;color:var(--body)}
 .flow .cap::before{content:counter(f);grid-row:span 2;width:24px;height:24px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:500;color:var(--ink)}
 .flow .cap b{color:var(--ink);font-weight:500}
 
@@ -178,10 +184,10 @@ a:hover>.up{animation:hop .6s var(--out)}
       <h1>One front door to a regional government’s public services</h1>
       <p class="intro">50+ public entities, each with its own forms and its own process. I led the product from the first requirement to a validated platform where citizens request any service, and where each entity publishes new services without a developer.</p>
       <dl class="facts">
-        <div><dt>Role</dt><dd>Lead Product Designer, with Product Owner responsibilities</dd></div>
-        <div><dt>Team</dt><dd>6 designers I led, 12 developers</dd></div>
+        <div><dt>Role</dt><dd>Lead Product Designer,<br>also acting as Product Owner</dd></div>
+        <div><dt>Team</dt><dd>6 designers I led,<br>12 developers</dd></div>
         <div><dt>Timeline</dt><dd>Jan 2025 – May 2026</dd></div>
-        <div><dt>Status</dt><dd>Client-validated. Transactions start January 2027</dd></div>
+        <div><dt>Status</dt><dd>Client-validated.<br>Transactions start January 2027.</dd></div>
       </dl>
     </div>
   </header>
@@ -195,7 +201,7 @@ a:hover>.up{animation:hop .6s var(--out)}
     <div class="quick" aria-label="Quick read" data-sr>
       <div><h2>The problem</h2><p>Citizens had to know which of 50+ public entities owned their request. Every new digital service meant a new development project.</p></div>
       <div><h2>My role</h2><p>I owned the product end to end: scope, structure, design team, backlog and delivery with the developers.</p></div>
-      <div><h2>The outcome</h2><p>Validated by the client, with 150 services ready for launch. The same client then asked me to lead their next product.</p></div>
+      <div><h2>The outcome</h2><p>Validated by the client, with 150 services ready for launch. The same client then asked me to lead their next product, the <a class="ul" href="employee-portal.html">Employee Portal</a>.</p></div>
     </div>
   </div>
 
@@ -232,13 +238,12 @@ a:hover>.up{animation:hop .6s var(--out)}
 
   <section aria-labelledby="decisions">
     <div class="wrap">
-      <div class="grid"><p class="label">Decisions</p><h3 id="decisions" data-sr>Three calls that <span class="g">shaped the product.</span></h3></div>
-      <div style="margin-top:48px">
+      <h2 class="label" id="decisions">Key decisions</h2>
+      <div style="margin-top:32px">
 
         <div class="dec">
           <div data-sr>
-            <p class="n">1</p>
-            <h4>Question the scope before designing it</h4>
+            <h3>Question the scope before designing it</h3>
             <p>The brief listed features. Discovery showed what citizens and operators needed. <b>Every requirement cut before visual design was one less thing to design, build and test.</b></p>
           </div>
           <figure data-curtain>
@@ -249,9 +254,8 @@ a:hover>.up{animation:hop .6s var(--out)}
 
         <div class="dec">
           <div data-sr>
-            <p class="n">2</p>
-            <h4>One request, the same states, in every channel</h4>
-            <p>Web, app and assisted-service desk share one set of request states and one history. <b>A citizen who starts at a desk and checks on a phone sees the same story the operator sees.</b></p>
+            <h3>One way to handle a request, for 50+ entities</h3>
+            <p>Each entity had its own steps and its own names for the same states. I proposed one lifecycle and one history, worked it through with the entities in the requirements workshops, and the client signed it off. <b>So a citizen who starts at a desk and checks on a phone sees the same story the operator sees.</b></p>
           </div>
           <figure data-curtain>
             <div class="pair">
@@ -264,8 +268,7 @@ a:hover>.up{animation:hop .6s var(--out)}
 
         <div class="dec">
           <div data-sr>
-            <p class="n">3</p>
-            <h4>Publish services by configuration</h4>
+            <h3>Publish services by configuration</h3>
             <p>A form builder and one publishing flow let each entity add a service with its own fields, rules and approvals. <b>Going from 150 to 300 services in a year only works if a new service is a setting, not a project.</b></p>
           </div>
           <figure data-curtain>
@@ -280,26 +283,13 @@ a:hover>.up{animation:hop .6s var(--out)}
 
   <section aria-labelledby="self">
     <div class="wrap">
-      <div class="grid"><p class="label">Self-service</p><div class="body"><h3 id="self" data-sr>A new service, <span class="g">without a developer.</span></h3><p data-sr>This is what makes 300 services possible. Each public entity digitises its own service in the back office, sends it for approval and launches it, using the same publishing flow as everyone else.</p></div></div>
+      <div class="grid"><p class="label">Self-service</p><div class="body"><h3 id="self" data-sr>A new service, <span class="g">without a developer.</span></h3><p data-sr>Each public entity digitises its own service in the back office, sends it for approval and launches it, with the same publishing flow as everyone else. That is how 150 services can become 300.</p></div></div>
       <ol class="flow">
         <li data-sr><div class="frame"><img src="assets/sp/hf-cfg-builder.webp" alt="Form builder in the back office, with fields dragged into the form and editors chosen" width="1800" height="1366" loading="lazy"></div><p class="cap"><b>Build the form</b><span>The entity drags fields into the form and invites colleagues to edit it.</span></p></li>
         <li data-sr><div class="frame"><img src="assets/sp/hf-g-frm-list.webp" alt="Forms list with draft, in validation and published states, and versions" width="1800" height="1403" loading="lazy"></div><p class="cap"><b>Send it for approval</b><span>Every form goes through validation, and every version keeps its state.</span></p></li>
         <li data-sr><div class="frame"><img src="assets/sp/hf-g-frm-associate.webp" alt="Dialog linking an approved form to a service in the catalogue" width="1800" height="1125" loading="lazy"></div><p class="cap"><b>Link it to a service</b><span>Once approved, the form is attached to a service in the catalogue.</span></p></li>
         <li data-sr><div class="frame"><img src="assets/sp/hf-cfg-service.webp" alt="Service settings with homepage highlight, SLA and alerts" width="1800" height="1441" loading="lazy"></div><p class="cap"><b>Configure and launch</b><span>The entity sets the deadlines, alerts and homepage highlight, and the service goes live.</span></p></li>
       </ol>
-    </div>
-  </section>
-
-  <section aria-labelledby="moment">
-    <div class="wrap grid">
-      <p class="label">The hard moment</p>
-      <div class="body">
-        <h3 id="moment" data-sr>The form is easy. <span class="g">The rejected document is not.</span></h3>
-        <p data-sr>When a document is rejected, the citizen sees why and replaces it on the spot, without calling anyone. The request keeps its place and its history.</p>
-        <figure style="margin-top:32px" data-curtain>
-          <div class="frame"><img src="assets/sp/hf-cj-5-replace.webp" alt="Documentation tab with a rejected document, the reason and a file replaced" width="1800" height="1407" loading="lazy"></div>
-        </figure>
-      </div>
     </div>
   </section>
 
@@ -313,8 +303,8 @@ a:hover>.up{animation:hop .6s var(--out)}
         <li><b>7</b><span>user profiles, from citizen to platform admin, each with its own permissions</span></li>
         <li><b>6</b><span>connected products: portal, app, chatbot, assisted desk, back office and form builder</span></li>
         <li><b>~70%</b><span>less time to audit the inherited design system, with Claude connected to Figma (estimate)</span></li>
-        <li><b>WCAG 2.1 AA</b><span>tested with screen readers, as the law requires</span></li>
-        <li><b>Next product</b><span>The client asked me to lead their Employee Portal</span></li>
+        <li><b>AA</b><span>WCAG 2.1 compliance, tested with screen readers, as the law requires</span></li>
+        <li><b>+1</b><span>product: the client asked me to lead their <a class="ul" href="employee-portal.html">Employee Portal</a></span></li>
       </ul>
       <p class="note">Usage figures come after the January 2027 launch.</p>
     </div>
