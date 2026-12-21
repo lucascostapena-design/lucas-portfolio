@@ -86,10 +86,10 @@ h2 .g{color:var(--gh)}
 .photo{width:min(242px,100%);aspect-ratio:242/341;overflow:hidden;background:var(--panel)}
 .photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
 .sig{display:block;width:150px;height:auto;margin-top:28px}
-.focus{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:48px}
-.focus h3{font-size:13px;font-weight:500;color:var(--soft);letter-spacing:-.01em;padding-bottom:12px;border-bottom:1px solid var(--ink)}
-.focus ul{list-style:none}
-.focus li{font-size:clamp(17px,1.5vw,20px);font-weight:500;letter-spacing:-.03em;padding:12px 0;border-bottom:1px solid var(--line)}
+.tags{display:grid;grid-template-columns:repeat(3,max-content);gap:10px 40px;margin-top:40px;font-size:clamp(16px,1.3vw,18px);font-weight:500;letter-spacing:-.025em;list-style:none}
+.tags li::before{content:"+ ";color:var(--gh)}
+.tags .w{color:var(--gh)}
+@media (max-width:700px){.tags{grid-template-columns:1fr 1fr;gap:10px 24px}}
 
 /* work */
 .works{display:grid;gap:clamp(64px,7vw,104px)}
@@ -169,7 +169,6 @@ footer{overflow:hidden}
   .grid,.work{grid-template-columns:1fr;gap:28px}
   .work .txt{position:static;max-width:none}
   .facts{grid-template-columns:1fr 1fr}
-  .focus{grid-template-columns:1fr;gap:24px}
   .jh{flex-wrap:wrap}
   .jh .dots{display:none}
   .jh .role{white-space:normal;overflow:visible}
@@ -229,10 +228,7 @@ footer{overflow:hidden}
       <h2 data-sr>What it does. How it’s built. How it looks. <span class="g">I&nbsp;care about all three.</span></h2>
       <p class="lead" data-sr style="--d:.1s">Most products I design start as a tender, a law or a room full of people who disagree. <b>My job is to find what they actually need, get it signed off, and stay with the developers until it’s built.</b> I’ve done it for public administration and multinational companies, in Portuguese, Spanish and English. Years of teaching made me good at explaining every decision to anyone in the room.</p>
       <img class="sig" src="assets/signature.png" alt="Lucas Costa Pena’s signature" width="150" height="91">
-      <div class="focus" data-sr>
-        <div><h3>What I do</h3><ul><li>Product design</li><li>Product ownership</li><li>Design leadership</li></ul></div>
-        <div><h3>Where I do it</h3><ul><li>Public services</li><li>Internal platforms</li><li>Enterprise tools</li></ul></div>
-      </div>
+      <ul class="tags" data-sr><li>Product design</li><li>Product ownership</li><li>Design leadership</li><li class="w">Public services</li><li class="w">Internal platforms</li><li class="w">Enterprise tools</li></ul>
     </div>
   </div>
   </div></section>
