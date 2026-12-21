@@ -64,9 +64,11 @@ h1 .g{color:var(--gh)}
 .rot .w.out{animation:wout 1s var(--ease) forwards}
 @keyframes win{from{transform:translateY(110%)}to{transform:none}}
 @keyframes wout{from{transform:none}to{transform:translateY(-110%)}}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:clamp(36px,5vh,56px);font-size:14px;opacity:0;transition:opacity 1s var(--out) .9s}
+.facts{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:24px 40px;margin-top:clamp(36px,5vh,56px);font-size:14px;opacity:0;transition:opacity 1s var(--out) .9s}
 .ready .facts{opacity:1}
 .facts dt{color:var(--soft)}
+.facts dd{white-space:nowrap}
+@media (max-width:900px){.facts dd{white-space:normal}}
 .facts .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#16A34A;margin-right:7px;vertical-align:1px}
 
 /* sections */
@@ -208,6 +210,7 @@ footer{overflow:hidden}
     </h1>
     <dl class="facts">
       <div><dt>Role</dt><dd>Lead Product Designer</dd></div>
+      <div><dt>How far I go</dt><dd>From discovery to launch, with engineering</dd></div>
       <div><dt>Based in</dt><dd>Badajoz, Spain · remote or hybrid</dd></div>
       <div><dt>Status</dt><dd><span class="dot"></span>Available now</dd></div>
     </dl>
