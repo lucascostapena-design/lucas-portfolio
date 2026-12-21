@@ -89,10 +89,18 @@ h3 .g{color:var(--gh)}
 .dec p b{color:var(--ink);font-weight:500}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 
+
+/* self-service flow */
+.flow{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:40px 24px;margin-top:48px;counter-reset:f}
+.flow li{counter-increment:f}
+.flow .cap{margin-top:16px;display:grid;grid-template-columns:28px 1fr;gap:4px 8px;font-size:15px;color:var(--body)}
+.flow .cap::before{content:counter(f);grid-row:span 2;width:24px;height:24px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:500;color:var(--ink)}
+.flow .cap b{color:var(--ink);font-weight:500}
+
 /* outcome */
-.nums{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin-top:40px;border-top:1px solid var(--line)}
+.nums{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:40px;border-top:1px solid var(--line)}
 .nums li{padding:24px 24px 24px 0;border-bottom:1px solid var(--line)}
-.nums li:not(:nth-child(3n+1)){padding-left:24px;border-left:1px solid var(--line)}
+.nums li:not(:nth-child(4n+1)){padding-left:24px;border-left:1px solid var(--line)}
 .nums b{display:block;font-size:clamp(2rem,3.6vw,3rem);font-weight:500;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
 .nums span{display:block;margin-top:10px;font-size:14px;color:var(--body);max-width:30ch}
 .note{margin-top:16px;font-size:13px;color:var(--soft)}
@@ -127,8 +135,9 @@ h3 .g{color:var(--gh)}
   .grid,.dec{grid-template-columns:1fr;gap:20px}
   .owned{grid-template-columns:1fr}
   .pair{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr}
   .nums{grid-template-columns:1fr 1fr}
-  .nums li:not(:nth-child(3n+1)){padding-left:0;border-left:0}
+  .nums li:not(:nth-child(4n+1)){padding-left:0;border-left:0}
   .nums li:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}
   .full{grid-template-columns:1fr}
   .close{flex-direction:column}
@@ -158,7 +167,7 @@ h3 .g{color:var(--gh)}
       <dl class="facts">
         <div><dt>Role</dt><dd>Lead Product Designer, with Product Owner responsibilities</dd></div>
         <div><dt>Team</dt><dd>6 designers I led, 12 developers</dd></div>
-        <div><dt>Timeline</dt><dd>Dec 2024 – May 2026</dd></div>
+        <div><dt>Timeline</dt><dd>Jan 2025 – May 2026</dd></div>
         <div><dt>Status</dt><dd>Client-validated. Transactions start January 2027</dd></div>
       </dl>
     </div>
@@ -181,7 +190,7 @@ h3 .g{color:var(--gh)}
     <div class="wrap grid">
       <p class="label">My role</p>
       <div class="body">
-        <h3 id="role" data-sr>What I owned, <span class="g">and what I did myself.</span></h3>
+        <h3 id="role" data-sr>What I owned <span class="g">from tender to production.</span></h3>
         <ul class="owned" data-sr>
           <li><b>Scope</b>Read the 130-page tender, led discovery with the public bodies and service operators, and challenged what the tender asked for.</li>
           <li><b>Structure</b>Defined one request lifecycle, seven user profiles and how services are published.</li>
@@ -256,6 +265,18 @@ h3 .g{color:var(--gh)}
     </div>
   </section>
 
+  <section aria-labelledby="self">
+    <div class="wrap">
+      <div class="grid"><p class="label">Self-service</p><div class="body"><h3 id="self" data-sr>A new service, <span class="g">without a developer.</span></h3><p data-sr>This is what makes 300 services possible. Each public body digitises its own service in the back office, sends it for approval and launches it, using the same publishing flow as everyone else.</p></div></div>
+      <ol class="flow">
+        <li data-sr><div class="frame"><img src="assets/sp/hf-cfg-builder.webp" alt="Form builder in the back office, with fields dragged into the form and editors chosen" width="1800" height="1366" loading="lazy"></div><p class="cap"><b>Build the form</b><span>The body drags fields into the form and invites colleagues to edit it.</span></p></li>
+        <li data-sr><div class="frame"><img src="assets/sp/hf-g-frm-list.webp" alt="Forms list with draft, in validation and published states, and versions" width="1800" height="1403" loading="lazy"></div><p class="cap"><b>Send it for approval</b><span>Every form goes through validation, and every version keeps its state.</span></p></li>
+        <li data-sr><div class="frame"><img src="assets/sp/hf-g-frm-associate.webp" alt="Dialog linking an approved form to a service in the catalogue" width="1800" height="1125" loading="lazy"></div><p class="cap"><b>Link it to a service</b><span>Once approved, the form is attached to a service in the catalogue.</span></p></li>
+        <li data-sr><div class="frame"><img src="assets/sp/hf-cfg-service.webp" alt="Service settings with homepage highlight, SLA and alerts" width="1800" height="1441" loading="lazy"></div><p class="cap"><b>Configure and launch</b><span>The body sets the deadlines, alerts and homepage highlight, and the service goes live.</span></p></li>
+      </ol>
+    </div>
+  </section>
+
   <section aria-labelledby="moment">
     <div class="wrap grid">
       <p class="label">The hard moment</p>
@@ -274,13 +295,15 @@ h3 .g{color:var(--gh)}
       <div class="grid"><p class="label">Outcome</p><h3 id="outcome" data-sr>Validated, <span class="g">launching January 2027.</span></h3></div>
       <ul class="nums" data-sr>
         <li><b>150</b><span>public services ready for launch in January 2027</span></li>
+        <li><b>300</b><span>services on the roadmap by January 2028, published by the bodies themselves</span></li>
         <li><b>50+</b><span>public bodies publishing their services on one platform</span></li>
+        <li><b>7</b><span>user profiles, from citizen to platform admin, each with its own permissions</span></li>
         <li><b>6</b><span>connected products: portal, app, chatbot, assisted desk, back office and form builder</span></li>
         <li><b>~70%</b><span>less time to audit the inherited design system, with Claude connected to Figma (estimate)</span></li>
         <li><b>WCAG 2.1 AA</b><span>tested with screen readers, as the law requires</span></li>
         <li><b>Next product</b><span>The client asked me to lead their Employee Portal</span></li>
       </ul>
-      <p class="note">Usage figures come after the January 2027 launch. 300 services are planned by January 2028.</p>
+      <p class="note">Usage figures come after the January 2027 launch.</p>
     </div>
   </section>
 
