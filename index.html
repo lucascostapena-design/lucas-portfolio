@@ -3,6 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Lucas Costa Pena — Lead Product Designer">
+<meta property="og:description" content="Designer by trade. Translator by nature. Public services, internal platforms and enterprise tools, from discovery to delivery.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>Lucas Costa Pena — Lead Product Designer</title>
 <meta name="description" content="Lead Product Designer. Public services, internal platforms and enterprise tools, from discovery to delivery.">
 <meta name="claude:search" content="Product designer portfolio home page on a white background: a large black and grey headline with a rotating word, an about section with a photo and a handwritten signature, selected case studies with screenshots, recommendations in grey speech bubbles with avatars, a compact AI section, a list of past roles with small logos, and a footer with a very large name.">
@@ -27,6 +33,11 @@ a:hover>.pl{transform:rotate(90deg)}
 a:hover>.up{animation:hop .6s var(--out)}
 @keyframes hop{0%{transform:none}35%{transform:translateY(-5px)}100%{transform:none}}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:12px;top:-48px;z-index:50;background:var(--ink);color:#fff;padding:8px 12px;border-radius:6px;font-size:14px}
+.skip:focus{top:12px}
+[id]{scroll-margin-top:88px}
+html{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+h2,h3{text-wrap:pretty}
 
 /* nav */
 .nav{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
@@ -62,7 +73,7 @@ h1 .g{color:var(--gh)}
 section{padding:0 0 clamp(48px,8vw,120px)}
 .inner{border-top:1px solid var(--line);padding-top:clamp(72px,8.33vw,120px)}
 .grid{display:grid;grid-template-columns:1fr 2fr;gap:clamp(32px,5.5vw,80px);align-items:start}
-.label{font-size:15px;font-weight:500;margin-bottom:32px}
+.label{font-size:15px;font-weight:500;letter-spacing:-.02em;line-height:1.5;margin-bottom:32px}
 h2{font-size:clamp(2.1rem,4.7vw,4.25rem);font-weight:500;line-height:1;letter-spacing:-.045em}
 h2 .g{color:var(--gh)}
 .lead{max-width:600px;margin-top:28px;font-size:16px;line-height:1.55;color:var(--body)}
@@ -112,15 +123,8 @@ a.work:hover h3 span{background-size:100% 1px}
 .bubble{background:#F3F4F6;border-radius:14px;padding:14px 16px;font-size:15px;line-height:1.45;letter-spacing:-.015em;color:var(--ink)}
 .who{grid-column:2;margin-top:-2px;font-size:13px;color:var(--soft);padding-left:16px}
 .recs:hover .rec:not(:hover){opacity:.35}
-.recs-more{font-size:14px;color:var(--soft);margin-top:8px}
+.recs-more{font-size:14px;color:var(--soft);margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}
 .recs-more a{color:var(--ink);font-weight:500}
-
-/* ai rows */
-.rows{margin-top:48px;border-top:1px solid var(--line)}
-.row{display:grid;grid-template-columns:1fr auto;gap:8px 24px;padding:22px 0;border-bottom:1px solid var(--line)}
-.row b{font-size:28px;font-weight:500;letter-spacing:-.04em}
-.row span{grid-column:1;font-size:14px;color:var(--body)}
-.row em{grid-row:1;grid-column:2;font-style:normal;font-size:14px;color:var(--soft);white-space:nowrap;align-self:baseline}
 
 /* experience */
 .exp{list-style:none;margin-top:40px}
@@ -165,6 +169,7 @@ footer{overflow:hidden}
   .tags{grid-template-columns:1fr 1fr}
   .jh{flex-wrap:wrap}
   .jh .dots{display:none}
+  .jh .role{white-space:normal;overflow:visible}
   .job{grid-template-columns:28px 1fr}
   .job time{grid-column:2;grid-row:2;padding:2px 0 0;font-size:14px}
   .job p{grid-row:3}
@@ -181,6 +186,7 @@ footer{overflow:hidden}
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+<a class="skip" href="#top">Skip to content</a>
 
 <nav class="nav" aria-label="Main">
   <div class="wrap">
@@ -212,11 +218,11 @@ footer{overflow:hidden}
   <div class="wrap inner grid">
     <div>
       <p class="label" data-sr>About me</p>
-      <div class="photo" data-curtain><img src="assets/me.webp" alt="Lucas Costa Pena" loading="lazy"></div>
+      <div class="photo" data-curtain><img src="assets/me.webp" alt="Lucas Costa Pena" width="960" height="1200" loading="lazy"></div>
     </div>
     <div>
       <h2 data-sr>What it does. How it’s built. How it looks. <span class="g">I care about all three.</span></h2>
-      <p class="lead" data-sr style="--d:.1s">Most products I design start as a tender, a law or a room full of people who disagree. <b>My job is to find what they actually need, get it signed off, and stay with the developers until it’s built.</b> I’ve done it for public administration and multinational companies, in Portuguese, Spanish and English. Years of teaching taught me to explain every decision to anyone in the room.</p>
+      <p class="lead" data-sr style="--d:.1s">Most products I design start as a tender, a law or a room full of people who disagree. <b>My job is to find what they actually need, get it signed off, and stay with the developers until it’s built.</b> I’ve done it for public administration and multinational companies, in Portuguese, Spanish and English. I still do the work myself: the workshops, the screens in Figma, the user stories. Teaching made me good at explaining every decision to anyone in the room.</p>
       <img class="sig" src="assets/signature.png" alt="Lucas Costa Pena’s signature" width="150" height="91">
       <div class="tags" data-sr><span>Product design</span><span>Product ownership</span><span>Design leadership</span></div>
       <div class="tags" data-sr><span>Public services</span><span>Internal platforms</span><span>Enterprise tools</span></div>
@@ -226,7 +232,7 @@ footer{overflow:hidden}
 
 <section id="work">
   <div class="wrap inner">
-    <p class="label" data-sr>Selected work</p>
+    <h2 class="label" data-sr>Selected work</h2>
     <div class="works">
 
       <a class="work" href="services-portal.html" data-cursor="See the case">
@@ -234,16 +240,16 @@ footer{overflow:hidden}
           <h3><span>One front door to a regional government’s public services</span></h3>
           <p>A citizen portal and its back office, built so 50+ public entities can set up their own services without a developer.</p>
         </div>
-        <span class="shot full" data-curtain><span class="tagsov"><span>Public sector</span><span>Desktop &amp; mobile</span><span>Launching Jan 2027</span></span><span class="pic"><img src="assets/sp/hf-hero.webp" alt="Services Portal on desktop and mobile" loading="lazy"></span></span>
+        <span class="shot full" data-curtain><span class="tagsov"><span>Public sector</span><span>Desktop &amp; mobile</span><span>Launching Jan 2027</span></span><span class="pic"><img src="assets/sp/hf-hero.webp" alt="Services Portal on desktop and mobile" width="1600" height="1000" loading="lazy"></span></span>
       </a>
 
       <div class="work soon" data-cursor="Coming this week">
         <div class="txt" data-sr>
           <h3><span>One workplace for a whole regional administration</span></h3>
-          <p>Ten modules, from knowledge and search to requests and approvals, for a potential 18,000 civil servants. The client asked for me to lead it.</p>
+          <p>Ten modules, from knowledge and search to requests and approvals, for a potential 18,000 civil servants. The client asked me to lead it.</p>
           <span class="go-soon">Case study coming this week</span>
         </div>
-        <span class="shot" data-curtain><span class="tagsov"><span>Public sector</span><span>Desktop</span><span>Awaiting go-live</span></span><span class="pic"><img src="assets/colab-hero.webp" alt="Employee Portal home screen" loading="lazy"></span></span>
+        <span class="shot" data-curtain><span class="tagsov"><span>Public sector</span><span>Desktop</span><span>Awaiting go-live</span></span><span class="pic"><img src="assets/colab-hero.webp" alt="Employee Portal home screen" width="1600" height="1844" loading="lazy"></span></span>
       </div>
 
       <div class="work soon" data-cursor="Coming this week">
@@ -252,7 +258,7 @@ footer{overflow:hidden}
           <p>A decision-support tool for a global seed company’s planners, tested in six sessions with planners in five countries.</p>
           <span class="go-soon">Case study coming this week</span>
         </div>
-        <span class="shot" data-curtain><span class="tagsov"><span>Private sector</span><span>Desktop</span><span>In use in 8 countries</span></span><span class="pic"><img src="assets/bs-dashboard.webp" alt="Batch Selection Tool dashboard" loading="lazy"></span></span>
+        <span class="shot" data-curtain><span class="tagsov"><span>Private sector</span><span>Desktop</span><span>In use in 8 countries</span></span><span class="pic"><img src="assets/bs-dashboard.webp" alt="Batch Selection Tool dashboard" width="1920" height="1080" loading="lazy"></span></span>
       </div>
 
     </div>
@@ -261,20 +267,6 @@ footer{overflow:hidden}
 
 
 
-<section id="ai">
-  <div class="wrap inner grid">
-    <p class="label" data-sr>AI in my process</p>
-    <div>
-      <h2 data-sr>AI reads. <span class="g">I decide.</span></h2>
-      <p class="lead" data-sr>It reads the documents and drafts the paperwork. Client data stays anonymised, and nothing reaches a client or a developer before I’ve reviewed it.</p>
-      <div class="rows" data-sr>
-        <div class="row"><b>3 days</b><span>to analyse a 130-page tender, against an estimated two weeks by hand</span><em>Tender analysis</em></div>
-        <div class="row"><b>~70%</b><span>less time to audit an inherited design system, with Claude connected to Figma (estimate)</span><em>Design-system audit</em></div>
-        <div class="row"><b>One source</b><span>for the client’s reports and the developers’ Jira stories</span><em>Documentation</em></div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <section id="experience">
   <div class="wrap inner grid">
@@ -282,13 +274,13 @@ footer{overflow:hidden}
     <div>
       <h2 data-sr>Consultancy, studios <span class="g">and the classroom.</span></h2>
       <ul class="exp" data-sr>
-        <li class="job"><span class="logo"><img src="assets/logos/askblue.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b>askblue</b><span class="role">SC / Lead Product Designer</span><span class="dots"></span></div><time>2023 — 2026</time><p>Led the design of enterprise and B2B products for public administration and international companies.</p></li>
-        <li class="job"><span class="logo"><img src="assets/logos/lsd.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b>Lisbon School of Design</b><span class="role">UX/UI Design Lecturer</span><span class="dots"></span></div><time>2022 — 2024</time><p>Taught usability, UX and interface design, from user-centred methods to accessibility.</p></li>
-        <li class="job"><span class="logo"><img src="assets/logos/monday.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b>Monday</b><span class="role">Trainer · Human-Centred Design</span><span class="dots"></span></div><time>2023</time><p>Trained teams inside large companies in Design Thinking, Design Sprint and Lean UX, in Europe, Africa and South America.</p></li>
-        <li class="job"><span class="logo"><img src="assets/logos/moi.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b>Mói Studio</b><span class="role">UX/UI Design Consultant</span><span class="dots"></span></div><time>2022 — 2023</time><p>User research, UX and UI for banking, media and health clients, presented to stakeholders in workshops.</p></li>
-        <li class="job"><span class="logo"><img src="assets/logos/guda.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b>GUDA</b><span class="role">Senior Designer</span><span class="dots"></span></div><time>2019 — 2023</time><p>Design strategy and graphic design for national and international organisations, including European-funded projects.</p></li>
-        <li class="job"><span class="logo"><img src="assets/logos/ismat.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b>ISMAT</b><span class="role">Design Lecturer</span><span class="dots"></span></div><time>2020 — 2023</time><p>Taught digital design on the design degree: UI for apps, creative code, motion and the final-degree project.</p></li>
-        <li class="job"><span class="logo"><img src="assets/logos/ciec.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b>CiEC</b><span class="role">Senior Researcher in Design Thinking</span><span class="dots"></span></div><time>2018 — 2022</time><p>80+ Design Thinking workshops with teachers from 20+ school groups, in an EU-funded education project.</p></li>
+        <li class="job"><span class="logo"><img src="assets/logos/askblue.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b translate="no">askblue</b><span class="role">SC / Lead Product Designer</span><span class="dots"></span></div><time>2023 — 2026</time><p>Led the design of enterprise and B2B products for public administration and international companies.</p></li>
+        <li class="job"><span class="logo"><img src="assets/logos/lsd.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b translate="no">Lisbon School of Design</b><span class="role">UX/UI Design Lecturer</span><span class="dots"></span></div><time>2022 — 2024</time><p>Taught usability, UX and interface design, from user-centred methods to accessibility.</p></li>
+        <li class="job"><span class="logo"><img src="assets/logos/monday.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b translate="no">Monday</b><span class="role">Trainer · Human-Centred Design</span><span class="dots"></span></div><time>2023</time><p>Trained teams inside large companies in Design Thinking, Design Sprint and Lean UX, in Europe, Africa and South America.</p></li>
+        <li class="job"><span class="logo"><img src="assets/logos/moi.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b translate="no">Mói Studio</b><span class="role">UX/UI Design Consultant</span><span class="dots"></span></div><time>2022 — 2023</time><p>User research, UX and UI for banking, media and health clients, presented to stakeholders in workshops.</p></li>
+        <li class="job"><span class="logo"><img src="assets/logos/guda.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b translate="no">GUDA</b><span class="role">Senior Designer</span><span class="dots"></span></div><time>2019 — 2023</time><p>Design strategy and graphic design for national and international organisations, including European-funded projects.</p></li>
+        <li class="job"><span class="logo"><img src="assets/logos/ismat.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b translate="no">ISMAT</b><span class="role">Design Lecturer</span><span class="dots"></span></div><time>2020 — 2023</time><p>Taught digital design on the design degree: UI for apps, creative code, motion and the final-degree project.</p></li>
+        <li class="job"><span class="logo"><img src="assets/logos/ciec.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b translate="no">CiEC</b><span class="role">Senior Researcher in Design Thinking</span><span class="dots"></span></div><time>2018 — 2022</time><p>80+ Design Thinking workshops with teachers from 20+ school groups, in an EU-funded education project.</p></li>
       </ul>
       <p class="edu" data-sr>MA Design, University for the Creative Arts (UK) · Communication Design, Universidade Lusófona (PT)</p>
     </div>
@@ -297,7 +289,7 @@ footer{overflow:hidden}
 
 <section id="recommendations">
   <div class="wrap inner grid">
-    <p class="label" data-sr>What people say</p>
+    <h2 class="label" data-sr>What people say</h2>
     <div>
       <div class="recs" data-sr>
       <figure class="rec">
