@@ -127,7 +127,9 @@ a.work:hover h3 span{background-size:100% 1px}
 .job{display:grid;grid-template-columns:28px minmax(0,1fr) auto;column-gap:14px;padding:16px 0;transition:opacity .35s var(--out)}
 .exp:hover .job:not(:hover){opacity:.35}
 .logo{width:28px;height:28px;border-radius:7px;background:var(--panel);display:grid;place-items:center;font-size:12px;font-weight:600;color:var(--soft);margin-top:-2px;overflow:hidden}
-.logo img{width:100%;height:100%;object-fit:contain}
+.logo img{width:100%;height:100%;object-fit:cover}
+.logo{box-shadow:inset 0 0 0 1px rgba(11,13,18,.08)}
+.logo img{mix-blend-mode:multiply}
 .jh{display:flex;align-items:baseline;gap:10px;font-size:17px;min-width:0}
 .jh b{font-weight:500;white-space:nowrap}
 .jh .role{color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -280,13 +282,13 @@ footer{overflow:hidden}
     <div>
       <h2 data-sr>Consultancy, studios <span class="g">and the classroom.</span></h2>
       <ul class="exp" data-sr>
-        <li class="job"><span class="logo" aria-hidden="true">a</span><div class="jh"><b>askblue</b><span class="role">SC / Lead Product Designer</span><span class="dots"></span></div><time>2023 — 2026</time><p>Led the design of enterprise and B2B products for public administration and international companies.</p></li>
-        <li class="job"><span class="logo" aria-hidden="true">L</span><div class="jh"><b>Lisbon School of Design</b><span class="role">UX/UI Design Lecturer</span><span class="dots"></span></div><time>2022 — 2024</time><p>Taught usability, UX and interface design, from user-centred methods to accessibility.</p></li>
-        <li class="job"><span class="logo" aria-hidden="true">M</span><div class="jh"><b>Monday</b><span class="role">Trainer · Human-Centred Design</span><span class="dots"></span></div><time>2023</time><p>Trained teams inside large companies in Design Thinking, Design Sprint and Lean UX, in Europe, Africa and South America.</p></li>
-        <li class="job"><span class="logo" aria-hidden="true">M</span><div class="jh"><b>Mói Studio</b><span class="role">UX/UI Design Consultant</span><span class="dots"></span></div><time>2022 — 2023</time><p>User research, UX and UI for banking, media and health clients, presented to stakeholders in workshops.</p></li>
-        <li class="job"><span class="logo" aria-hidden="true">G</span><div class="jh"><b>GUDA</b><span class="role">Senior Designer</span><span class="dots"></span></div><time>2019 — 2023</time><p>Design strategy and graphic design for national and international organisations, including European-funded projects.</p></li>
-        <li class="job"><span class="logo" aria-hidden="true">I</span><div class="jh"><b>ISMAT</b><span class="role">Design Lecturer</span><span class="dots"></span></div><time>2020 — 2023</time><p>Taught digital design on the design degree: UI for apps, creative code, motion and the final-degree project.</p></li>
-        <li class="job"><span class="logo" aria-hidden="true">C</span><div class="jh"><b>CiEC</b><span class="role">Senior Researcher in Design Thinking</span><span class="dots"></span></div><time>2018 — 2022</time><p>80+ Design Thinking workshops with teachers from 20+ school groups, in an EU-funded education project.</p></li>
+        <li class="job"><span class="logo"><img src="assets/logos/askblue.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b>askblue</b><span class="role">SC / Lead Product Designer</span><span class="dots"></span></div><time>2023 — 2026</time><p>Led the design of enterprise and B2B products for public administration and international companies.</p></li>
+        <li class="job"><span class="logo"><img src="assets/logos/lsd.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b>Lisbon School of Design</b><span class="role">UX/UI Design Lecturer</span><span class="dots"></span></div><time>2022 — 2024</time><p>Taught usability, UX and interface design, from user-centred methods to accessibility.</p></li>
+        <li class="job"><span class="logo"><img src="assets/logos/monday.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b>Monday</b><span class="role">Trainer · Human-Centred Design</span><span class="dots"></span></div><time>2023</time><p>Trained teams inside large companies in Design Thinking, Design Sprint and Lean UX, in Europe, Africa and South America.</p></li>
+        <li class="job"><span class="logo"><img src="assets/logos/moi.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b>Mói Studio</b><span class="role">UX/UI Design Consultant</span><span class="dots"></span></div><time>2022 — 2023</time><p>User research, UX and UI for banking, media and health clients, presented to stakeholders in workshops.</p></li>
+        <li class="job"><span class="logo"><img src="assets/logos/guda.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b>GUDA</b><span class="role">Senior Designer</span><span class="dots"></span></div><time>2019 — 2023</time><p>Design strategy and graphic design for national and international organisations, including European-funded projects.</p></li>
+        <li class="job"><span class="logo"><img src="assets/logos/ismat.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b>ISMAT</b><span class="role">Design Lecturer</span><span class="dots"></span></div><time>2020 — 2023</time><p>Taught digital design on the design degree: UI for apps, creative code, motion and the final-degree project.</p></li>
+        <li class="job"><span class="logo"><img src="assets/logos/ciec.png" alt="" width="28" height="28" loading="lazy"></span><div class="jh"><b>CiEC</b><span class="role">Senior Researcher in Design Thinking</span><span class="dots"></span></div><time>2018 — 2022</time><p>80+ Design Thinking workshops with teachers from 20+ school groups, in an EU-funded education project.</p></li>
       </ul>
       <p class="edu" data-sr>MA Design, University for the Creative Arts (UK) · Communication Design, Universidade Lusófona (PT)</p>
     </div>
