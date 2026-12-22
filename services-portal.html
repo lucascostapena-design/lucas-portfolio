@@ -190,6 +190,13 @@ a:hover>.up{animation:hop .6s var(--out)}
 .nb{white-space:nowrap;display:inline!important;margin:0!important;padding:0!important;font:inherit!important;color:inherit!important}
 .nums span,.steps span{text-wrap:balance}
 @media (max-width:900px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ask{display:grid;gap:12px;justify-items:center}
+.ask .or{font-size:13px;color:#565D6A}
+.ask .copy{border:0;padding:0;color:inherit;text-decoration:underline;text-underline-offset:3px;min-height:0}
+.ask .copy:hover{color:var(--ink)}
+.ask .copy.done{color:#15803D}
+@media (max-width:900px){.ask{justify-items:start}}
+@media (pointer:coarse){.ask .copy{padding:12px 4px;margin:-12px -4px}}
 </style>
 <script>addEventListener('pagereveal',function(e){if(e.viewTransition)document.documentElement.classList.add('vt')})</script>
 
@@ -335,7 +342,7 @@ a:hover>.up{animation:hop .6s var(--out)}
         <h2 id="full-title">This is the short version.</h2>
         <p>The full case has the early wireframes, more screens and one request followed from start to finish. Just ask and I’ll send it.</p>
       </div>
-      <a class="btn" href="mailto:lucascostapena@gmail.com?subject=Full%20case%3A%20Services%20Portal" target="_blank" rel="noopener">Ask for the full case <span aria-hidden="true">→</span></a>
+      <div class="ask"><a class="btn" href="mailto:lucascostapena@gmail.com?subject=Full%20case%3A%20Services%20Portal&amp;body=Hi%20Lucas%2C%0D%0A%0D%0AI%27ve%20just%20read%20the%20short%20version%20of%20your%20Services%20Portal%20case.%20Could%20you%20send%20me%20the%20full%20one%3F%0D%0A%0D%0AThank%20you%2C%0D%0A" target="_blank" rel="noopener">Ask for the full case <span aria-hidden="true">→</span></a><span class="or">or <button class="copy" type="button" data-copy="lucascostapena@gmail.com">copy my email</button><span class="sr" aria-live="polite"></span></span></div>
     </aside>
 
     <nav class="next" aria-label="Next case">
@@ -361,8 +368,8 @@ a:hover>.up{animation:hop .6s var(--out)}
   /* copy the email: mailto does nothing for people without a mail app */
   [].forEach.call(document.querySelectorAll('.copy'),function(b){
     b.addEventListener('click',function(){
-      var v=b.getAttribute('data-copy'), live=b.nextElementSibling;
-      function ok(){ b.textContent='Copied'; b.classList.add('done'); if(live) live.textContent='Email copied'; setTimeout(function(){ b.textContent='Copy'; b.classList.remove('done'); if(live) live.textContent=''; },2000); }
+      var v=b.getAttribute('data-copy'), live=b.nextElementSibling, was=b.getAttribute('data-label')||b.textContent; b.setAttribute('data-label',was);
+      function ok(){ b.textContent='Copied'; b.classList.add('done'); if(live) live.textContent='Email copied'; setTimeout(function(){ b.textContent=was; b.classList.remove('done'); if(live) live.textContent=''; },2000); }
       if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(v).then(ok,function(){}); }
       else { var t=document.createElement('textarea'); t.value=v; document.body.appendChild(t); t.select(); try{ document.execCommand('copy'); ok(); }catch(e){} t.remove(); }
     });
