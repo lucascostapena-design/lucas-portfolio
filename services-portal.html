@@ -102,7 +102,6 @@ h3 .g{color:var(--gh)}
 .pair .frame,.flow .frame{display:grid;place-items:center}
 .pair .frame img,.flow .frame img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
 
-
 /* self-service flow */
 .flow{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:40px 24px;margin-top:48px;counter-reset:f}
 .flow li{counter-increment:f}
@@ -120,7 +119,6 @@ h3 .g{color:var(--gh)}
 
 .learn{font-size:clamp(1.6rem,3vw,2.5rem);font-weight:500;line-height:1.15;letter-spacing:-.035em;max-width:24ch}
 .learn .g{color:var(--gh)}
-
 
 .next{margin-top:clamp(72px,9vw,120px);border-top:1px solid var(--line);padding-top:32px}
 .next .label{margin-bottom:16px;color:var(--soft)}
@@ -235,37 +233,6 @@ a:hover>.up{animation:hop .6s var(--out)}
     </div>
   </div>
 
-  <section aria-labelledby="role">
-    <div class="wrap grid">
-      <p class="label">My role</p>
-      <div class="body">
-        <h3 id="role" data-sr>What I was <span class="g">accountable for.</span></h3>
-        <ul class="owned" data-sr>
-          <li><b>Scope</b>Mapped 130 pages of requirements, led discovery with the public entities and service operators, and challenged the initial scope.</li>
-          <li><b>Structure</b>Defined one request lifecycle, seven user profiles and how services are published.</li>
-          <li><b>Team</b>Led six designers through low-fi, hi-fi and the design system, and reviewed every screen with the client.</li>
-          <li><b>Backlog</b>Wrote the user stories, acceptance criteria and business rules, and prioritised them with the client.</li>
-          <li><b>Delivery</b>Worked with twelve developers through every sprint, from refinement to accessibility testing.</li>
-          <li><b>After hand-over</b>Analysed and designed the client’s change requests, and followed each one to production.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section aria-labelledby="e2e">
-    <div class="wrap">
-      <div class="grid"><p class="label">End to end</p><h3 id="e2e" data-sr>From 130 pages of requirements <span class="g">to 22 sprints.</span></h3></div>
-      <ol class="steps" data-sr>
-        <li><p class="t">Requirements</p><b>130</b><span>pages of requirements mapped feature by feature and profile by profile</span></li>
-        <li><p class="t">Discovery</p><b>12</b><span>requirements workshops with the public entities and service operators</span></li>
-        <li><p class="t">Scope</p><b>~15%</b><span>of the main requirements removed, and more than 25% rewritten</span></li>
-        <li><p class="t">Structure</p><b>~90</b><span>low-fi screens across 7 product areas, all reviewed with the client</span></li>
-        <li><p class="t">Design</p><b>8</b><span>co-creation sessions in high fidelity, on an accessible design system</span></li>
-        <li><p class="t">Delivery</p><b>22</b><span>sprints and 60+ refinements with twelve developers</span></li>
-      </ol>
-    </div>
-  </section>
-
   <section aria-labelledby="decisions">
     <div class="wrap">
       <h2 class="label" id="decisions">Key decisions</h2>
@@ -296,29 +263,41 @@ a:hover>.up{animation:hop .6s var(--out)}
           </figure>
         </div>
 
-        <div class="dec">
-          <div data-sr>
-            <h3>Publish services by configuration</h3>
-            <p>A form builder and one publishing flow let each entity add a service with its own fields, rules and approvals.</p>
-          </div>
-          <figure data-curtain>
-            <div class="frame"><img src="assets/sp/hf-req-flow.webp" alt="Process map of publishing a service across six systems" width="990" height="707" loading="lazy"></div>
-            <figcaption>Publishing a service, mapped across six systems before it was designed.</figcaption>
-          </figure>
-        </div>
-
       </div>
     </div>
   </section>
 
   <section aria-labelledby="self">
     <div class="wrap">
-      <div class="grid"><p class="label">Self-service</p><div class="body"><h3 id="self" data-sr>A new service, <span class="g">without a developer.</span></h3><p data-sr>Each public entity digitises its own service in the back office, sends it for approval and launches it, with the same publishing flow as everyone else. That is how 150 services can become 300.</p></div></div>
+      <div class="grid"><p class="label">Self-service</p><div class="body"><h3 id="self" data-sr>A new service, <span class="g">without a developer.</span></h3><p data-sr>Every new digital service used to be a development project. With the form builder, each entity builds its own service in the back office, sends it for approval and launches it. That is how 150 services can become 300.</p></div></div>
       <ol class="flow">
         <li data-sr><div class="frame"><img src="assets/sp/hf-cfg-builder.webp" alt="Form builder in the back office, with fields dragged into the form and editors chosen" width="1800" height="1366" loading="lazy"></div><p class="cap"><b>Build the form</b><span>The entity drags fields into the form and invites colleagues to edit it.</span></p></li>
         <li data-sr><div class="frame"><img src="assets/sp/hf-g-frm-list.webp" alt="Forms list with draft, in validation and published states, and versions" width="1800" height="1403" loading="lazy"></div><p class="cap"><b>Send it for approval</b><span>Every form goes through validation, and every version keeps its state.</span></p></li>
         <li data-sr><div class="frame"><img src="assets/sp/hf-g-frm-associate.webp" alt="Dialog linking an approved form to a service in the catalogue" width="1800" height="1125" loading="lazy"></div><p class="cap"><b>Link it to a service</b><span>Once approved, the form is attached to a service in the catalogue.</span></p></li>
         <li data-sr><div class="frame"><img src="assets/sp/hf-cfg-service.webp" alt="Service settings with homepage highlight, SLA and alerts" width="1800" height="1441" loading="lazy"></div><p class="cap"><b>Configure and launch</b><span>The entity sets the deadlines, alerts and homepage highlight, and the service goes live.</span></p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="role">
+    <div class="wrap">
+      <div class="grid"><p class="label">My role</p>
+      <div class="body">
+        <h3 id="role" data-sr>What I was <span class="g">accountable for.</span></h3>
+        <ul class="owned" data-sr>
+          <li><b>Structure</b>Defined one request lifecycle, seven user profiles and how services are published.</li>
+          <li><b>Team</b>Led six designers through low-fi, hi-fi and the design system, and reviewed every screen with the client.</li>
+          <li><b>Backlog</b>Wrote the user stories, acceptance criteria and business rules, and prioritised them with the client.</li>
+          <li><b>After hand-over</b>Analysed and designed the client’s change requests, and followed each one to production.</li>
+        </ul>
+      </div></div>
+      <ol class="steps" data-sr style="margin-top:64px">
+        <li><p class="t">Requirements</p><b>130</b><span>pages of requirements mapped feature by feature and profile by profile</span></li>
+        <li><p class="t">Discovery</p><b>12</b><span>requirements workshops with the public entities and service operators</span></li>
+        <li><p class="t">Scope</p><b>~15%</b><span>of the main requirements removed, and more than 25% rewritten</span></li>
+        <li><p class="t">Structure</p><b>~90</b><span>low-fi screens, all reviewed with the client</span></li>
+        <li><p class="t">Design</p><b>8</b><span>co-creation sessions in high fidelity, on an accessible design system</span></li>
+        <li><p class="t">Delivery</p><b>22</b><span>sprints and 60+ refinements with twelve developers</span></li>
       </ol>
     </div>
   </section>
