@@ -171,7 +171,7 @@ a:hover>.up{animation:hop .6s var(--out)}
 }
 @media (max-width:900px){.nums.three{grid-template-columns:1fr 1fr}.nums.three li:not(:nth-child(3n+1)){padding-left:0;border-left:0}.nums.three li:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}}
 @media (max-width:600px){.rituals,.cons{grid-template-columns:1fr}}
-@media (max-width:560px){.steps{grid-template-columns:1fr 1fr}.steps li{padding-left:0!important;border-left:0!important}}
+@media (max-width:560px){.steps{grid-template-columns:1fr 1fr}.steps li{padding-left:0!important;border-left:0!important;border-top:0;margin-top:0}.steps li:nth-child(n+3){border-top:1px solid var(--line);margin-top:20px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}[data-sr]{opacity:1!important}[data-curtain]::after{display:none}}
 /* constraints */
 .cons{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:40px;border-top:1px solid var(--ink)}
@@ -210,7 +210,8 @@ a:hover>.up{animation:hop .6s var(--out)}
 .dec.wide{grid-template-columns:1fr;gap:32px}
 .dec.wide>div:first-child{max-width:640px}
 .dec.wide .pair .frame{aspect-ratio:16/10}
-.srcs{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;list-style:none}
+.srcs{display:grid;grid-template-columns:repeat(3,max-content);gap:8px;margin-top:28px;list-style:none}
+@media (max-width:600px){.srcs{display:flex;flex-wrap:wrap}}
 .srcs li{font-size:14px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--ink)}
 </style>
 <script>document.documentElement.classList.add('js')</script>
@@ -251,6 +252,20 @@ a:hover>.up{animation:hop .6s var(--out)}
     </div>
   </div>
 
+  <section aria-labelledby="e2e">
+    <div class="wrap">
+      <div class="grid"><p class="label">End to end</p><h3 id="e2e" data-sr>Six weeks, <span class="g">from kick‑off to hand‑over.</span></h3></div>
+      <ol class="steps" data-sr>
+        <li><p class="t">Discovery</p><b>3</b><span>knowledge-sharing sessions with planners and process experts</span></li>
+        <li><p class="t">Co-creation</p><b>2</b><span>workshops to shape the flow with the people who would use it</span></li>
+        <li><p class="t">Story map</p><b>60+</b><span>user stories across six domains, from 17 in the first map</span></li>
+        <li><p class="t">Design</p><b>35</b><span>screens in high fidelity, with acceptance criteria and business rules</span></li>
+        <li><p class="t">Testing</p><b>6</b><span>moderated sessions with planners, covering twelve tasks</span></li>
+        <li><p class="t">Delivery</p><b>6</b><span>development sprints followed with the partner’s developers</span></li>
+      </ol>
+    </div>
+  </section>
+
   <section aria-labelledby="disc">
     <div class="wrap grid">
       <p class="label">Discovery</p>
@@ -276,7 +291,7 @@ a:hover>.up{animation:hop .6s var(--out)}
             <figure><div class="frame"><img src="assets/bs/s02-mps.webp" alt="Final design: the monthly demand in three work queues" width="1920" height="1080" loading="lazy"></div><figcaption>Final: the month’s demand, in three queues.</figcaption></figure>
           </div>
         </div>
-        <div class="dec">
+        <div class="dec wide">
           <div data-sr>
             <h3>Simulate the blend before making it</h3>
             <p>Blending was the step with the most errors. A calculator shows the quality of the blend while the planner adds batches, with every parameter checked against the country’s rules. <b>The tool flags the risk. The planner still makes the decision.</b></p>
@@ -317,23 +332,12 @@ a:hover>.up{animation:hop .6s var(--out)}
     </div>
   </section>
 
-  <section aria-labelledby="delivery">
-    <div class="wrap grid">
-      <p class="label">Hand-over</p>
-      <div class="body">
-        <h3 id="delivery" data-sr>Documentation the developers <span class="g">could build from.</span></h3>
-        <p data-sr>The first story map had 17 stories across six domains. By hand-over it had more than 60, with acceptance criteria and business rules for 35 screens. I wrote the documentation the technology partner built from, then followed six development sprints with their developers.</p>
-      </div>
-    </div>
-  </section>
 
   <section aria-labelledby="outcome">
     <div class="wrap">
       <div class="grid"><p class="label">Outcome</p><h3 id="outcome" data-sr>Launched, <span class="g">in September 2024.</span></h3></div>
-      <ul class="nums three" data-sr>
-        <li><b>6</b><span>weeks from kick-off to hand-over, with testing included</span></li>
-        <li><b>40</b><span>working sessions with the client and the team</span></li>
-        <li><b>60+</b><span>user stories behind 35 designed screens</span></li>
+      <ul class="nums" data-sr>
+        <li><b>40</b><span>working sessions with the client and the team, in six weeks</span></li>
         <li><b>5</b><span>countries where planners tested the prototype</span></li>
         <li><b>8</b><span>countries where the technology partner reports the tool in use</span></li>
         <li><b>55%</b><span>faster planning response, projected by the client from prototype timings</span></li>
