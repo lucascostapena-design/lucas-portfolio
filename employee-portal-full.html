@@ -343,14 +343,14 @@ dialog.lb button:focus-visible{outline:2px solid #fff;outline-offset:2px}
 figcaption .k{color:var(--ink);font-weight:500}
 .nav .end.pf{font-weight:500}
 .onward{margin-top:clamp(72px,9vw,120px)}
-.onward .label{margin-bottom:16px;color:var(--soft)}
+.onward h2{font-size:clamp(1.75rem,3vw,2.5rem);font-weight:500;letter-spacing:-.04em;line-height:1.1;margin-bottom:32px;text-wrap:balance}
+.onward h2 .g{display:block;color:var(--gh)}
 .onward ul{border-top:1px solid var(--ink)}
 .onward li a{display:grid;grid-template-columns:1fr 2fr auto;gap:clamp(16px,5.5vw,80px);align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
 .onward li b{font-size:clamp(1.25rem,1.6vw,1.5rem);font-weight:500;letter-spacing:-.025em}
 .onward li span{color:#4A5160}
 .onward li .arr{color:var(--ink);transition:transform .4s var(--out)}
 .onward li a:hover .arr{transform:translateX(6px)}
-.onward li i{font-style:normal;color:var(--ink)}
 .onward .note{margin-top:20px}
 @media (max-width:640px){.onward li a{grid-template-columns:1fr auto;gap:4px 16px;padding:18px 0}.onward li a span:not(.arr){grid-row:2}.onward li .arr{grid-row:1;grid-column:2}}
 </style>
@@ -493,9 +493,9 @@ figcaption .k{color:var(--ink);font-weight:500}
     </aside>
 
     <nav class="onward" aria-label="Where to go next">
-      <p class="label">Where to go next</p>
-      <ul><li><a href="services-portal.html" data-case="services-portal"><b>Services Portal</b><span><i>Short version</i> · One front door to a regional government’s public services</span><span class="arr" aria-hidden="true">→</span></a></li><li><a href="batch-selection.html" data-case="batch-selection"><b>Batch Selection</b><span><i>Short version</i> · Five data sources, one place to decide</span><span class="arr" aria-hidden="true">→</span></a></li><li><a href="./"><b>My portfolio</b><span>All my work, what I do and who I am</span><span class="arr" aria-hidden="true">→</span></a></li></ul>
-      <p class="note">You won’t lose this page. On this device, the short version of this case now links here too.</p>
+      <h2>You asked for one full case. <span class="g">Here are the other&nbsp;two.</span></h2>
+      <ul><li><a href="services-portal-full.html"><b>Services Portal</b><span>One front door to a regional government’s public services</span><span class="arr" aria-hidden="true">→</span></a></li><li><a href="batch-selection-full.html"><b>Batch Selection</b><span>Five data sources, one place to decide</span><span class="arr" aria-hidden="true">→</span></a></li><li><a href="./"><b>My portfolio</b><span>All my work, what I do and who I am</span><span class="arr" aria-hidden="true">→</span></a></li></ul>
+      <p class="note">You won’t lose these pages. On this device, the short versions now link to the full ones.</p>
     </nav>
 
     <footer class="close">
@@ -534,12 +534,8 @@ figcaption .k{color:var(--ink);font-weight:500}
 })();
 </script>
 <script data-access>
-/* remembers, only in this browser, that this visitor has the full case, so the short version can link to it */
-(function(){
-  try{ localStorage.setItem('full:employee-portal','1'); }catch(e){ var n=document.querySelector('.onward .note'); if(n) n.remove(); return; }
-  function go(){ [].forEach.call(document.querySelectorAll('.onward [data-case]'),function(a){ var c=a.getAttribute('data-case'); if(localStorage.getItem('full:'+c)){ a.href=c+'-full.html'; a.querySelector('i').textContent='Full case'; } }); }
-  go(); addEventListener('pageshow',go); addEventListener('storage',go);
-})();
+/* one full case opens all three: remembers it, only in this browser, so the short versions can link to them */
+try{ localStorage.setItem('full-cases','1'); }catch(e){ var n=document.querySelector('.onward .note'); if(n) n.remove(); }
 </script>
 </body>
 </html>
