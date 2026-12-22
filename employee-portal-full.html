@@ -341,6 +341,17 @@ dialog.lb button:focus-visible{outline:2px solid #fff;outline-offset:2px}
 @media (max-width:900px){.week{grid-template-columns:1fr 1fr}.chain{grid-template-columns:1fr 1fr}.asis{grid-template-columns:1fr 1fr}.gantt ol{grid-template-columns:1fr}.gantt .w{display:none}.gantt .s{grid-column:auto!important;min-height:0}}
 @media (max-width:640px){.week,.chain,.asis,.smap{grid-template-columns:1fr}.tb.wide{min-width:680px}}
 figcaption .k{color:var(--ink);font-weight:500}
+.nav .end.pf{font-weight:500}
+.onward{margin-top:clamp(72px,9vw,120px)}
+.onward .label{margin-bottom:16px;color:var(--soft)}
+.onward ul{border-top:1px solid var(--ink)}
+.onward li a{display:grid;grid-template-columns:1fr 2fr auto;gap:clamp(16px,5.5vw,80px);align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
+.onward li b{font-size:clamp(1.25rem,1.6vw,1.5rem);font-weight:500;letter-spacing:-.025em}
+.onward li span{color:#4A5160}
+.onward li .arr{color:var(--ink);transition:transform .4s var(--out)}
+.onward li a:hover .arr{transform:translateX(6px)}
+.onward .note{margin-top:20px}
+@media (max-width:640px){.onward li a{grid-template-columns:1fr auto;gap:4px 16px;padding:18px 0}.onward li a span:not(.arr){grid-row:2}.onward li .arr{grid-row:1;grid-column:2}}
 </style>
 <script>addEventListener('pagereveal',function(e){if(e.viewTransition)document.documentElement.classList.add('vt')})</script>
 
@@ -352,7 +363,7 @@ figcaption .k{color:var(--ink);font-weight:500}
   <div class="wrap">
     <a class="brand" href="./"><img src="assets/me-av.webp" alt="" width="32" height="32">Lucas Costa Pena</a>
     <div class="mid"><a href="./#about"><span class="pl">+</span> About</a><a href="./#work"><span class="pl">+</span> Work</a></div>
-    <a class="end" href="employee-portal.html"><span class="pl">+</span> Short version</a>
+    <a class="end pf" href="./"><span class="pl">+</span> See my portfolio</a>
   </div>
 </nav>
 <main id="main">
@@ -392,7 +403,7 @@ figcaption .k{color:var(--ink);font-weight:500}
 
   <section aria-labelledby="plan">
     <div class="wrap">
-      <div class="grid"><p class="label">The sprint plan</p><div class="body"><h2 class="t" id="plan" data-sr>Six sprints, <span class="g">each as long as its modules needed.</span></h2><p data-sr>Simple modules took one week. Modules with many rules or integrations took two. The client approved every sprint before the next one started, so nothing from the second sprint could come back in the last week.</p></div></div><div class="gantt" data-sr><ol aria-label="Design sprints and their length in weeks"><li class="w" aria-hidden="true">Week 1</li><li class="w" aria-hidden="true">Week 2</li><li class="w" aria-hidden="true">Week 3</li><li class="w" aria-hidden="true">Week 4</li><li class="w" aria-hidden="true">Week 5</li><li class="w" aria-hidden="true">Week 6</li><li class="w" aria-hidden="true">Week 7</li><li class="w" aria-hidden="true">Week 8</li><li class="w" aria-hidden="true">Week 9</li><li class="w" aria-hidden="true">Week 10</li><li class="s" style="grid-column:1/span 2"><b>S1 · 2 weeks</b><i>Content and communication</i></li><li class="s" style="grid-column:3/span 2"><b>S2 · 2 weeks</b><i>Institutional directory</i><i>Back office</i></li><li class="s" style="grid-column:5/span 1"><b>S3 · 1 week</b><i>Search</i><i>Feedback</i></li><li class="s" style="grid-column:6/span 1"><b>S4 · 1 week</b><i>Notifications</i><i>Documents</i></li><li class="s" style="grid-column:7/span 3"><b>S5 · 3 weeks</b><i>Dashboards</i><i>Service desk</i></li><li class="s" style="grid-column:10/span 1"><b>S6 · 1 week</b><i>Quick links</i></li></ol></div><p class="note">Sprint 5 was planned for two weeks. We took a third rather than hand over something the client hadn’t validated.</p><div class="grid sub"><h3 class="b" data-sr>One week, from requirement to hand‑over</h3><div class="body"><p data-sr style="margin-top:0">Each week had a fixed rhythm: understand on Monday, agree with the client on Thursday, hand over on Friday.</p></div></div><ol class="week" data-sr><li><b>Monday</b><ul><li><em>Developers</em>Planning of last week’s module</li><li><em>Design team</em>Our own sprint planning</li><li><em>Client</em>Requirements session</li></ul></li><li><b>Tuesday</b><ul><li><em>Design team</em>Morning kick‑off, design and user stories, evening wrap‑up</li></ul></li><li><b>Wednesday</b><ul><li><em>Design team</em>Build, review, repeat</li><li><em>Developers</em>Design and development sync</li></ul></li><li><b>Thursday</b><ul><li><em>Client</em>Co‑creation session on the screens and the journeys</li></ul></li><li><b>Friday</b><ul><li><em>Design team</em>Client feedback goes in</li><li><em>Developers</em>Sprint review and hand‑over</li></ul></li></ol><div class="grid sub"><h3 class="b" data-sr>Four meetings, three questions each</h3><div class="body"><p data-sr style="margin-top:0">I wrote the invites, with the questions already in them. Every meeting had to end with a decision.</p></div></div><ul class="rituals" data-sr>
+      <div class="grid"><p class="label">The sprint plan</p><div class="body"><h2 class="t" id="plan" data-sr>Six sprints, <span class="g">each as long as its modules needed.</span></h2><p data-sr>Simple modules took one week. Modules with many rules or integrations took two. The client approved every sprint before the next one started. In ten weeks, there was no time to leave the validation to the end.</p></div></div><div class="gantt" data-sr><ol aria-label="Design sprints and their length in weeks"><li class="w" aria-hidden="true">Week 1</li><li class="w" aria-hidden="true">Week 2</li><li class="w" aria-hidden="true">Week 3</li><li class="w" aria-hidden="true">Week 4</li><li class="w" aria-hidden="true">Week 5</li><li class="w" aria-hidden="true">Week 6</li><li class="w" aria-hidden="true">Week 7</li><li class="w" aria-hidden="true">Week 8</li><li class="w" aria-hidden="true">Week 9</li><li class="w" aria-hidden="true">Week 10</li><li class="s" style="grid-column:1/span 2"><b>S1 · 2 weeks</b><i>Content and communication</i></li><li class="s" style="grid-column:3/span 2"><b>S2 · 2 weeks</b><i>Institutional directory</i><i>Back office</i></li><li class="s" style="grid-column:5/span 1"><b>S3 · 1 week</b><i>Search</i><i>Feedback</i></li><li class="s" style="grid-column:6/span 1"><b>S4 · 1 week</b><i>Notifications</i><i>Documents</i></li><li class="s" style="grid-column:7/span 3"><b>S5 · 3 weeks</b><i>Dashboards</i><i>Service desk</i></li><li class="s" style="grid-column:10/span 1"><b>S6 · 1 week</b><i>Quick links</i></li></ol></div><p class="note">Sprint 5 was planned for two weeks. We took a third rather than hand over something the client hadn’t validated.</p><div class="grid sub"><h3 class="b" data-sr>A one-week sprint, from requirement to hand‑over</h3><div class="body"><p data-sr style="margin-top:0">Understand on Monday, agree with the client on Thursday, hand over on Friday.</p></div></div><ol class="week" data-sr><li><b>Monday</b><ul><li><em>Developers</em>Planning of the module we had just handed over</li><li><em>Design team</em>Our own sprint planning</li><li><em>Client</em>Requirements session</li></ul></li><li><b>Tuesday</b><ul><li><em>Design team</em>Morning kick‑off, design and user stories, evening wrap‑up</li></ul></li><li><b>Wednesday</b><ul><li><em>Design team</em>Build, review, repeat</li><li><em>Developers</em>Design and development sync</li></ul></li><li><b>Thursday</b><ul><li><em>Client</em>Co‑creation session on the screens and the journeys</li></ul></li><li><b>Friday</b><ul><li><em>Design team</em>Client feedback goes in</li><li><em>Developers</em>Sprint review and hand‑over</li></ul></li></ol><div class="grid sub"><h3 class="b" data-sr>Four meetings, three questions each</h3><div class="body"><p data-sr style="margin-top:0">I wrote the invites, with the questions already in them. Every meeting had to end with a decision.</p></div></div><ul class="rituals" data-sr>
         <li><p class="w">Day 1 · 30 min</p><b>Sprint Planning</b><ol><li>What is our North Star for this sprint?</li><li>Which tasks look like the biggest mountains?</li><li>How will we know we’re done?</li></ol></li>
         <li><p class="w">Every morning · 30 min</p><b>Morning <span style="white-space:nowrap">Kick‑off</span></b><ol><li>What’s my top focus today?</li><li>What’s blocking me?</li><li>Where can I ask for backup?</li></ol></li>
         <li><p class="w">Every evening · 30 min</p><b>Evening <span style="white-space:nowrap">Wrap‑up</span></b><ol><li>What did I get done today that I’m proud of?</li><li>What will I pick up tomorrow?</li><li>Did we learn something worth sharing?</li></ol></li>
@@ -480,8 +491,14 @@ figcaption .k{color:var(--ink);font-weight:500}
       <a class="btn" href="mailto:lucascostapena@gmail.com?subject=Employee%20Portal%3A%20full%20case" target="_blank" rel="noopener">Email me <span aria-hidden="true">→</span></a>
     </aside>
 
+    <nav class="onward" aria-label="Where to go next">
+      <p class="label">Where to go next</p>
+      <ul><li><a href="services-portal.html"><b>Services Portal</b><span>One front door to a regional government’s public services</span><span class="arr" aria-hidden="true">→</span></a></li><li><a href="batch-selection.html"><b>Batch Selection</b><span>Five data sources, one place to decide</span><span class="arr" aria-hidden="true">→</span></a></li><li><a href="./"><b>My portfolio</b><span>All my work, what I do and who I am</span><span class="arr" aria-hidden="true">→</span></a></li></ul>
+      <p class="note">You won’t lose this page. On this device, the short version of this case now links here too.</p>
+    </nav>
+
     <footer class="close">
-      <a href="./#work"><span class="pl">+</span> All work</a>
+      <a href="employee-portal.html"><span class="pl">+</span> Short version of this case</a>
       <div class="links"><span class="mail"><a href="mailto:lucascostapena@gmail.com" target="_blank" rel="noopener">lucascostapena@gmail.com</a><button class="copy" type="button" data-copy="lucascostapena@gmail.com">Copy</button><span class="sr" aria-live="polite"></span></span><a href="https://www.linkedin.com/in/lucascostapena/" target="_blank" rel="noopener"><span class="pl">+</span> LinkedIn</a><a href="#top">Back to top <span class="up">↑</span></a></div>
     </footer>
   </div>
@@ -514,6 +531,10 @@ figcaption .k{color:var(--ink);font-weight:500}
   (function(){ var g=document.querySelector('.tracks'); if(!g) return; if(!('IntersectionObserver' in window)){ g.classList.add('in'); return; }
     var o=new IntersectionObserver(function(e){ if(e[0].isIntersecting||e[0].boundingClientRect.top<0){ g.classList.add('in'); o.disconnect(); } },{threshold:.6}); o.observe(g); })();
 })();
+</script>
+<script data-access>
+/* remembers, only in this browser, that this visitor has the full case, so the short version can link to it */
+try{ localStorage.setItem('full:employee-portal','1'); }catch(e){ var n=document.querySelector('.onward .note'); if(n) n.remove(); }
 </script>
 </body>
 </html>

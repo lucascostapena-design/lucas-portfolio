@@ -376,5 +376,15 @@ a:hover>.up{animation:hop .6s var(--out)}
   });
 })();
 </script>
+<script data-access>
+/* someone who has already opened the full case doesn't have to ask for it again */
+try{ if(localStorage.getItem('full:services-portal')){
+  var u='services-portal-full.html', c=document.getElementById('full-case'), e=document.querySelector('.nav .end');
+  c.querySelector('h2').textContent='You already have the full case.';
+  c.querySelector('p').textContent='It has the early wireframes, more screens and one request followed from start to finish.';
+  c.querySelector('.ask').innerHTML='<a class="btn" href="'+u+'">Open the full case <span aria-hidden="true">→</span></a>';
+  e.href=u; e.lastChild.textContent=' Open the full case';
+} }catch(x){}
+</script>
 </body>
 </html>

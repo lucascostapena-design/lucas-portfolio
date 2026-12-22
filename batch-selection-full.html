@@ -342,6 +342,17 @@ dialog.lb button:focus-visible{outline:2px solid #fff;outline-offset:2px}
 @media (max-width:640px){.week,.chain,.asis,.smap{grid-template-columns:1fr}.tb.wide{min-width:680px}}
 .z.c,.beat.key .z.c{aspect-ratio:16/9}
 figcaption .k{color:var(--ink);font-weight:500}
+.nav .end.pf{font-weight:500}
+.onward{margin-top:clamp(72px,9vw,120px)}
+.onward .label{margin-bottom:16px;color:var(--soft)}
+.onward ul{border-top:1px solid var(--ink)}
+.onward li a{display:grid;grid-template-columns:1fr 2fr auto;gap:clamp(16px,5.5vw,80px);align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
+.onward li b{font-size:clamp(1.25rem,1.6vw,1.5rem);font-weight:500;letter-spacing:-.025em}
+.onward li span{color:#4A5160}
+.onward li .arr{color:var(--ink);transition:transform .4s var(--out)}
+.onward li a:hover .arr{transform:translateX(6px)}
+.onward .note{margin-top:20px}
+@media (max-width:640px){.onward li a{grid-template-columns:1fr auto;gap:4px 16px;padding:18px 0}.onward li a span:not(.arr){grid-row:2}.onward li .arr{grid-row:1;grid-column:2}}
 </style>
 <script>addEventListener('pagereveal',function(e){if(e.viewTransition)document.documentElement.classList.add('vt')})</script>
 
@@ -353,7 +364,7 @@ figcaption .k{color:var(--ink);font-weight:500}
   <div class="wrap">
     <a class="brand" href="./"><img src="assets/me-av.webp" alt="" width="32" height="32">Lucas Costa Pena</a>
     <div class="mid"><a href="./#about"><span class="pl">+</span> About</a><a href="./#work"><span class="pl">+</span> Work</a></div>
-    <a class="end" href="batch-selection.html"><span class="pl">+</span> Short version</a>
+    <a class="end pf" href="./"><span class="pl">+</span> See my portfolio</a>
   </div>
 </nav>
 <main id="main">
@@ -374,7 +385,7 @@ figcaption .k{color:var(--ink);font-weight:500}
 
   <section aria-labelledby="start">
     <div class="wrap">
-      <div class="grid"><p class="label">The starting point</p><div class="body"><h2 class="t" id="start" data-sr>The answer was spread <span class="g">across five places.</span></h2><p data-sr>Each month, a plan arrives with the seed that every country needs. Planners had about two days to find which batches in stock could meet it, at the right quality and under each country’s rules.</p><p data-sr>When no single batch was good enough, they blended several. When a batch was out of spec, they asked an expert for approval by email.</p></div></div><div class="grid"><span></span><ul class="srcs" data-sr style="margin-top:28px"><li>Monthly production plan</li><li>ERP stock exports</li><li>Quality reports in PDF</li><li>Country requirements</li><li>Blending rules</li></ul></div>
+      <div class="grid"><p class="label">The starting point</p><div class="body"><h2 class="t" id="start" data-sr>The answer was spread <span class="g">across five places.</span></h2><p data-sr>Each month, a plan arrives with the seed that every country needs. Planners had about two days to find which batches in stock could meet it, at the right quality and under each country’s rules.</p><p data-sr>When no single batch was good enough, they blended several. When a batch was out of spec, they asked an expert for approval by email.</p></div></div><div class="grid"><span></span><ul class="srcs" data-sr style="margin-top:28px"><li>Monthly production plan</li><li>ERP stock exports</li><li>Quality reports in PDF</li><li>Country requirements</li><li>Blending rules</li></ul></div><div class="grid sub"><h3 class="b" data-sr>Who did what</h3><div><ul class="lead-list" data-sr><li><b>Me</b><span>Led the design from discovery to hand‑over, and wrote the documentation the developers built from.</span></li><li><b>Two designers</b><span>Mapped the process and designed the screens with me.</span></li><li><b>Client’s project manager</b><span>Owned the scope and the priorities.</span></li><li><b>Six partner developers</b><span>Built the tool in six sprints, with me following each one.</span></li></ul></div></div>
     </div>
   </section>
 
@@ -435,7 +446,7 @@ figcaption .k{color:var(--ink);font-weight:500}
         <li><b>40</b><span>working sessions with the client and the team, in six weeks</span></li>
         <li><b>8</b><span>countries where the technology partner reports the tool in use</span></li>
         <li><b>+1</b><span>country that heard about it from a neighbour and asked for its own version</span></li>
-        <li><b>55%</b><span>faster planning response, projected by the client from prototype timings</span></li>
+        <li><b>55%</b><span>faster planning response, projected by the client from prototype timings</span></li>
       </ul><p class="note">The 55% is the client’s projection, not a measured result.</p>
     </div>
   </section>
@@ -456,8 +467,14 @@ figcaption .k{color:var(--ink);font-weight:500}
       <a class="btn" href="mailto:lucascostapena@gmail.com?subject=Batch%20Selection%3A%20full%20case" target="_blank" rel="noopener">Email me <span aria-hidden="true">→</span></a>
     </aside>
 
+    <nav class="onward" aria-label="Where to go next">
+      <p class="label">Where to go next</p>
+      <ul><li><a href="services-portal.html"><b>Services Portal</b><span>One front door to a regional government’s public services</span><span class="arr" aria-hidden="true">→</span></a></li><li><a href="employee-portal.html"><b>Employee Portal</b><span>Ten modules in ten weeks, approved sprint by sprint</span><span class="arr" aria-hidden="true">→</span></a></li><li><a href="./"><b>My portfolio</b><span>All my work, what I do and who I am</span><span class="arr" aria-hidden="true">→</span></a></li></ul>
+      <p class="note">You won’t lose this page. On this device, the short version of this case now links here too.</p>
+    </nav>
+
     <footer class="close">
-      <a href="./#work"><span class="pl">+</span> All work</a>
+      <a href="batch-selection.html"><span class="pl">+</span> Short version of this case</a>
       <div class="links"><span class="mail"><a href="mailto:lucascostapena@gmail.com" target="_blank" rel="noopener">lucascostapena@gmail.com</a><button class="copy" type="button" data-copy="lucascostapena@gmail.com">Copy</button><span class="sr" aria-live="polite"></span></span><a href="https://www.linkedin.com/in/lucascostapena/" target="_blank" rel="noopener"><span class="pl">+</span> LinkedIn</a><a href="#top">Back to top <span class="up">↑</span></a></div>
     </footer>
   </div>
@@ -486,6 +503,10 @@ figcaption .k{color:var(--ink);font-weight:500}
     });
   });
 })();
+</script>
+<script data-access>
+/* remembers, only in this browser, that this visitor has the full case, so the short version can link to it */
+try{ localStorage.setItem('full:batch-selection','1'); }catch(e){ var n=document.querySelector('.onward .note'); if(n) n.remove(); }
 </script>
 </body>
 </html>
