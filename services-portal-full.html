@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Services Portal, full case — Lucas Costa Pena</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta property="og:image" content="https://lucascostapena.vercel.app/assets/og/og-sp.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Services Portal, full case — Lucas Costa Pena">
+<meta property="og:description" content="From 130 pages of requirements to a validated platform for 50+ public entities.">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B0D12;--body:#374151;--soft:#6B7280;--gh:#858B95;--line:#ECEDEF;--panel:#F4F5F7;--pad:clamp(20px,8.33vw,120px);--ease:cubic-bezier(.65,0,.35,1);--out:cubic-bezier(.16,1,.3,1);--curtain:cubic-bezier(.76,0,.24,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;touch-action:manipulation;-webkit-tap-highlight-color:transparent;scroll-behavior:smooth}
+body{background:#fff;color:var(--ink);font-family:Geist,"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55;letter-spacing:-.015em;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:12px;top:-48px;z-index:50;background:var(--ink);color:#fff;padding:8px 12px;border-radius:6px;font-size:14px}
+.skip:focus{top:12px}
+[id]{scroll-margin-top:88px}
+h1,h2,h3,h4{text-wrap:balance}
+p,li,dd,figcaption{text-wrap:pretty}
+.wrap{max-width:calc(1200px + var(--pad)*2);margin:0 auto;padding:0 var(--pad)}
+.pl{display:inline-block;transition:transform .3s var(--out)}
+a:hover>.pl{transform:rotate(90deg)}
+
+.nav{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.nav .wrap{height:68px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;font-size:14px;font-weight:500}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{width:32px;height:32px;border-radius:50%;filter:grayscale(1)}
+.nav .mid{display:flex;gap:28px}
+.nav .end{justify-self:end}
+
+/* header */
+.head{padding:clamp(56px,8vw,112px) 0 48px}
+.kind{font-size:14px;color:var(--soft);margin-bottom:24px}
+h1{font-size:clamp(2.4rem,5.4vw,4.75rem);font-weight:500;line-height:1;letter-spacing:-.045em;max-width:17ch}
+.intro{max-width:640px;margin-top:28px;font-size:18px;color:var(--body)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.facts dt{color:var(--soft)}
+.facts dd{margin-top:4px}
+
+figure{margin:0}
+figcaption{margin-top:12px;font-size:13px;color:var(--soft);max-width:640px}
+.frame{background:var(--panel);padding:clamp(12px,2vw,28px);border-radius:4px}
+.frame img{border-radius:3px;box-shadow:0 12px 40px rgba(15,20,30,.10)}
+
+/* quick read */
+.quick{display:grid;grid-template-columns:repeat(4,1fr);margin-top:72px;border-top:1px solid var(--ink)}
+.quick div{padding:24px 24px 0 0}
+.quick div+div{padding-left:24px;border-left:1px solid var(--line)}
+.quick h2{font-size:14px;font-weight:500;letter-spacing:-.01em}
+.quick p{margin-top:10px;font-size:16px;line-height:1.5}
+@media (min-width:901px) and (max-width:1180px){.quick{grid-template-columns:1fr 1fr}.quick div:nth-child(3){padding-left:0;border-left:0}.quick div:nth-child(n+3){border-top:1px solid var(--line);margin-top:24px}}
+a.ul{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--gh);transition:text-decoration-color .2s}
+a.ul:hover{text-decoration-color:var(--ink)}
+
+/* sections */
+section{padding:clamp(104px,12vw,176px) 0 0}
+.grid{display:grid;grid-template-columns:1fr 2fr;gap:clamp(32px,5.5vw,80px)}
+.label{font-size:15px;font-weight:500;letter-spacing:-.02em}
+h3{font-size:clamp(1.8rem,3.4vw,2.9rem);font-weight:500;line-height:1.05;letter-spacing:-.04em}
+h3 .g{color:var(--gh)}
+.body p{max-width:620px;margin-top:20px;color:var(--body)}
+.body p b{color:var(--ink);font-weight:500}
+
+/* role */
+.owned{list-style:none;margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:0 32px;border-top:1px solid var(--line)}
+.owned li{padding:16px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--body)}
+.owned b{display:block;color:var(--ink);font-weight:500;font-size:16px;margin-bottom:2px}
+
+/* end to end */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);margin-top:40px;border-top:1px solid var(--ink);counter-reset:s}
+.steps li{padding:20px 16px 0 0;counter-increment:s}
+.steps li+li{padding-left:16px;border-left:1px solid var(--line)}
+.steps .t{font-size:13px;color:var(--soft)}
+.steps .t::before{content:counter(s) " · "}
+.steps b{display:block;margin-top:10px;font-size:26px;font-weight:500;letter-spacing:-.04em;line-height:1.05;font-variant-numeric:tabular-nums}
+.steps span{display:block;margin-top:8px;font-size:14px;line-height:1.45;color:var(--body)}
+
+/* decisions */
+.dec{display:grid;grid-template-columns:1fr 2fr;gap:clamp(32px,5.5vw,80px);padding:40px 0;border-top:1px solid var(--line)}
+.dec:first-child{border-top:0;padding-top:8px}
+.dec .n{font-size:14px;color:var(--soft)}
+.dec h3{margin-top:0;font-size:24px;font-weight:500;line-height:1.2;letter-spacing:-.03em}
+.dec p{margin-top:14px;color:var(--body);font-size:15px}
+.dec p b{color:var(--ink);font-weight:500}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pair .frame,.flow .frame{aspect-ratio:4/3;overflow:hidden}
+.pair .frame,.flow .frame{display:grid;place-items:center}
+.pair .frame img,.flow .frame img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+
+/* self-service flow */
+.flow{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:40px 24px;margin-top:48px;counter-reset:f}
+.flow li{counter-increment:f}
+.flow .cap{margin-top:20px;display:grid;grid-template-columns:28px 1fr;gap:4px 8px;font-size:15px;color:var(--body)}
+.flow .cap::before{content:counter(f);grid-row:span 2;width:24px;height:24px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:500;color:var(--ink)}
+.flow .cap b{color:var(--ink);font-weight:500}
+
+/* outcome */
+.nums{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:40px;border-top:1px solid var(--line)}
+.nums li{padding:24px 24px 24px 0;border-bottom:1px solid var(--line)}
+.nums li:not(:nth-child(4n+1)){padding-left:24px;border-left:1px solid var(--line)}
+.nums b{display:block;font-size:clamp(2rem,3.6vw,3rem);font-weight:500;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
+.nums span{display:block;margin-top:10px;font-size:14px;color:var(--body);max-width:30ch}
+.note{margin-top:16px;font-size:13px;color:var(--soft)}
+
+.learn{font-size:clamp(1.6rem,3vw,2.5rem);font-weight:500;line-height:1.15;letter-spacing:-.035em;max-width:24ch}
+.learn .g{color:var(--gh)}
+
+.next{margin-top:clamp(72px,9vw,120px);border-top:1px solid var(--line);padding-top:32px}
+.next .label{margin-bottom:16px;color:var(--soft)}
+.next-link{display:block;font-size:clamp(2rem,4.6vw,4rem);font-weight:500;letter-spacing:-.045em;line-height:1.05;max-width:22ch}
+.next-link span:first-child{background-image:linear-gradient(var(--ink),var(--ink));background-position:0 92%;background-repeat:no-repeat;background-size:0 2px;transition:background-size .5s var(--out);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.next-link:hover span:first-child{background-size:100% 2px}
+.next-link .arr{display:inline-block;margin-left:.25em;transition:transform .4s var(--out)}
+.next-link:hover .arr{transform:translateX(8px)}
+.up{display:inline-block}
+a:hover>.up{animation:hop .6s var(--out)}
+@keyframes hop{0%{transform:none}35%{transform:translateY(-5px)}100%{transform:none}}
+
+/* full case */
+.full{margin-top:clamp(96px,12vw,160px);background:var(--panel);border-radius:6px;padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end}
+.full h2{font-size:clamp(1.5rem,2.6vw,2.1rem);font-weight:500;letter-spacing:-.04em;line-height:1.1}
+.full p{margin-top:10px;color:var(--body);max-width:56ch;font-size:15px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;border-radius:999px;padding:14px 20px;font-size:15px;font-weight:500;white-space:nowrap;transition:background-color .25s,transform .25s var(--out)}
+.btn:hover{background:#262A33}
+.btn:active{transform:scale(.97)}
+.close{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 56px;display:flex;justify-content:space-between;gap:24px;font-size:14px;font-weight:500}
+.close .links{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px}
+
+/* reveal, as on the home page */
+.js [data-sr]{opacity:0;transition:opacity .5s var(--out)}
+.js [data-sr].in{opacity:1}
+[data-curtain]{position:relative;overflow:hidden}
+.js [data-curtain]::after{content:"";position:absolute;inset:0;z-index:2;background:#fff;transform-origin:center bottom;transform:scaleY(1);transition:transform .6s var(--curtain)}
+.js [data-curtain].in::after{transform:scaleY(0)}
+
+@media (max-width:1000px){.steps{grid-template-columns:repeat(3,1fr)}.steps li:nth-child(4){padding-left:0;border-left:0}.steps li:nth-child(n+4){border-top:1px solid var(--line);margin-top:20px}}
+@media (max-width:900px){
+  .nav .mid{display:none}
+  .nav .wrap{grid-template-columns:1fr auto}
+  .facts{grid-template-columns:1fr 1fr}
+  .quick{grid-template-columns:1fr}
+  .quick div,.quick div+div{padding:20px 0;border-left:0;border-bottom:1px solid var(--line)}
+  .grid,.dec{grid-template-columns:1fr;gap:20px}
+  .owned{grid-template-columns:1fr}
+  .pair{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr}
+  .nums{grid-template-columns:1fr 1fr}
+  .nums li:not(:nth-child(4n+1)){padding-left:0;border-left:0}
+  .nums li:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}
+  .full{grid-template-columns:1fr}
+  .close{flex-direction:column}
+}
+@media (max-width:560px){.steps{grid-template-columns:1fr 1fr}.steps li{padding-left:0!important;border-left:0!important;border-top:0;margin-top:0}.steps li:nth-child(n+3){border-top:1px solid var(--line);margin-top:20px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}[data-sr]{opacity:1!important}[data-curtain]::after{display:none}}
+.mail{display:inline-flex;align-items:center;gap:10px}
+.copy{font:inherit;font-size:13px;font-weight:500;color:var(--soft);background:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;cursor:pointer;transition:color .2s,border-color .2s}
+.copy:hover{color:var(--ink);border-color:#D1D5DB}
+.copy.done{color:#15803D;border-color:#BBF7D0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (pointer:coarse){.nav a:not(.brand),.foot a,.close a{display:inline-block;padding-block:12px;margin-block:-12px}.nav a.brand{padding-block:6px;margin-block:-6px}.copy{min-height:44px;padding:0 16px}}
+@media (max-width:640px){.full{grid-template-columns:1fr;gap:20px;padding:24px}.full h2{font-size:1.5rem}.full p{font-size:15px;line-height:1.5}.full .btn{justify-self:start;padding:12px 18px;font-size:15px}}
+
+/* card image grows into the case hero (cross-document view transition; browsers without it just navigate) */
+@view-transition{navigation:auto}
+.nav{view-transition-name:nav}
+::view-transition-group(*){animation-duration:.6s;animation-timing-function:cubic-bezier(.16,1,.3,1)}
+::view-transition-group(case-sp),::view-transition-group(case-ep),::view-transition-group(case-bs){z-index:2;overflow:hidden}
+::view-transition-old(case-sp),::view-transition-new(case-sp),::view-transition-old(case-ep),::view-transition-new(case-ep),::view-transition-old(case-bs),::view-transition-new(case-bs){width:100%;height:100%;object-fit:cover}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
+.vt [data-curtain]::after{display:none!important}
+::view-transition-group(nav){z-index:5}
+::view-transition-old(case-sp):only-child,::view-transition-old(case-ep):only-child,::view-transition-old(case-bs):only-child{animation:none;opacity:0}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+
+.nb{white-space:nowrap;display:inline!important;margin:0!important;padding:0!important;font:inherit!important;color:inherit!important}
+.nums span,.steps span{text-wrap:balance}
+@media (max-width:900px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* full case */
+h2.t{font-size:clamp(1.8rem,3.4vw,2.9rem);font-weight:500;line-height:1.05;letter-spacing:-.04em}
+h2.t .g{color:var(--gh)}
+.toc{margin-top:72px;border-top:1px solid var(--ink);padding-top:24px;display:grid;grid-template-columns:1fr 2fr;gap:clamp(32px,5.5vw,80px)}
+.toc ul{list-style:none;columns:2;column-gap:32px;font-size:16px}
+.toc li{break-inside:avoid;padding:6px 0}
+.toc a{background-image:linear-gradient(var(--ink),var(--ink));background-size:0 1px;background-position:0 100%;background-repeat:no-repeat;transition:background-size .35s var(--out)}
+.toc a:hover{background-size:100% 1px}
+.z{display:block;width:100%;padding:0;border:0;background:var(--panel);border-radius:4px;overflow:hidden;cursor:zoom-in;position:relative}
+.z img{width:100%}
+.z.p{padding:clamp(12px,2vw,28px)}
+.z.p img{border-radius:3px;box-shadow:0 12px 40px rgba(15,20,30,.10)}
+.z.c{aspect-ratio:3/2;border:1px solid var(--line);background:#fff}
+.z.c img{height:100%;object-fit:cover;object-position:top}
+.z:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wide{margin-top:56px}
+.three{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border-top:1px solid var(--ink)}
+.three li{padding:24px 24px 24px 0;font-size:15px;color:var(--body)}
+.three li:not(:nth-child(3n+1)){padding-left:24px;border-left:1px solid var(--line)}
+.three li:nth-child(n+4){border-top:1px solid var(--line)}
+.three b{display:block;color:var(--ink);font-weight:500;font-size:17px;letter-spacing:-.02em;margin-bottom:6px}
+.cmp{display:grid;grid-template-columns:1fr 2fr;gap:clamp(32px,5.5vw,80px);padding:40px 0;border-top:1px solid var(--line)}
+.wide+.cmp{margin-top:72px}
+h3.b{font-size:22px;font-weight:500;line-height:1.2;letter-spacing:-.03em}
+.cmp p,.beat p{margin-top:12px;color:var(--body);font-size:15px}
+.cmp .pair{gap:16px}
+.tag{font-size:13px;color:var(--soft);margin-top:10px}
+.beat{padding:48px 0;border-top:1px solid var(--line)}
+.grid+.beat{margin-top:64px}
+.beat.key{background:var(--panel);border:0;border-radius:6px;padding:clamp(24px,4vw,56px);margin:8px 0 48px}
+.beat.key+.beat{border-top:0;padding-top:0}
+.beat.key>div:first-child{grid-template-columns:1fr 2fr}
+.beat.key .who{grid-row:span 2}
+.beat.key h3.b{font-size:clamp(1.6rem,2.8vw,2.4rem);line-height:1.08;letter-spacing:-.04em}
+.beat.key p{font-size:17px;max-width:60ch}.beat.key p.who{font-size:14px}
+.beat.key .z.c{aspect-ratio:4/3}
+.beat>div:first-child{display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(16px,2vw,24px);align-items:start}
+.beat>div:first-child p{margin-top:2px}
+.beat p.who{margin:3px 0 0;font-size:14px;font-weight:500;color:var(--ink)}
+.shots{display:grid;gap:24px;margin-top:32px}
+.shots.n2{grid-template-columns:1fr 1fr}.shots.n3{grid-template-columns:repeat(3,1fr)}
+.phones{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px}
+.phones .z{background:var(--panel);padding:clamp(16px,2.6vw,36px)}
+.story{margin-top:40px;background:var(--panel);border-radius:6px;padding:clamp(24px,3vw,40px)}
+.story .k{font-size:13px;color:#565D6A}
+.story .us{margin-top:10px;font-size:clamp(1.15rem,1.8vw,1.5rem);line-height:1.3;letter-spacing:-.025em;color:var(--ink);max-width:none}
+.story ul{list-style:none;margin-top:20px;border-top:1px solid #DFE2E7}
+.story li{padding:12px 0;border-bottom:1px solid #DFE2E7;font-size:15px;color:var(--body)}
+.story li:last-child{border-bottom:0;padding-bottom:0}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 24px;margin-top:56px}
+.gal figcaption,.shots figcaption{margin-top:10px}
+.road{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px;border-top:1px solid var(--ink)}
+.road li{padding:20px 16px 0 0;font-size:14px;color:var(--body)}
+.road li+li{padding-left:20px;border-left:1px solid var(--line)}
+.road b{display:block;font-size:clamp(2rem,3.6vw,3rem);font-weight:500;letter-spacing:-.05em;line-height:1;color:var(--ink);margin-bottom:10px;font-variant-numeric:tabular-nums}
+dialog.lb{border:0;padding:0;margin:auto;background:none;max-width:min(94vw,1500px);max-height:92vh;overflow:visible}
+dialog.lb::backdrop{background:rgba(11,13,18,.82)}
+dialog.lb img{max-width:min(94vw,1500px);max-height:84vh;width:auto;border-radius:4px;background:#fff}
+dialog.lb p{color:#fff;font-size:14px;margin-top:12px}
+dialog.lb button{position:absolute;right:0;top:-48px;font:inherit;font-size:14px;font-weight:500;color:#fff;background:none;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:7px 14px;cursor:pointer}
+dialog.lb button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media (max-width:900px){.toc,.cmp{grid-template-columns:1fr;gap:20px}.three{grid-template-columns:1fr}.three li,.three li:not(:nth-child(3n+1)){padding:20px 0;border-left:0;border-top:0;border-bottom:1px solid var(--line)}.beat>div:first-child,.beat.key>div:first-child{grid-template-columns:1fr;gap:8px}.beat.key .who{grid-row:auto}.gal{grid-template-columns:1fr 1fr;gap:28px 16px}.phones{grid-template-columns:1fr 1fr;gap:16px}}
+@media (max-width:640px){.toc ul{columns:1}.shots.n2,.shots.n3{grid-template-columns:1fr}.road{grid-template-columns:1fr 1fr}.road li,.road li+li{padding:20px 0;border-left:0}.road li:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}.road li:nth-child(n+3){border-top:1px solid var(--line)}}
+figcaption .k{color:var(--ink);font-weight:500}
+</style>
+<script>addEventListener('pagereveal',function(e){if(e.viewTransition)document.documentElement.classList.add('vt')})</script>
+
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/me-av.webp" alt="" width="32" height="32">Lucas Costa Pena</a>
+    <div class="mid"><a href="./#about"><span class="pl">+</span> About</a><a href="./#work"><span class="pl">+</span> Work</a></div>
+    <a class="end" href="services-portal.html"><span class="pl">+</span> Short version</a>
+  </div>
+</nav>
+
+<main id="main">
+  <span id="top"></span>
+  <header class="head">
+    <div class="wrap">
+      <p class="kind">Public sector · Full case</p>
+      <h1>One request, six products, 50+&nbsp;public entities</h1>
+      <p class="intro">The long version of the Services Portal: how I questioned the scope, what we settled in wireframes, one request followed from both sides, and how each entity publishes its own services.</p>
+      <dl class="facts">
+        <div><dt>Role</dt><dd>Lead Product Designer,<br>also acting as Product Owner</dd></div>
+        <div><dt>Team</dt><dd>6 designers I led,<br>12 developers</dd></div>
+        <div><dt>Timeline</dt><dd>Jan 2025 – May 2026</dd></div>
+        <div><dt>Status</dt><dd>Launching in January 2027.<br>Validated by the client.</dd></div>
+      </dl>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <figure class="case-hero" data-curtain><img src="assets/sp/hf-hero.webp" alt="The citizen portal on desktop and the citizen app on a phone" width="1600" height="1000" fetchpriority="high" decoding="sync"></figure>
+    <p class="note">Recreated from the real product. Layout, content and flows are the same; colours, type, names and data are changed. The interface is in Portuguese. Select any image to enlarge it.</p>
+    <nav class="toc" aria-label="In this case"><p class="label">In this case</p><ul>
+      <li><a href="#start">The starting point</a></li><li><a href="#scope">Questioning the scope</a></li><li><a href="#wires">Structure in wireframes</a></li><li><a href="#journey">One request, both sides</a></li><li><a href="#self">Publishing without a developer</a></li><li><a href="#control">Permissions and audit</a></li><li><a href="#ds">Design system and app</a></li><li><a href="#dev">Working with the developers</a></li><li><a href="#more">More of the product</a></li><li><a href="#outcome">Where it stands</a></li>
+    </ul></nav>
+  </div>
+
+  <section aria-labelledby="start">
+    <div class="wrap">
+      <div class="grid"><p class="label">The starting point</p><div class="body"><h2 class="t" id="start" data-sr>Nobody could follow a request <span class="g">from start to finish.</span></h2><p data-sr>Each public entity ran its own services, with its own forms and its own way of handling a request.</p></div></div>
+      <ul class="three" data-sr>
+        <li><b>Citizens</b>Before asking for anything, they had to work out which entity to ask. After that, they had no single place to follow it.</li>
+        <li><b>Public servants</b>Requests moved between entities by email and paper, with no shared view of where each one stood.</li>
+        <li><b>The government</b>Every new digital service was a new development project, and the plan was to have 300 of them.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="scope">
+    <div class="wrap">
+      <div class="grid"><p class="label">Scope</p><div class="body"><h2 class="t" id="scope" data-sr>130 pages of requirements, <span class="g">questioned one by one.</span></h2><p data-sr>With AI, my first analysis of the document took three days instead of an estimated two weeks, and we checked it before using it. Then I set up a shared board where the client and my team went through each requirement together.</p><p data-sr>For every line we asked what it meant, which user profiles needed it and which features it became. In twelve workshops, the board showed the client what to keep, what to rewrite and what to drop. <b>About 15% of the main requirements came out and more than 25% changed, before any visual design.</b></p></div></div>
+      <div class="wide"><figure data-curtain><button class="z p" type="button" aria-label="Enlarge: Requirements board: each requirement, its description, features and what each user profile needs"><img src="assets/sp/hf-req-matrix.webp" alt="Requirements board: each requirement, its description, features and what each user profile needs" width="1800" height="1148" loading="lazy"></button><figcaption>The board: one row per requirement, one column per profile. Blue labels mark what was agreed and moved to the final document; red ones, what moved to the back office.</figcaption></figure></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="wires">
+    <div class="wrap">
+      <div class="grid"><p class="label">Wireframes</p><div class="body"><h2 class="t" id="wires" data-sr>We settled the structure <span class="g">before the interface.</span></h2><p data-sr>The scope became six connected products sharing one request.</p></div></div>
+      <ul class="three" data-sr>
+        <li><b>Public portal</b>Find any service and how to get it, without logging in.</li>
+        <li><b>Citizen area</b>Ask, follow, book and reply in one place.</li>
+        <li><b>Operator area</b>Handle requests, from the entity’s side or on behalf of a citizen.</li>
+        <li><b>Form builder</b>Create, approve and version the form behind each service.</li>
+        <li><b>Back office</b>Configure services, states, messages and the portal itself.</li>
+        <li><b>Integrations and audit console</b>Watch integrations, logs and deadlines across entities.</li>
+      </ul>
+      <div class="wide"><figure data-curtain><button class="z p" type="button" aria-label="Enlarge: Low-fi board with the public portal, the citizen area and the operator area linked by flows"><img src="assets/sp/lofi-board-full.webp" alt="Low-fi board with the public portal, the citizen area and the operator area linked by flows" width="2400" height="1030" loading="lazy"></button><figcaption>Part of the low‑fi board: public portal, citizen area and operator area, linked by flows. My team drew around 90 screens, and the client reviewed all of them.</figcaption></figure></div><div class="cmp"><div data-sr><h3 class="b">A progress bar wasn’t enough</h3><p>It showed where a request was, and little else. The final timeline shows every step, who is handling it and what the citizen can do now.</p></div><div class="pair2"><div class="shots n2" style="margin-top:0"><div><button class="z c" type="button" aria-label="Enlarge: Low-fi request tracking with a horizontal progress bar"><img src="assets/sp/cmp-tracking-lo.webp" alt="Low-fi request tracking with a horizontal progress bar" width="1400" height="868" loading="lazy"></button><p class="tag">Low‑fi</p></div><div><button class="z c" type="button" aria-label="Enlarge: Final request tracking with a vertical timeline, the operator and the available actions"><img src="assets/sp/cmp-tracking-hi.webp" alt="Final request tracking with a vertical timeline, the operator and the available actions" width="1400" height="868" loading="lazy"></button><p class="tag">Final</p></div></div></div></div><div class="cmp"><div data-sr><h3 class="b">The operator’s day on one screen</h3><p>We kept the counters, the table and the schedule, and added the days left on each request and the team’s updates.</p></div><div class="pair2"><div class="shots n2" style="margin-top:0"><div><button class="z c" type="button" aria-label="Enlarge: Low-fi operator dashboard with counters and a table"><img src="assets/sp/cmp-operator-lo.webp" alt="Low-fi operator dashboard with counters and a table" width="1400" height="868" loading="lazy"></button><p class="tag">Low‑fi</p></div><div><button class="z c" type="button" aria-label="Enlarge: Final operator dashboard with counters, deadlines, calendar and team schedule"><img src="assets/sp/cmp-operator-hi.webp" alt="Final operator dashboard with counters, deadlines, calendar and team schedule" width="1400" height="868" loading="lazy"></button><p class="tag">Final</p></div></div></div></div><div class="cmp"><div data-sr><h3 class="b">Every action in one bar</h3><p>The low‑fi gave half the page to an image. In the final one, the actions come first: request, book, simulate or let someone act for you.</p></div><div class="pair2"><div class="shots n2" style="margin-top:0"><div><button class="z c" type="button" aria-label="Enlarge: Low-fi service page with an image and three buttons"><img src="assets/sp/cmp-service-lo.webp" alt="Low-fi service page with an image and three buttons" width="1400" height="868" loading="lazy"></button><p class="tag">Low‑fi</p></div><div><button class="z c" type="button" aria-label="Enlarge: Final service page with four actions at the top"><img src="assets/sp/cmp-service-hi.webp" alt="Final service page with four actions at the top" width="1400" height="868" loading="lazy"></button><p class="tag">Final</p></div></div></div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="journey">
+    <div class="wrap">
+      <div class="grid"><p class="label">One request</p><div class="body"><h2 class="t" id="journey" data-sr>The same request, <span class="g">seen from both sides.</span></h2><p data-sr>We designed the citizen’s screens and the operator’s screens as one flow, because a good form is no use if the person handling it is stuck on the other side.</p></div></div><div class="beat"><div data-sr><p class="who">Citizen</p><h3 class="b">Ask once</h3><p>The form comes pre-filled from the citizen’s profile and reuses documents they have already sent.</p></div><div class="shots n3"><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Service page with who it is for, documents, costs and channels"><img src="assets/sp/hf-cj-1-service.webp" alt="Service page with who it is for, documents, costs and channels" width="1800" height="1708" loading="lazy"></button><figcaption>Who it is for, documents, costs and channels.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Request form with personal data already filled in"><img src="assets/sp/hf-cj-2-docs.webp" alt="Request form with personal data already filled in" width="1800" height="2172" loading="lazy"></button><figcaption>Personal data already filled in.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Summary of the request before submitting"><img src="assets/sp/hf-cj-3-summary.webp" alt="Summary of the request before submitting" width="1800" height="1183" loading="lazy"></button><figcaption>Everything on one page before submitting.</figcaption></figure></div></div><div class="beat"><div data-sr><p class="who">Operator</p><h3 class="b">Know what comes first</h3><p>Every request arrives in the same queue, with its state and the days left to answer.</p></div><div class="shots n2"><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Operator queue with requests, state, days left and actions"><img src="assets/sp/hf-op-route.webp" alt="Operator queue with requests, state, days left and actions" width="1800" height="1388" loading="lazy"></button><figcaption>The queue: state, days left, and forwarding to another team.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Operator view of one request with timeline, checklist and messages"><img src="assets/sp/hf-st-operator.webp" alt="Operator view of one request with timeline, checklist and messages" width="1800" height="1502" loading="lazy"></button><figcaption>One request: its timeline, a checklist for the current step, alerts and messages.</figcaption></figure></div></div><div class="beat key"><div data-sr><p class="who">Both sides</p><h3 class="b">When a document is rejected</h3><p>This is the hardest moment of the journey. The operator says what is wrong with that one document. The citizen sees the reason next to it, replaces it and carries on, without starting again or calling anyone.</p></div><div class="shots n2"><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Operator marks one document as not valid and writes a comment"><img src="assets/sp/hf-op-validate.webp" alt="Operator marks one document as not valid and writes a comment" width="1800" height="1338" loading="lazy"></button><figcaption>Operator: one document marked as not valid, with a comment.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Citizen sees the rejected document, the reason and replaces the file"><img src="assets/sp/hf-cj-5-replace.webp" alt="Citizen sees the rejected document, the reason and replaces the file" width="1800" height="1407" loading="lazy"></button><figcaption>Citizen: the reason, and the new file in the same place.</figcaption></figure></div></div><div class="beat"><div data-sr><p class="who">Citizen</p><h3 class="b">Always know where it is</h3><p>The timeline shows the current step, who has it and what comes next. When the request closes, the history stays.</p></div><div class="shots n2"><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Timeline with the current step and its description"><img src="assets/sp/hf-cj-5-timeline.webp" alt="Timeline with the current step and its description" width="1800" height="1517" loading="lazy"></button><figcaption>In progress.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Timeline with all steps complete and the document available"><img src="assets/sp/hf-cj-6-done.webp" alt="Timeline with all steps complete and the document available" width="1800" height="1517" loading="lazy"></button><figcaption>Closed, with the document ready.</figcaption></figure></div></div><div class="beat"><div data-sr><p class="who">Behind both</p><h3 class="b">One definition per step</h3><p>Each step is set up once in the back office: its name, what the citizen can see and the checklist the operator has to complete. <b style="font-weight:500;color:var(--ink)">That is what keeps both sides telling the same story.</b></p></div><div class="shots n1"><figure data-curtain><button class="z p" type="button" aria-label="Enlarge: Back office screen to define a request state: name, visible content and checklist"><img src="assets/sp/hf-st-backoffice.webp" alt="Back office screen to define a request state: name, visible content and checklist" width="1800" height="1320" loading="lazy"></button><figcaption>The screen that defines a step for the citizen and for the operator.</figcaption></figure></div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="self">
+    <div class="wrap">
+      <div class="grid"><p class="label">Self-service</p><div class="body"><h2 class="t" id="self" data-sr>What an entity can change <span class="g">without a developer.</span></h2><p data-sr>Going from 150 services to 300 only works if a new service is a matter of configuration. The entity has its freedom inside a shared pattern, so citizens don’t have to learn a new process for each one.</p></div></div><div class="gal"><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Form builder with components and editors"><img src="assets/sp/hf-cfg-builder.webp" alt="Form builder with components and editors" width="1800" height="1366" loading="lazy"></button><figcaption><b class="k">The form.</b> Fields are dragged in, and colleagues can edit it too.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: List of forms with state and version"><img src="assets/sp/hf-g-frm-list.webp" alt="List of forms with state and version" width="1800" height="1403" loading="lazy"></button><figcaption><b class="k">Its versions.</b> Draft, in validation, published, or waiting for a change.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Service settings with deadlines and alerts"><img src="assets/sp/hf-cfg-service.webp" alt="Service settings with deadlines and alerts" width="1800" height="1441" loading="lazy"></button><figcaption><b class="k">Deadlines and alerts.</b> In working days, calendar days or months.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Service settings with payments, simulation and appointments"><img src="assets/sp/hf-g-cfg-payments.webp" alt="Service settings with payments, simulation and appointments" width="1800" height="1432" loading="lazy"></button><figcaption><b class="k">Payments and appointments.</b> At the desk, by video or by phone.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Template builder for messages"><img src="assets/sp/hf-g-cfg-template.webp" alt="Template builder for messages" width="1800" height="1540" loading="lazy"></button><figcaption><b class="k">Messages.</b> Templates with their own steps and fields.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Editing the portal homepage in the back office"><img src="assets/sp/hf-cfg-frontend.webp" alt="Editing the portal homepage in the back office" width="1800" height="1328" loading="lazy"></button><figcaption><b class="k">The portal itself.</b> Banner, highlights, links and footer.</figcaption></figure></div><div class="wide"><figure data-curtain><button class="z p" type="button" aria-label="Enlarge: List of services to configure, to approve and configured, with rejected ones to solve"><img src="assets/sp/hf-g-cfg-services.webp" alt="List of services to configure, to approve and configured, with rejected ones to solve" width="1800" height="1125" loading="lazy"></button><figcaption>Nothing goes live on its own: each new service or version is configured, approved or sent back.</figcaption></figure></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="control">
+    <div class="wrap">
+      <div class="grid"><p class="label">Permissions and audit</p><div class="body"><h2 class="t" id="control" data-sr>Every action needs <span class="g">the right person.</span></h2><p data-sr>There are seven user profiles, from citizen to platform admin. Each has its own journeys, access to data and limits, because these are public records and someone is legally accountable for each decision.</p><p data-sr>For the people responsible for the platform, the audit console brings the entities together: availability, integrations, alerts and requests past their deadline.</p></div></div><div class="shots n2" style="margin-top:56px"><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Audit console with access, availability, errors, integrations and alerts"><img src="assets/sp/hf-psr-system.webp" alt="Audit console with access, availability, errors, integrations and alerts" width="1800" height="1375" loading="lazy"></button><figcaption>The system: access, availability, latest errors and integrations.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Audit console with deadline compliance by entity"><img src="assets/sp/hf-psr-processes.webp" alt="Audit console with deadline compliance by entity" width="1800" height="1766" loading="lazy"></button><figcaption>The requests: deadlines met by entity, and why the others need action.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Log of every action on a request, with date, type and operator"><img src="assets/sp/hf-g-op-records.webp" alt="Log of every action on a request, with date, type and operator" width="1800" height="1507" loading="lazy"></button><figcaption>The history of one request: what was done, when and by whom.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Alert rule for repeated failed access to sensitive data"><img src="assets/sp/hf-g-psr-alert.webp" alt="Alert rule for repeated failed access to sensitive data" width="1800" height="1147" loading="lazy"></button><figcaption>An alert rule: repeated failed attempts to reach sensitive data.</figcaption></figure></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ds">
+    <div class="wrap">
+      <div class="grid"><p class="label">Design system and app</p><div class="body"><h2 class="t" id="ds" data-sr>We extended what they had <span class="g">instead of starting over.</span></h2><p data-sr>The government already had a design system, inherited from another agency. Keeping it meant citizens would recognise it, and the next team could carry on. We added the components that were missing, with accessibility from the start: WCAG 2.1 AA requirements, tested with screen readers.</p><p data-sr>Before extending it, I audited it with Claude connected to Figma. An earlier audit by hand had taken the team about ten days. This one took about three, with the documentation included.</p></div></div><div class="wide"><figure data-curtain><button class="z " type="button" aria-label="Enlarge: The same search on desktop and in the app"><img src="assets/sp/hf-ds-search.webp" alt="The same search on desktop and in the app" width="1400" height="760" loading="lazy"></button><figcaption>The same search, from the same components, on desktop and in the app.</figcaption></figure></div><div class="phones"><figure data-curtain><button class="z " type="button" aria-label="Enlarge: App search by category"><img src="assets/sp/hf-phone-mob-search.webp" alt="App search by category" width="420" height="859" loading="lazy"></button><figcaption>Search by category</figcaption></figure><figure data-curtain><button class="z " type="button" aria-label="Enlarge: App notifications"><img src="assets/sp/hf-phone-mob-notifications.webp" alt="App notifications" width="420" height="859" loading="lazy"></button><figcaption>Notifications</figcaption></figure><figure data-curtain><button class="z " type="button" aria-label="Enlarge: App menu with the citizen and entity switch"><img src="assets/sp/hf-phone-mob-menu.webp" alt="App menu with the citizen and entity switch" width="420" height="859" loading="lazy"></button><figcaption>One menu for citizens and companies</figcaption></figure><figure data-curtain><button class="z " type="button" aria-label="Enlarge: App unavailable message with a link to the web portal"><img src="assets/sp/hf-phone-mob-unavailable.webp" alt="App unavailable message with a link to the web portal" width="420" height="859" loading="lazy"></button><figcaption>Even the downtime is designed</figcaption></figure></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="dev">
+    <div class="wrap">
+      <div class="grid"><p class="label">With the developers</p><div class="body"><h2 class="t" id="dev" data-sr>I wrote the backlog <span class="g">for what we designed.</span></h2><p data-sr>I turned the screens into user stories, acceptance criteria and business rules, wrote them by hand and used AI to check them on the way to Jira and Confluence. Then I stayed with the twelve developers through 22 sprints and more than 60 refinement sessions.</p><p data-sr>After hand‑over, I kept going with the client’s change requests: analyse each one, agree what goes first, design it and follow it to production.</p></div></div>
+      <div class="grid"><span></span><div class="story" data-sr><p class="k">One user story, simplified</p>
+        <p class="us">As an operator at a service desk, I want to submit a request on behalf of a citizen, so that people without digital access get the same service.</p>
+        <ul><li>The request belongs to the citizen, not to the operator.</li><li>The citizen can follow it in the portal afterwards.</li><li>The history records who submitted it and when.</li></ul></div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="more">
+    <div class="wrap">
+      <div class="grid"><p class="label">More screens</p><div class="body"><h2 class="t" id="more" data-sr>More of <span class="g">the product.</span></h2></div></div><div class="gal"><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Services directory with highlights and filters"><img src="assets/sp/hf-g-pub-services.webp" alt="Services directory with highlights and filters" width="1800" height="2517" loading="lazy"></button><figcaption>Public portal: services directory</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Help centre with questions by theme"><img src="assets/sp/hf-g-pub-help.webp" alt="Help centre with questions by theme" width="1800" height="1761" loading="lazy"></button><figcaption>Public portal: help centre</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: List of the citizen’s requests with their state"><img src="assets/sp/hf-cj-4-requests.webp" alt="List of the citizen’s requests with their state" width="1800" height="1156" loading="lazy"></button><figcaption>Citizen: my requests</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Citizen calendar with appointments"><img src="assets/sp/hf-g-cit-calendar.webp" alt="Citizen calendar with appointments" width="1800" height="1125" loading="lazy"></button><figcaption>Citizen: appointments</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: People the citizen represents and who represents them"><img src="assets/sp/hf-g-cit-representation.webp" alt="People the citizen represents and who represents them" width="1800" height="1125" loading="lazy"></button><figcaption>Citizen: acting for someone else</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Notification preferences by channel"><img src="assets/sp/hf-g-cit-preferences.webp" alt="Notification preferences by channel" width="1800" height="1125" loading="lazy"></button><figcaption>Citizen: what to be told, and how</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Operator search by citizen name"><img src="assets/sp/hf-g-op-search.webp" alt="Operator search by citizen name" width="1800" height="1370" loading="lazy"></button><figcaption>Operator: search by citizen</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Operator performance dashboard"><img src="assets/sp/hf-g-op-performance.webp" alt="Operator performance dashboard" width="1800" height="1583" loading="lazy"></button><figcaption>Operator: own performance</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Calendar with meetings, rooms and equipment"><img src="assets/sp/hf-g-op-calendar.webp" alt="Calendar with meetings, rooms and equipment" width="1800" height="1125" loading="lazy"></button><figcaption>Operator: meetings, rooms and vehicles</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: List of communications to citizens"><img src="assets/sp/hf-g-op-comms.webp" alt="List of communications to citizens" width="1800" height="1125" loading="lazy"></button><figcaption>Operator: communications</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: List of integrations to approve"><img src="assets/sp/hf-g-psr-integrations.webp" alt="List of integrations to approve" width="1800" height="1125" loading="lazy"></button><figcaption>Audit console: integrations to approve</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Setting the app’s unavailable message"><img src="assets/sp/hf-mob-admin.webp" alt="Setting the app’s unavailable message" width="1800" height="1125" loading="lazy"></button><figcaption>Back office: the app’s downtime message</figcaption></figure></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="outcome">
+    <div class="wrap">
+      <div class="grid"><p class="label">Where it stands</p><div class="body"><h2 class="t" id="outcome" data-sr>Launching <span class="g">in January 2027.</span></h2><p data-sr>The client has validated the platform and the portal is already public. Requests open in January, and the entities are now building their own services in the form builder.</p><p data-sr>In 2026 I was invited to present the citizen’s journey live to government delegations at a European digital-government summit. By then, the same client had already asked me to lead their next product, the <a class="ul" href="employee-portal.html">Employee Portal</a>.</p></div></div>
+      <ol class="road" data-sr><li><b>150</b>services planned for launch, January 2027</li><li><b>200</b>planned for June 2027</li><li><b>250</b>planned for September 2027</li><li><b>300</b>planned for January 2028</li></ol>
+      <p class="note">These are the plan, not results. Usage figures come after the launch.</p>
+    </div>
+  </section>
+
+  <section aria-label="What I learned">
+    <div class="wrap grid">
+      <p class="label">What I learned</p>
+      <p class="learn" data-sr>My most useful work was the request states, rules and permissions <span class="g">that 50+ entities could all sign off.</span></p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <aside class="full" aria-labelledby="full-title">
+      <div>
+        <h2 id="full-title">Want to go through it together?</h2>
+        <p>I can walk you through any part of this case on a call.</p>
+      </div>
+      <a class="btn" href="mailto:lucascostapena@gmail.com?subject=Services%20Portal%3A%20full%20case" target="_blank" rel="noopener">Email me <span aria-hidden="true">→</span></a>
+    </aside>
+
+    <footer class="close">
+      <a href="./#work"><span class="pl">+</span> All work</a>
+      <div class="links"><span class="mail"><a href="mailto:lucascostapena@gmail.com" target="_blank" rel="noopener">lucascostapena@gmail.com</a><button class="copy" type="button" data-copy="lucascostapena@gmail.com">Copy</button><span class="sr" aria-live="polite"></span></span><a href="https://www.linkedin.com/in/lucascostapena/" target="_blank" rel="noopener"><span class="pl">+</span> LinkedIn</a><a href="#top">Back to top <span class="up">↑</span></a></div>
+    </footer>
+  </div>
+</main>
+<dialog class="lb" aria-label="Enlarged image"><button type="button">Close</button><img alt=""><p></p></dialog>
+
+<script>
+(function(){
+  var els=[].slice.call(document.querySelectorAll('[data-sr],[data-curtain]'));
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting||e.boundingClientRect.top<0){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{rootMargin:'0px 0px 15% 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  } else els.forEach(function(el){ el.classList.add('in'); });
+
+  /* enlarge a screen */
+  var lb=document.querySelector('dialog.lb'), li=lb.querySelector('img'), lp=lb.querySelector('p');
+  [].forEach.call(document.querySelectorAll('.z'),function(z){ z.addEventListener('click',function(){ var i=z.querySelector('img'); li.src=i.getAttribute('src'); li.alt=i.alt; lp.textContent=i.alt; lb.showModal(); }); });
+  lb.addEventListener('click',function(e){ if(e.target!==li) lb.close(); });
+
+  /* copy the email: mailto does nothing for people without a mail app */
+  [].forEach.call(document.querySelectorAll('.copy'),function(b){
+    b.addEventListener('click',function(){
+      var v=b.getAttribute('data-copy'), live=b.nextElementSibling;
+      function ok(){ b.textContent='Copied'; b.classList.add('done'); if(live) live.textContent='Email copied'; setTimeout(function(){ b.textContent='Copy'; b.classList.remove('done'); if(live) live.textContent=''; },2000); }
+      if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(v).then(ok,function(){}); }
+      else { var t=document.createElement('textarea'); t.value=v; document.body.appendChild(t); t.select(); try{ document.execCommand('copy'); ok(); }catch(e){} t.remove(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
