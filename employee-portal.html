@@ -425,13 +425,16 @@ a:hover>.up{animation:hop .6s var(--out)}
 </script>
 <script data-access>
 /* someone who has already opened the full case doesn't have to ask for it again */
-try{ if(localStorage.getItem('full:employee-portal')){
+(function(){
+  function go(){ try{ if(!localStorage.getItem('full:employee-portal')) return; }catch(x){ return; }
   var u='employee-portal-full.html', c=document.getElementById('full-case'), e=document.querySelector('.nav .end');
   c.querySelector('h2').textContent='You already have the full case.';
   c.querySelector('p').textContent='It has the sprint plan, the permissions matrix and more of the screens.';
   c.querySelector('.ask').innerHTML='<a class="btn" href="'+u+'">Open the full case <span aria-hidden="true">→</span></a>';
   e.href=u; e.lastChild.textContent=' Open the full case';
-} }catch(x){}
+}
+  go(); addEventListener('pageshow',go); addEventListener('storage',go);
+})();
 </script>
 </body>
 </html>

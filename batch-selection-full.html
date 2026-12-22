@@ -351,6 +351,7 @@ figcaption .k{color:var(--ink);font-weight:500}
 .onward li span{color:#4A5160}
 .onward li .arr{color:var(--ink);transition:transform .4s var(--out)}
 .onward li a:hover .arr{transform:translateX(6px)}
+.onward li i{font-style:normal;color:var(--ink)}
 .onward .note{margin-top:20px}
 @media (max-width:640px){.onward li a{grid-template-columns:1fr auto;gap:4px 16px;padding:18px 0}.onward li a span:not(.arr){grid-row:2}.onward li .arr{grid-row:1;grid-column:2}}
 </style>
@@ -469,7 +470,7 @@ figcaption .k{color:var(--ink);font-weight:500}
 
     <nav class="onward" aria-label="Where to go next">
       <p class="label">Where to go next</p>
-      <ul><li><a href="services-portal.html"><b>Services Portal</b><span>One front door to a regional government’s public services</span><span class="arr" aria-hidden="true">→</span></a></li><li><a href="employee-portal.html"><b>Employee Portal</b><span>Ten modules in ten weeks, approved sprint by sprint</span><span class="arr" aria-hidden="true">→</span></a></li><li><a href="./"><b>My portfolio</b><span>All my work, what I do and who I am</span><span class="arr" aria-hidden="true">→</span></a></li></ul>
+      <ul><li><a href="services-portal.html" data-case="services-portal"><b>Services Portal</b><span><i>Short version</i> · One front door to a regional government’s public services</span><span class="arr" aria-hidden="true">→</span></a></li><li><a href="employee-portal.html" data-case="employee-portal"><b>Employee Portal</b><span><i>Short version</i> · Ten modules in ten weeks, approved sprint by sprint</span><span class="arr" aria-hidden="true">→</span></a></li><li><a href="./"><b>My portfolio</b><span>All my work, what I do and who I am</span><span class="arr" aria-hidden="true">→</span></a></li></ul>
       <p class="note">You won’t lose this page. On this device, the short version of this case now links here too.</p>
     </nav>
 
@@ -506,7 +507,11 @@ figcaption .k{color:var(--ink);font-weight:500}
 </script>
 <script data-access>
 /* remembers, only in this browser, that this visitor has the full case, so the short version can link to it */
-try{ localStorage.setItem('full:batch-selection','1'); }catch(e){ var n=document.querySelector('.onward .note'); if(n) n.remove(); }
+(function(){
+  try{ localStorage.setItem('full:batch-selection','1'); }catch(e){ var n=document.querySelector('.onward .note'); if(n) n.remove(); return; }
+  function go(){ [].forEach.call(document.querySelectorAll('.onward [data-case]'),function(a){ var c=a.getAttribute('data-case'); if(localStorage.getItem('full:'+c)){ a.href=c+'-full.html'; a.querySelector('i').textContent='Full case'; } }); }
+  go(); addEventListener('pageshow',go); addEventListener('storage',go);
+})();
 </script>
 </body>
 </html>
