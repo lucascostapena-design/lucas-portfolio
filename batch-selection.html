@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
 <title>Batch Selection Tool — Lucas Costa Pena</title>
-<meta name="description" content="Case study coming back on Tuesday 22 December: a decision-support tool for a global seed company’s planners.">
-<meta name="robots" content="noindex">
+<meta name="description" content="Case study: a decision-support tool for a global seed company’s planners. Five data sources in one place, designed and tested in six weeks.">
 <meta property="og:image" content="https://lucascostapena.vercel.app/assets/og/og-bs.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -14,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Batch Selection Tool — Lucas Costa Pena">
-<meta property="og:description" content="Five data sources, one place to decide. Case study coming back on Tuesday.">
+<meta property="og:description" content="Five data sources, one place to decide.">
 <link rel="icon" href="favicon.ico">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -114,6 +113,9 @@ h3 .g{color:var(--gh)}
 .nums{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:40px;border-top:1px solid var(--line)}
 .nums li{padding:24px 24px 24px 0;border-bottom:1px solid var(--line)}
 .nums li:not(:nth-child(4n+1)){padding-left:24px;border-left:1px solid var(--line)}
+.nums.three{grid-template-columns:repeat(3,1fr)}
+.nums.three li:not(:nth-child(4n+1)){padding-left:0;border-left:0}
+.nums.three li:not(:nth-child(3n+1)){padding-left:24px;border-left:1px solid var(--line)}
 .nums b{display:block;font-size:clamp(2rem,3.6vw,3rem);font-weight:500;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
 .nums span{display:block;margin-top:10px;font-size:14px;color:var(--body);max-width:30ch}
 .note{margin-top:16px;font-size:13px;color:var(--soft)}
@@ -167,17 +169,51 @@ a:hover>.up{animation:hop .6s var(--out)}
   .full{grid-template-columns:1fr}
   .close{flex-direction:column}
 }
+@media (max-width:900px){.nums.three{grid-template-columns:1fr 1fr}.nums.three li:not(:nth-child(3n+1)){padding-left:0;border-left:0}.nums.three li:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}}
+@media (max-width:600px){.rituals,.cons{grid-template-columns:1fr}}
 @media (max-width:560px){.steps{grid-template-columns:1fr 1fr}.steps li{padding-left:0!important;border-left:0!important}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}[data-sr]{opacity:1!important}[data-curtain]::after{display:none}}
+/* constraints */
+.cons{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:40px;border-top:1px solid var(--ink)}
+.cons li{padding:20px 20px 0 0}
+.cons li+li{padding-left:20px;border-left:1px solid var(--line)}
+.cons .c{font-size:13px;color:var(--soft)}
+.cons b{display:block;margin-top:10px;font-size:19px;font-weight:500;letter-spacing:-.03em;line-height:1.2}
+.cons span{display:block;margin-top:8px;font-size:14px;color:var(--body)}
+/* rituals + tracks */
+.rituals{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
+.rituals>li{background:var(--panel);border-radius:6px;padding:20px}
+.rituals .w{font-size:12px;color:#565D6A}
+.rituals>li>b{display:block;margin-top:6px;font-size:17px;font-weight:500;letter-spacing:-.02em}
+.rituals ol{list-style:none;margin-top:12px;display:grid;gap:8px;counter-reset:q}
+.rituals ol li{background:none;padding:0;font-size:14px;line-height:1.4;color:var(--body);display:grid;grid-template-columns:18px 1fr}
+.rituals ol li::before{counter-increment:q;content:counter(q);font-size:12px;color:#565D6A;padding-top:1px}
+.rituals ol li:first-child{color:var(--ink);font-weight:500}
+.tracks{margin-top:40px;display:grid;grid-template-columns:110px repeat(7,1fr);gap:6px;font-size:12px}
+.tracks .h{color:var(--soft);align-self:center}
+.tracks .s{border-radius:4px;padding:10px 10px;line-height:1.3;min-height:56px}
+.tracks .d{background:var(--ink);color:#fff}
+.tracks .v{background:#E5E7EB;color:var(--ink)}
+.tracks .n{font-size:11px;opacity:.7;display:block;margin-bottom:2px}
+.tracks .e{visibility:hidden}
+.handoff{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin-top:28px;border-top:1px solid var(--line)}
+.handoff li{padding:16px 16px 0 0;font-size:14px;color:var(--body)}
+.handoff li+li{padding-left:16px;border-left:1px solid var(--line)}
+.handoff b{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
+@media (max-width:900px){.cons,.rituals{grid-template-columns:1fr 1fr}.cons li{padding-left:0!important;border-left:0!important;margin-bottom:16px}.tracks{grid-template-columns:72px repeat(7,minmax(60px,1fr));overflow-x:auto}.handoff{grid-template-columns:1fr}.handoff li{padding-left:0!important;border-left:0!important}}
 
-.hold{min-height:calc(100svh - 68px);display:flex;flex-direction:column;justify-content:center;padding:64px 0 96px}
-.hold .wrap{width:100%}
-.hold .intro{margin-top:24px}
-.soon{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--soft);margin-bottom:24px}
-.soon::before{content:"";width:8px;height:8px;border-radius:50%;background:#F59E0B}
-.acts{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:40px;font-size:15px;font-weight:500}
-.hold figure{margin-top:64px;max-width:900px}
+.lead-list{list-style:none;margin-top:28px;border-top:1px solid var(--line)}
+.lead-list li{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--body)}
+.lead-list b{color:var(--ink);font-weight:500}
+@media (max-width:600px){.lead-list li{grid-template-columns:1fr;gap:4px}}
+
+.dec.wide{grid-template-columns:1fr;gap:32px}
+.dec.wide>div:first-child{max-width:640px}
+.dec.wide .pair .frame{aspect-ratio:16/10}
+.srcs{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;list-style:none}
+.srcs li{font-size:14px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--ink)}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -185,21 +221,160 @@ a:hover>.up{animation:hop .6s var(--out)}
   <div class="wrap">
     <a class="brand" href="./"><img src="assets/me-av.webp" alt="" width="32" height="32">Lucas Costa Pena</a>
     <div class="mid"><a href="./#about"><span class="pl">+</span> About</a><a href="./#work"><span class="pl">+</span> Work</a></div>
-    <a class="end" href="mailto:lucascostapena@gmail.com" target="_blank" rel="noopener"><span class="pl">+</span> Get in touch</a>
+    <a class="end" href="#full-case"><span class="pl">+</span> Get the full case</a>
   </div>
 </nav>
-<main id="main" class="hold">
-  <div class="wrap">
-    <p class="soon">Being updated · back on Tuesday 22 December</p>
-    <p class="kind">Private sector · Case study</p>
-    <h1>Five data sources, one place to decide</h1>
-    <p class="intro">A decision-support tool for a global seed company’s planners, tested with planners in five countries. I’m rewriting this case study so it reads like the others. It comes back on Tuesday.</p>
-    <div class="acts">
-      <a class="btn" href="services-portal.html">Read the Services Portal case <span aria-hidden="true">→</span></a>
-      <a href="./#work"><span class="pl">+</span> All work</a>
+<main id="main">
+  <span id="top"></span>
+  <header class="head">
+    <div class="wrap">
+      <p class="kind">Private sector · Case study</p>
+      <h1>Five data sources, one place to decide</h1>
+      <p class="intro">Every month, seed production planners had about two days to decide which batches could meet each country’s demand. The answer was spread across a spreadsheet, ERP exports, PDF quality reports and rules that lived in people’s heads. I led the design of the tool where they now make that decision. The technology partner asked for me to lead it after our previous project together.</p>
+      <dl class="facts">
+        <div><dt>Role</dt><dd>Lead Product Designer</dd></div>
+        <div><dt>Team</dt><dd>2 designers I led,<br>6 partner developers</dd></div>
+        <div><dt>Timeline</dt><dd>6 weeks of design,<br>Mar – Apr 2024</dd></div>
+        <div><dt>Status</dt><dd>Launched in September 2024.<br>Reported in use in 8 countries.</dd></div>
+      </dl>
     </div>
-    <figure><img src="assets/bs-home-card.webp" alt="Batch Selection Tool dashboard and demand planning screens" width="2400" height="1600"></figure>
+  </header>
+  <div class="wrap">
+    <figure data-curtain>
+      <img src="assets/bs-home-card.webp" alt="The planner dashboard and the monthly demand screen" width="2400" height="1600" fetchpriority="high">
+    </figure>
+    <p class="note">Recreated from the real product. Layout, content and flows are the same; colours, type, names and data are changed.</p>
+    <div class="quick" aria-label="Quick read" data-sr>
+      <div><h2>The problem</h2><p>Planners cross-checked five sources by hand under a two-day deadline. Blending batches and approving exceptions happened in spreadsheets and email.</p></div>
+      <div><h2>My role</h2><p>I led the design from discovery to hand-over: research with the planners, the product structure, the design team and the documentation the developers built from. The client’s project manager owned scope and priorities.</p></div>
+      <div><h2>The outcome</h2><p>Designed and tested in six weeks, launched in September 2024. The technology partner reports it in use in eight countries.</p></div>
+    </div>
+  </div>
+
+  <section aria-labelledby="disc">
+    <div class="wrap grid">
+      <p class="label">Discovery</p>
+      <div class="body">
+        <h3 id="disc" data-sr>The answer lived <span class="g">in five places.</span></h3>
+        <ul class="srcs" data-sr><li>Monthly production plan</li><li>ERP stock exports</li><li>Quality reports in PDF</li><li>Country requirements</li><li>Blending rules</li></ul>
+        <p data-sr style="margin-top:28px">In three knowledge-sharing sessions with planners and process experts, we mapped the real process, including the rules nobody had written down. The tool had to serve three roles: site planners who match and blend, regional planners who follow progress, and process experts who approve exceptions.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="decisions">
+    <div class="wrap">
+      <h2 class="label" id="decisions">Key decisions</h2>
+      <div style="margin-top:32px">
+        <div class="dec wide">
+          <div data-sr>
+            <h3>Start from demand, not from stock</h3>
+            <p>The first concept opened on a stock dashboard. Planners think in orders to fulfil, so we moved the starting point to the monthly demand, split into three work queues: to match, process orders and exceptions.</p>
+          </div>
+          <div class="pair" data-curtain>
+            <figure><div class="frame"><img src="assets/bs/lofi1-dashboard.webp" alt="First concept: a stock-first dashboard in low fidelity" width="1746" height="1098" loading="lazy"></div><figcaption>First concept: stock first.</figcaption></figure>
+            <figure><div class="frame"><img src="assets/bs/s02-mps.webp" alt="Final design: the monthly demand in three work queues" width="1920" height="1080" loading="lazy"></div><figcaption>Final: the month’s demand, in three queues.</figcaption></figure>
+          </div>
+        </div>
+        <div class="dec">
+          <div data-sr>
+            <h3>Simulate the blend before making it</h3>
+            <p>Blending was the step with the most errors. A calculator shows the quality of the blend while the planner adds batches, with every parameter checked against the country’s rules. <b>The tool flags the risk. The planner still makes the decision.</b></p>
+          </div>
+          <figure data-curtain>
+            <div class="frame"><img src="assets/bs/s14-mix-calculator.webp" alt="The blend calculator: each quality parameter marked in spec, near limit or out of spec" width="2206" height="1224" loading="lazy"></div>
+            <figcaption>Each parameter updates as quantities change: in spec, near the limit or out of spec.</figcaption>
+          </figure>
+        </div>
+        <div class="dec wide">
+          <div data-sr>
+            <h3>Exceptions inside the tool, not in email</h3>
+            <p>A batch out of spec goes to an exception queue for a process expert to approve or deny. Only approved requests move on to production, and each decision keeps its reason, date and owner.</p>
+          </div>
+          <div class="pair" data-curtain>
+            <figure><div class="frame"><img src="assets/bs/s06-derogation.webp" alt="Exception requests with pending, approved and denied tabs" width="1920" height="1080" loading="lazy"></div><figcaption>Requests by state: pending, approved, denied.</figcaption></figure>
+            <figure><div class="frame"><img src="assets/bs/s13-mps-derogation.webp" alt="One request expanded with the batches, the reason and who approved it" width="1920" height="1080" loading="lazy"></div><figcaption>Each request shows its batches, reason and approver.</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="test">
+    <div class="wrap grid">
+      <p class="label">Testing</p>
+      <div class="body">
+        <h3 id="test" data-sr>Planners showed us <span class="g">the rules we had missed.</span></h3>
+        <p data-sr>Six moderated sessions on a clickable prototype: one in-house and five remote, with planners in Spain, Italy, Türkiye, Ukraine and Russia. Twelve tasks covered the whole journey. Two changes came straight from them.</p>
+        <ul class="lead-list" data-sr>
+          <li><b>Country restrictions</b><span>Some countries can’t receive stock from certain others. Those batches are now flagged before they are matched.</span></li>
+          <li><b>Countries that never blend</b><span>Blending became conditional, so those planners never see options they can’t use.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap grid" style="margin-top:48px"><div></div>
+      <figure data-curtain><div class="frame"><img src="assets/bs/s03-match.webp" alt="Matching demand and stock, with a warning on a batch that fails the destination country’s germination requirement" width="1920" height="1080" loading="lazy"></div><figcaption>A batch that fails the destination country’s requirement is flagged during the match.</figcaption></figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="delivery">
+    <div class="wrap grid">
+      <p class="label">Hand-over</p>
+      <div class="body">
+        <h3 id="delivery" data-sr>Documentation the developers <span class="g">could build from.</span></h3>
+        <p data-sr>The first story map had 17 stories across six domains. By hand-over it had more than 60, with acceptance criteria and business rules for 35 screens. I wrote the documentation the technology partner built from, then followed six development sprints with their developers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="outcome">
+    <div class="wrap">
+      <div class="grid"><p class="label">Outcome</p><h3 id="outcome" data-sr>Launched, <span class="g">in September 2024.</span></h3></div>
+      <ul class="nums three" data-sr>
+        <li><b>6</b><span>weeks from kick-off to hand-over, with testing included</span></li>
+        <li><b>40</b><span>working sessions with the client and the team</span></li>
+        <li><b>60+</b><span>user stories behind 35 designed screens</span></li>
+        <li><b>5</b><span>countries where planners tested the prototype</span></li>
+        <li><b>8</b><span>countries where the technology partner reports the tool in use</span></li>
+        <li><b>55%</b><span>faster planning response, projected by the client from prototype timings</span></li>
+      </ul>
+      <p class="note">The 55% is the client’s projection, not a measured result.</p>
+    </div>
+  </section>
+
+  <section aria-label="What I learned">
+    <div class="wrap grid">
+      <p class="label">What I learned</p>
+      <p class="learn" data-sr>Two of the rules that mattered most only came up in testing, when planners from five countries used the prototype. <span class="g">I now test the exceptions as early as the main flow.</span></p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <aside class="full" id="full-case" aria-labelledby="full-title">
+      <div>
+        <h2 id="full-title">Want the full case?</h2>
+        <p>If you have the time (we rarely do), I’ll send you the full case: the process maps, the story map, every screen and the test plan.</p>
+      </div>
+      <a class="btn" href="mailto:lucascostapena@gmail.com?subject=Full%20case%3A%20Batch%20Selection%20Tool" target="_blank" rel="noopener">Ask for the full case <span aria-hidden="true">→</span></a>
+    </aside>
+    <nav class="next" aria-label="Next case">
+      <p class="label">Next case</p>
+      <a class="next-link" href="services-portal.html"><span>One front door to a regional government’s public services</span> <span class="arr" aria-hidden="true">→</span></a>
+    </nav>
+    <footer class="close">
+      <a href="./#work"><span class="pl">+</span> All work</a>
+      <div class="links"><a href="mailto:lucascostapena@gmail.com" target="_blank" rel="noopener"><span class="pl">+</span> Write to me</a><a href="https://www.linkedin.com/in/lucascostapena/" target="_blank" rel="noopener"><span class="pl">+</span> LinkedIn</a><a href="#top">Back to top <span class="up">↑</span></a></div>
+    </footer>
   </div>
 </main>
+<script>
+(function(){
+  var els=[].slice.call(document.querySelectorAll('[data-sr],[data-curtain]'));
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting||e.boundingClientRect.top<0){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{rootMargin:'0px 0px 15% 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  } else els.forEach(function(el){ el.classList.add('in'); });
+})();
+</script>
 </body>
 </html>
