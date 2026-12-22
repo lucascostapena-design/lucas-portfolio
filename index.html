@@ -189,6 +189,12 @@ footer{overflow:hidden}
   h1 .ln>span,.facts,[data-sr]{transform:none!important;opacity:1!important}
   [data-curtain]::after{display:none}
 }
+.mail{display:inline-flex;align-items:center;gap:10px}
+.copy{font:inherit;font-size:13px;font-weight:500;color:var(--soft);background:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;cursor:pointer;transition:color .2s,border-color .2s}
+.copy:hover{color:var(--ink);border-color:#D1D5DB}
+.copy.done{color:#15803D;border-color:#BBF7D0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (pointer:coarse){.nav a,.foot a,.close a{display:inline-block;padding-block:12px;margin-block:-12px}.copy{min-height:44px;padding:0 16px}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -233,7 +239,7 @@ footer{overflow:hidden}
       <h2 data-sr>What it does. How it’s built. How it looks. <span class="g">I&nbsp;care about all three.</span></h2>
       <p class="lead" data-sr style="--d:.1s">Most of my projects start with an RFP, a public tender or a product that needs consolidating, and with people who each need something different. <b>My job is to find what users and the business need, get it signed off and stay with the developers until it’s built.</b></p>
       <p class="lead" data-sr style="--d:.15s">I lead the design team, run the client sessions and agree decisions with engineering. I’ve also worked on the proposals behind some of them, so I know a project before it starts. Years of teaching made me good at explaining decisions to designers and to everyone else. I work in Portuguese, Spanish and English.</p>
-      <img class="sig" src="assets/signature.png" alt="Lucas Costa Pena’s signature" width="150" height="91">
+      <img class="sig" src="assets/signature.webp" alt="Lucas Costa Pena’s signature" width="150" height="91">
       <div data-sr><ul class="tags"><li>Product design</li><li>Product ownership</li><li>Design leadership</li><li>Consultancy</li></ul><p class="for">For public services, internal platforms and enterprise tools.</p></div>
     </div>
   </div>
@@ -300,43 +306,23 @@ footer{overflow:hidden}
       <div class="recs" data-sr>
       <figure class="rec">
         <span class="av"><img src="assets/people/elia.webp" alt="" width="32" height="32" loading="lazy"></span>
-        <blockquote class="bubble">He stands out for his ability to tackle complex challenges, structure problems effectively and translate them into clear, meaningful solutions that address both people’s needs and business objectives.</blockquote>
+        <blockquote class="bubble">He stands out for his ability to tackle complex challenges, structure problems effectively and translate them into clear, meaningful solutions that address both people’s needs and business objectives. […] He communicates ideas clearly and confidently, adapts his approach to different audiences and has a natural ability to bridge different perspectives, particularly in multidisciplinary collaboration and client-facing environments.</blockquote>
         <figcaption class="who">Élia Faustino, Head of Management Consulting at askblue</figcaption>
       </figure>
       <figure class="rec">
-        <span class="av"><img src="assets/people/caio.webp" alt="" width="32" height="32" loading="lazy"></span>
-        <blockquote class="bubble">Lucas is a strong product designer, and it shows in the way he teaches. He makes complex topics clear, shares his knowledge generously and backs it up with real project experience.</blockquote>
-        <figcaption class="who">Caio Posse, Visual Designer at Google · former student</figcaption>
-      </figure>
-      <figure class="rec">
         <span class="av"><img src="assets/people/mariana.webp" alt="" width="32" height="32" loading="lazy"></span>
-        <blockquote class="bubble">On one of the projects, he also took on product ownership responsibilities alongside creative direction, showing that he can understand the client’s needs, turn them into concrete solutions and bridge the gap with the development teams.</blockquote>
+        <blockquote class="bubble">On one of the projects, he also took on product ownership responsibilities alongside creative direction, showing that he can understand the client’s needs, turn them into concrete solutions and bridge the gap with the development teams. […] As a manager, it was always reassuring to know I could count on him.</blockquote>
         <figcaption class="who">Mariana Neves, Manager at askblue · translated from Portuguese</figcaption>
       </figure>
       <figure class="rec">
         <span class="av"><img src="assets/people/joana.webp" alt="" width="32" height="32" loading="lazy"></span>
-        <blockquote class="bubble">He is highly committed to the product, always keeping a close eye on priorities and making sure requirements are clearly understood and delivered.</blockquote>
+        <blockquote class="bubble">He is an excellent communicator who knows how to build strong, trusting relationships with clients and understand their needs. He is highly committed to the product, always keeping a close eye on priorities and making sure requirements are clearly understood and delivered.</blockquote>
         <figcaption class="who">Joana Montezuma, Strategy &amp; Business Consultant</figcaption>
       </figure>
       <figure class="rec">
-        <span class="av"><img src="assets/people/susana.webp" alt="" width="32" height="32" loading="lazy"></span>
-        <blockquote class="bubble">Lucas knows how to recognise people’s potential and give them the space and autonomy to take on responsibilities, demonstrate their skills and develop professionally.</blockquote>
-        <figcaption class="who">Susana Almada, UX/UI &amp; Product Designer</figcaption>
-      </figure>
-      <figure class="rec">
-        <span class="av"><img src="assets/people/andre.webp" alt="" width="32" height="32" loading="lazy"></span>
-        <blockquote class="bubble">Lucas is a pragmatic, empathetic, fun, and creative mind who effortlessly supports clients across multiple industries.</blockquote>
-        <figcaption class="who">André Nunes, Design Guru at Critical TechWorks</figcaption>
-      </figure>
-      <figure class="rec">
-        <span class="av"><img src="assets/people/patricia.webp" alt="" width="32" height="32" loading="lazy"></span>
-        <blockquote class="bubble">He knows how to engage with different people, create alignment and keep conversations productive.</blockquote>
-        <figcaption class="who">Patrícia Guerreiro, Senior Strategy &amp; Business Consultant</figcaption>
-      </figure>
-      <figure class="rec">
-        <span class="av"><img src="assets/people/sandra.webp" alt="" width="32" height="32" loading="lazy"></span>
-        <blockquote class="bubble">He is always willing to support others, share his knowledge and help those around him grow.</blockquote>
-        <figcaption class="who">Sandra Barra, UX/UI Designer</figcaption>
+        <span class="av"><img src="assets/people/caio.webp" alt="" width="32" height="32" loading="lazy"></span>
+        <blockquote class="bubble">Lucas is a strong product designer, and it shows in the way he teaches. He makes complex topics clear, shares his knowledge generously and backs it up with real project experience. His communication skills stood out from day one: his feedback was always clear and thoughtful, and he kept the whole class engaged.</blockquote>
+        <figcaption class="who">Caio Posse, Visual Designer at Google · former student</figcaption>
       </figure>
       </div>
       <p class="recs-more" data-sr>Full recommendations on <a href="https://www.linkedin.com/in/lucascostapena/" target="_blank" rel="noopener">LinkedIn</a></p>
@@ -350,7 +336,7 @@ footer{overflow:hidden}
   <div class="wrap">
     <div class="foot">
       <span class="now">Spain · <time id="clock">—</time></span>
-      <a href="mailto:lucascostapena@gmail.com" target="_blank" rel="noopener"><span class="pl">+</span> send me a message</a>
+      <span class="mail"><a href="mailto:lucascostapena@gmail.com" target="_blank" rel="noopener">lucascostapena@gmail.com</a><button class="copy" type="button" data-copy="lucascostapena@gmail.com">Copy</button><span class="sr" aria-live="polite"></span></span>
       <span class="end"><a href="https://www.linkedin.com/in/lucascostapena/" target="_blank" rel="noopener"><span class="pl">+</span> LinkedIn</a><a href="#top">Back to top <span class="up">↑</span></a></span>
     </div>
     <a class="giant" href="mailto:lucascostapena@gmail.com" data-cursor="Send me a message" aria-label="Send me a message" target="_blank" rel="noopener">LUCAS</a>
@@ -402,6 +388,16 @@ footer{overflow:hidden}
   var gi=document.querySelector('.giant');
   function fit(){ gi.style.fontSize='200px'; var w=gi.parentNode.clientWidth-parseFloat(getComputedStyle(gi.parentNode).paddingLeft)*2; gi.style.fontSize=(200*w/gi.scrollWidth).toFixed(1)+'px'; }
   fit(); addEventListener('resize',fit); if(document.fonts) document.fonts.ready.then(fit);
+
+  /* copy the email: mailto does nothing for people without a mail app */
+  [].forEach.call(document.querySelectorAll('.copy'),function(b){
+    b.addEventListener('click',function(){
+      var v=b.getAttribute('data-copy'), live=b.nextElementSibling;
+      function ok(){ b.textContent='Copied'; b.classList.add('done'); if(live) live.textContent='Email copied'; setTimeout(function(){ b.textContent='Copy'; b.classList.remove('done'); if(live) live.textContent=''; },2000); }
+      if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(v).then(ok,function(){}); }
+      else { var t=document.createElement('textarea'); t.value=v; document.body.appendChild(t); t.select(); try{ document.execCommand('copy'); ok(); }catch(e){} t.remove(); }
+    });
+  });
 })();
 </script>
 </body>
