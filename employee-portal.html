@@ -102,7 +102,6 @@ h3 .g{color:var(--gh)}
 .pair .frame,.flow .frame{display:grid;place-items:center}
 .pair .frame img,.flow .frame img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
 
-
 /* self-service flow */
 .flow{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:40px 24px;margin-top:48px;counter-reset:f}
 .flow li{counter-increment:f}
@@ -123,7 +122,6 @@ h3 .g{color:var(--gh)}
 
 .learn{font-size:clamp(1.6rem,3vw,2.5rem);font-weight:500;line-height:1.15;letter-spacing:-.035em;max-width:24ch}
 .learn .g{color:var(--gh)}
-
 
 .next{margin-top:clamp(72px,9vw,120px);border-top:1px solid var(--line);padding-top:32px}
 .next .label{margin-bottom:16px;color:var(--soft)}
@@ -201,7 +199,7 @@ a:hover>.up{animation:hop .6s var(--out)}
 .handoff li{padding:16px 16px 0 0;font-size:14px;color:var(--body)}
 .handoff li+li{padding-left:16px;border-left:1px solid var(--line)}
 .handoff b{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
-@media (max-width:900px){.cons,.rituals{grid-template-columns:1fr 1fr}.cons li{padding-left:0!important;border-left:0!important;margin-bottom:16px}.tracks{grid-template-columns:72px repeat(7,minmax(60px,1fr));overflow-x:auto}.handoff{grid-template-columns:1fr}.handoff li{padding-left:0!important;border-left:0!important}}
+@media (max-width:900px){.cons,.rituals{grid-template-columns:1fr 1fr}.cons li{padding-left:0!important;border-left:0!important;margin-bottom:16px}.tracks{grid-template-columns:72px repeat(7,minmax(104px,1fr));overflow-x:auto}.handoff{grid-template-columns:1fr}.handoff li{padding-left:0!important;border-left:0!important}}
 
 .lead-list{list-style:none;margin-top:28px;border-top:1px solid var(--line)}
 .lead-list li{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--body)}
@@ -252,7 +250,7 @@ a:hover>.up{animation:hop .6s var(--out)}
     <div class="wrap">
       <p class="kind">Public sector · Leadership · Case study</p>
       <h1>Ten modules in ten weeks, approved sprint by sprint</h1>
-      <p class="intro">An employee portal for a whole regional administration, for a potential 18,000 civil servants. The client asked for me by name to lead it: the product, the team and the way we worked with engineering.</p>
+      <p class="intro">News, documents, search, requests and dashboards in one place, for a whole regional administration and a potential 18,000 civil servants. The client asked for me by name to lead it.</p>
       <dl class="facts">
         <div><dt>Role</dt><dd>Lead Product Designer,<br>also acting as Product Owner</dd></div>
         <div><dt>Team</dt><dd>2 designers I led,<br>5 developers</dd></div>
@@ -269,38 +267,26 @@ a:hover>.up{animation:hop .6s var(--out)}
     <div class="quick" aria-label="Quick read" data-sr>
       <div><h2>The problem</h2><p>One portal for every employee of a regional administration. Fixed scope, ten weeks of design, and four levels of hierarchy behind every permission.</p></div>
       <div><h2>My task</h2><p>Lead the product, the design team and the day-to-day work with five developers, also acting as Product Owner.</p></div>
-      <div><h2>What I did</h2><p>Set up a dual-track framework with six design sprints, ran 16 sessions with the client, and replaced raw-data dashboards with curated widgets.</p></div>
+      <div><h2>What I did</h2><p>Before any screen, defined the framework: roles, dual-track sprints and meetings. Then ran 16 sessions with the client and replaced raw-data dashboards with curated widgets.</p></div>
       <div><h2>The result</h2><p>Every sprint approved by the client and development finished in under three months. Engineering estimated more than 45% less integration effort. Awaiting go-live.</p></div>
     </div>
   </div>
 
   <section aria-labelledby="setup">
     <div class="wrap">
-      <div class="grid"><p class="label">How I set it up</p><h3 id="setup" data-sr>The scope and the date were fixed, <span class="g">so I changed how we worked.</span></h3></div>
+      <div class="grid"><p class="label">Before the design</p><div class="body"><h3 id="setup" data-sr>Before the first screen, <span class="g">I&nbsp;designed how we would work.</span></h3><p data-sr>The deadline was too short to design everything first and build it later. So I started with the project framework: who would do what, when engineering would come in, and what would go into each sprint.</p></div></div>
       <ol class="cons" data-sr>
-        <li><p class="c">A scope fixed by contract</p><b>Turn requirements into questions</b><span>Client sessions were for understanding each requirement, not renegotiating it.</span></li>
-        <li><p class="c">A ten-week deadline</p><b>Work in design sprints</b><span>One or two modules per sprint, and a client approval before the next one started.</span></li>
-        <li><p class="c">An existing design system</p><b>Go straight to high fidelity</b><span>The Services Portal components covered most needs, so wireframes would only have slowed us down.</span></li>
-        <li><p class="c">The same users and ecosystem</p><b>Reuse before designing</b><span>Users, permissions and notifications followed the Services Portal patterns.</span></li>
+        <li><p class="c">Who does what</p><b>Roles first</b><span>I defined what each designer would own. I&nbsp;led the product and the backlog.</span></li>
+        <li><p class="c">When engineering comes in</p><b>Dual-track agile</b><span>Design went first, and development followed one sprint later on the same modules.</span></li>
+        <li><p class="c">What goes into each sprint</p><b>Ten modules, six sprints</b><span>One or two modules at a time, and a client approval before the next sprint started.</span></li>
+        <li><p class="c">When we meet</p><b>Four fixed meetings</b><span>I set the agenda, wrote the invites and gave each meeting three questions.</span></li>
       </ol>
-    </div>
-  </section>
-
-  <section aria-labelledby="rhythm">
-    <div class="wrap">
-      <div class="grid"><p class="label">The rhythm</p><div class="body"><h3 id="rhythm" data-sr>Every meeting had to end <span class="g">with a decision.</span></h3><p data-sr>Before the first sprint, I set the team’s routine: four meetings, each with three fixed questions to keep it short.</p></div></div>
-      <ul class="rituals" data-sr>
-        <li><p class="w">Day 1 · 30 min</p><b>Sprint Planning</b><ol><li>What is our North Star for this sprint?</li><li>Which tasks look like the biggest mountains?</li><li>How will we know we’re done?</li></ol></li>
-        <li><p class="w">Every morning · 30 min</p><b>Morning Kick-off</b><ol><li>What’s my top focus today?</li><li>What’s blocking me?</li><li>Where can I ask for backup?</li></ol></li>
-        <li><p class="w">Every evening · 30 min</p><b>Evening Wrap-up</b><ol><li>What did I get done today that I’m proud of?</li><li>What will I pick up tomorrow?</li><li>Did we learn something worth sharing?</li></ol></li>
-        <li><p class="w">Last day · 30 min</p><b>Sprint Review</b><ol><li>What did we actually deliver this sprint?</li><li>How did it bring value to users?</li><li>What feedback will make the next sprint sharper?</li></ol></li>
-      </ul>
     </div>
   </section>
 
   <section aria-labelledby="eng">
     <div class="wrap">
-      <div class="grid"><p class="label">Dual-track</p><div class="body"><h3 id="eng" data-sr>Design and development <span class="g">ran one sprint apart.</span></h3><p data-sr>Every Sprint Review was also a hand-over. Developers built a module while the design team moved on to the next one. To avoid writing everything twice, the sprint report for the client became the developers’ Jira stories, drafted with AI and reviewed by me.</p></div></div>
+      <div class="grid"><p class="label">Dual-track</p><div class="body"><h3 id="eng" data-sr>Design and development <span class="g">ran one sprint apart.</span></h3><p data-sr>Every Sprint Review was also a hand-over. Developers built a module while the design team moved on to the next one. With the Services Portal design system in place, we skipped wireframes and went straight to high fidelity. To avoid writing everything twice, the sprint report for the client became the developers’ Jira stories, drafted with AI and reviewed by me.</p></div></div>
       <div class="tracks" tabindex="0" role="img" aria-label="Design sprints S1 to S6, each followed one step later by the development sprint for the same modules">
         <span class="h">Design</span>
         <span class="s d" style="--t:0"><span class="n">S1</span>Content</span><span class="s d" style="--t:1"><span class="n">S2</span>Directory · back office</span><span class="s d" style="--t:2"><span class="n">S3</span>Search · feedback</span><span class="s d" style="--t:3"><span class="n">S4</span>Notifications · documents</span><span class="s d" style="--t:4"><span class="n">S5</span>Dashboards · service desk</span><span class="s d" style="--t:5"><span class="n">S6</span>Quick links</span><span class="s e"></span>
@@ -311,6 +297,18 @@ a:hover>.up{animation:hop .6s var(--out)}
         <li><b>Friday · hand-over</b>Sprint Review with the developers in the room and the documentation delivered.</li>
         <li><b>Monday · their planning</b>I joined the development sprint planning to answer questions on the spot.</li>
         <li><b>Monday · our planning</b>Then the design team planned the next module, with the developers’ feedback fresh.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="rhythm">
+    <div class="wrap">
+      <div class="grid"><p class="label">The rhythm</p><div class="body"><h3 id="rhythm" data-sr>Every meeting had to end <span class="g">with a decision.</span></h3></div></div>
+      <ul class="rituals" data-sr>
+        <li><p class="w">Day 1 · 30 min</p><b>Sprint Planning</b><ol><li>What is our North Star for this sprint?</li><li>Which tasks look like the biggest mountains?</li><li>How will we know we’re done?</li></ol></li>
+        <li><p class="w">Every morning · 30 min</p><b>Morning <span style="white-space:nowrap">Kick-off</span></b><ol><li>What’s my top focus today?</li><li>What’s blocking me?</li><li>Where can I ask for backup?</li></ol></li>
+        <li><p class="w">Every evening · 30 min</p><b>Evening <span style="white-space:nowrap">Wrap-up</span></b><ol><li>What did I get done today that I’m proud of?</li><li>What will I pick up tomorrow?</li><li>Did we learn something worth sharing?</li></ol></li>
+        <li><p class="w">Last day · 30 min</p><b>Sprint Review</b><ol><li>What did we actually deliver this sprint?</li><li>How did it bring value to users?</li><li>What feedback will make the next sprint sharper?</li></ol></li>
       </ul>
     </div>
   </section>
@@ -327,7 +325,7 @@ a:hover>.up{animation:hop .6s var(--out)}
 
   <section aria-labelledby="stake">
     <div class="wrap">
-      <div class="grid"><p class="label">With the client</p><div class="body"><h3 id="stake" data-sr>Who publishes, who approves, <span class="g">and at which level.</span></h3><p data-sr>Government, departments, entities and sub-entities each publish, approve and manage their own people. In 16 sessions with the client, 8 on requirements and 8 co-creating the screens, we turned that structure into six cumulative profiles and designed every approval rule with them.</p></div></div>
+      <div class="grid"><p class="label">With the client</p><div class="body"><h3 id="stake" data-sr>Who publishes, who approves, <span class="g">and at which level.</span></h3><p data-sr>Government, departments, entities and sub-entities each publish, approve and manage their own people. The scope was fixed by contract, so our sessions were for understanding each requirement, not renegotiating it. In 16 of them, 8 on requirements and 8 co-creating the screens, we turned that structure into six cumulative profiles and designed every approval rule with them.</p></div></div>
       <div class="pair" style="margin-top:40px">
         <figure data-curtain><div class="frame"><img src="assets/ep/g-user-profiles.webp" alt="A user record listing every profile and level the person holds" width="1600" height="1912" loading="lazy"></div><figcaption>Every profile a person holds, by level, in one record.</figcaption></figure>
         <figure data-curtain><div class="frame"><img src="assets/ep/g-ap-detail.webp" alt="An approval request showing who approved before and the four possible decisions" width="1600" height="1256" loading="lazy"></div><figcaption>A news item goes to each level for approval, from sub-entity up to government.</figcaption></figure>
@@ -336,8 +334,8 @@ a:hover>.up{animation:hop .6s var(--out)}
   </section>
 
   <section aria-labelledby="team">
-    <div class="wrap grid">
-      <p class="label">Leading the team</p>
+    <div class="wrap">
+      <div class="grid"><p class="label">Leading the team</p>
       <div class="body">
         <h3 id="team" data-sr>I asked the team <span class="g">to critique my work too.</span></h3>
         <p data-sr>I led two designers hired for this project and gave each of them parts of the product to own.</p>
@@ -346,7 +344,7 @@ a:hover>.up{animation:hop .6s var(--out)}
           <li><b>Ownership</b><span>I handed one designer the employee workspace, from design to the client presentation. It was approved in the first round.</span></li>
           <li><b>Growth</b><span>She was promoted after the project, with my feedback to management.</span></li>
         </ul>
-      </div>
+      </div></div>
     </div>
   </section>
 
@@ -354,7 +352,7 @@ a:hover>.up{animation:hop .6s var(--out)}
     <div class="wrap">
       <div class="grid"><p class="label">Outcome</p><h3 id="outcome" data-sr>Delivered in December 2025, <span class="g">awaiting go‑live.</span></h3></div>
       <ul class="nums three" data-sr>
-        <li><b>6</b><span>design sprints, each approved by the client before the next one started</span></li>
+        <li><b>6</b><span>design sprints, all approved by the client</span></li>
         <li><b>10</b><span>modules designed, documented and handed over in ten weeks</span></li>
         <li><b>&lt;3</b><span>months for engineering to build it, with me alongside until the end</span></li>
         <li><b>&gt;45%</b><span>less integration effort, estimated by engineering, after we redefined the APIs</span></li>
