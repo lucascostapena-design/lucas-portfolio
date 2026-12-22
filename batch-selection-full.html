@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Batch Selection, full case — Lucas Costa Pena</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta property="og:image" content="https://lucascostapena.vercel.app/assets/og/og-bs.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Batch Selection, full case — Lucas Costa Pena">
+<meta property="og:description" content="Five data sources, one place to decide.">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B0D12;--body:#374151;--soft:#6B7280;--gh:#858B95;--line:#ECEDEF;--panel:#F4F5F7;--pad:clamp(20px,8.33vw,120px);--ease:cubic-bezier(.65,0,.35,1);--out:cubic-bezier(.16,1,.3,1);--curtain:cubic-bezier(.76,0,.24,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;touch-action:manipulation;-webkit-tap-highlight-color:transparent;scroll-behavior:smooth}
+body{background:#fff;color:var(--ink);font-family:Geist,"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55;letter-spacing:-.015em;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:12px;top:-48px;z-index:50;background:var(--ink);color:#fff;padding:8px 12px;border-radius:6px;font-size:14px}
+.skip:focus{top:12px}
+[id]{scroll-margin-top:88px}
+h1,h2,h3,h4{text-wrap:balance}
+p,li,dd,figcaption{text-wrap:pretty}
+.wrap{max-width:calc(1200px + var(--pad)*2);margin:0 auto;padding:0 var(--pad)}
+.pl{display:inline-block;transition:transform .3s var(--out)}
+a:hover>.pl{transform:rotate(90deg)}
+
+.nav{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.nav .wrap{height:68px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;font-size:14px;font-weight:500}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{width:32px;height:32px;border-radius:50%;filter:grayscale(1)}
+.nav .mid{display:flex;gap:28px}
+.nav .end{justify-self:end}
+
+/* header */
+.head{padding:clamp(56px,8vw,112px) 0 48px}
+.kind{font-size:14px;color:var(--soft);margin-bottom:24px}
+h1{font-size:clamp(2.4rem,5.4vw,4.75rem);font-weight:500;line-height:1;letter-spacing:-.045em;max-width:17ch}
+.intro{max-width:640px;margin-top:28px;font-size:18px;color:var(--body)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.facts dt{color:var(--soft)}
+.facts dd{margin-top:4px}
+
+figure{margin:0}
+figcaption{margin-top:12px;font-size:13px;color:var(--soft);max-width:640px}
+.frame{background:var(--panel);padding:clamp(12px,2vw,28px);border-radius:4px}
+.frame img{border-radius:3px;box-shadow:0 12px 40px rgba(15,20,30,.10)}
+
+/* quick read */
+.quick{display:grid;grid-template-columns:repeat(4,1fr);margin-top:72px;border-top:1px solid var(--ink)}
+.quick div{padding:24px 24px 0 0}
+.quick div+div{padding-left:24px;border-left:1px solid var(--line)}
+.quick h2{font-size:14px;font-weight:500;letter-spacing:-.01em}
+.quick p{margin-top:10px;font-size:16px;line-height:1.5}
+@media (min-width:901px) and (max-width:1180px){.quick{grid-template-columns:1fr 1fr}.quick div:nth-child(3){padding-left:0;border-left:0}.quick div:nth-child(n+3){border-top:1px solid var(--line);margin-top:24px}}
+a.ul{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--gh);transition:text-decoration-color .2s}
+a.ul:hover{text-decoration-color:var(--ink)}
+
+/* sections */
+section{padding:clamp(104px,12vw,176px) 0 0}
+.grid{display:grid;grid-template-columns:1fr 2fr;gap:clamp(32px,5.5vw,80px)}
+.label{font-size:15px;font-weight:500;letter-spacing:-.02em}
+h3{font-size:clamp(1.8rem,3.4vw,2.9rem);font-weight:500;line-height:1.05;letter-spacing:-.04em}
+h3 .g{color:var(--gh)}
+.body p{max-width:620px;margin-top:20px;color:var(--body)}
+.body p b{color:var(--ink);font-weight:500}
+
+/* role */
+.owned{list-style:none;margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:0 32px;border-top:1px solid var(--line)}
+.owned li{padding:16px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--body)}
+.owned b{display:block;color:var(--ink);font-weight:500;font-size:16px;margin-bottom:2px}
+
+/* end to end */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);margin-top:40px;border-top:1px solid var(--ink);counter-reset:s}
+.steps li{padding:20px 16px 0 0;counter-increment:s}
+.steps li+li{padding-left:16px;border-left:1px solid var(--line)}
+.steps .t{font-size:13px;color:var(--soft)}
+.steps .t::before{content:counter(s) " · "}
+.steps b{display:block;margin-top:10px;font-size:26px;font-weight:500;letter-spacing:-.04em;line-height:1.05;font-variant-numeric:tabular-nums}
+.steps span{display:block;margin-top:8px;font-size:14px;line-height:1.45;color:var(--body)}
+
+/* decisions */
+.dec{display:grid;grid-template-columns:1fr 2fr;gap:clamp(32px,5.5vw,80px);padding:40px 0;border-top:1px solid var(--line)}
+.dec:first-child{border-top:0;padding-top:8px}
+.dec .n{font-size:14px;color:var(--soft)}
+.dec h3{margin-top:0;font-size:24px;font-weight:500;line-height:1.2;letter-spacing:-.03em}
+.dec p{margin-top:14px;color:var(--body);font-size:15px}
+.dec p b{color:var(--ink);font-weight:500}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pair .frame,.flow .frame{aspect-ratio:4/3;overflow:hidden}
+.pair .frame,.flow .frame{display:grid;place-items:center}
+.pair .frame img,.flow .frame img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+
+/* self-service flow */
+.flow{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:40px 24px;margin-top:48px;counter-reset:f}
+.flow li{counter-increment:f}
+.flow .cap{margin-top:20px;display:grid;grid-template-columns:28px 1fr;gap:4px 8px;font-size:15px;color:var(--body)}
+.flow .cap::before{content:counter(f);grid-row:span 2;width:24px;height:24px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:500;color:var(--ink)}
+.flow .cap b{color:var(--ink);font-weight:500}
+
+/* outcome */
+.nums{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:40px;border-top:1px solid var(--line)}
+.nums li{padding:24px 24px 24px 0;border-bottom:1px solid var(--line)}
+.nums li:not(:nth-child(4n+1)){padding-left:24px;border-left:1px solid var(--line)}
+.nums.three{grid-template-columns:repeat(3,1fr)}
+.nums.three li:not(:nth-child(4n+1)){padding-left:0;border-left:0}
+.nums.three li:not(:nth-child(3n+1)){padding-left:24px;border-left:1px solid var(--line)}
+.nums b{display:block;font-size:clamp(2rem,3.6vw,3rem);font-weight:500;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
+.nums span{display:block;margin-top:10px;font-size:14px;color:var(--body);max-width:30ch}
+.note{margin-top:16px;font-size:13px;color:var(--soft)}
+
+.learn{font-size:clamp(1.6rem,3vw,2.5rem);font-weight:500;line-height:1.15;letter-spacing:-.035em;max-width:24ch}
+.learn .g{color:var(--gh)}
+
+.next{margin-top:clamp(72px,9vw,120px);border-top:1px solid var(--line);padding-top:32px}
+.next .label{margin-bottom:16px;color:var(--soft)}
+.next-link{display:block;font-size:clamp(2rem,4.6vw,4rem);font-weight:500;letter-spacing:-.045em;line-height:1.05;max-width:22ch}
+.next-link span:first-child{background-image:linear-gradient(var(--ink),var(--ink));background-position:0 92%;background-repeat:no-repeat;background-size:0 2px;transition:background-size .5s var(--out);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.next-link:hover span:first-child{background-size:100% 2px}
+.next-link .arr{display:inline-block;margin-left:.25em;transition:transform .4s var(--out)}
+.next-link:hover .arr{transform:translateX(8px)}
+.up{display:inline-block}
+a:hover>.up{animation:hop .6s var(--out)}
+@keyframes hop{0%{transform:none}35%{transform:translateY(-5px)}100%{transform:none}}
+
+/* full case */
+.full{margin-top:clamp(96px,12vw,160px);background:var(--panel);border-radius:6px;padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end}
+.full h2{font-size:clamp(1.5rem,2.6vw,2.1rem);font-weight:500;letter-spacing:-.04em;line-height:1.1}
+.full p{margin-top:10px;color:var(--body);max-width:56ch;font-size:15px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;border-radius:999px;padding:14px 20px;font-size:15px;font-weight:500;white-space:nowrap;transition:background-color .25s,transform .25s var(--out)}
+.btn:hover{background:#262A33}
+.btn:active{transform:scale(.97)}
+.close{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 56px;display:flex;justify-content:space-between;gap:24px;font-size:14px;font-weight:500}
+.close .links{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px}
+
+/* reveal, as on the home page */
+.js [data-sr]{opacity:0;transition:opacity .5s var(--out)}
+.js [data-sr].in{opacity:1}
+[data-curtain]{position:relative;overflow:hidden}
+.js [data-curtain]::after{content:"";position:absolute;inset:0;z-index:2;background:#fff;transform-origin:center bottom;transform:scaleY(1);transition:transform .6s var(--curtain)}
+.js [data-curtain].in::after{transform:scaleY(0)}
+
+@media (max-width:1000px){.steps{grid-template-columns:repeat(3,1fr)}.steps li:nth-child(4){padding-left:0;border-left:0}.steps li:nth-child(n+4){border-top:1px solid var(--line);margin-top:20px}}
+@media (max-width:900px){
+  .nav .mid{display:none}
+  .nav .wrap{grid-template-columns:1fr auto}
+  .facts{grid-template-columns:1fr 1fr}
+  .quick{grid-template-columns:1fr}
+  .quick div,.quick div+div{padding:20px 0;border-left:0;border-bottom:1px solid var(--line)}
+  .grid,.dec{grid-template-columns:1fr;gap:20px}
+  .owned{grid-template-columns:1fr}
+  .pair{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr}
+  .nums{grid-template-columns:1fr 1fr}
+  .nums li:not(:nth-child(4n+1)){padding-left:0;border-left:0}
+  .nums li:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}
+  .full{grid-template-columns:1fr}
+  .close{flex-direction:column}
+}
+@media (max-width:900px){.nums.three{grid-template-columns:1fr 1fr}.nums.three li:not(:nth-child(3n+1)){padding-left:0;border-left:0}.nums.three li:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}}
+@media (max-width:600px){.rituals,.cons{grid-template-columns:1fr}}
+@media (max-width:560px){.steps{grid-template-columns:1fr 1fr}.steps li{padding-left:0!important;border-left:0!important;border-top:0;margin-top:0}.steps li:nth-child(n+3){border-top:1px solid var(--line);margin-top:20px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}[data-sr]{opacity:1!important}[data-curtain]::after{display:none}}
+/* constraints */
+.cons{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:40px;border-top:1px solid var(--ink)}
+.cons li{padding:20px 20px 0 0}
+.cons li+li{padding-left:20px;border-left:1px solid var(--line)}
+.cons .c{font-size:13px;color:var(--soft)}
+.cons b{display:block;margin-top:10px;font-size:19px;font-weight:500;letter-spacing:-.03em;line-height:1.2}
+.cons span{display:block;margin-top:8px;font-size:14px;color:var(--body)}
+/* rituals + tracks */
+.rituals{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
+.rituals>li{background:var(--panel);border-radius:6px;padding:20px}
+.rituals .w{font-size:12px;color:#565D6A}
+.rituals>li>b{display:block;margin-top:6px;font-size:17px;font-weight:500;letter-spacing:-.02em}
+.rituals ol{list-style:none;margin-top:12px;display:grid;gap:8px;counter-reset:q}
+.rituals ol li{background:none;padding:0;font-size:14px;line-height:1.4;color:var(--body);display:grid;grid-template-columns:18px 1fr}
+.rituals ol li::before{counter-increment:q;content:counter(q);font-size:12px;color:#565D6A;padding-top:1px}
+.rituals ol li:first-child{color:var(--ink);font-weight:500}
+.tracks{margin-top:40px;display:grid;grid-template-columns:110px repeat(7,1fr);gap:6px;font-size:12px}
+.tracks .h{color:var(--soft);align-self:center}
+.tracks .s{border-radius:4px;padding:10px 10px;line-height:1.3;min-height:56px}
+.tracks .d{background:var(--ink);color:#fff}
+.tracks .v{background:#E5E7EB;color:var(--ink)}
+.tracks .n{font-size:11px;opacity:.7;display:block;margin-bottom:2px}
+.tracks .e{visibility:hidden}
+.handoff{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin-top:28px;border-top:1px solid var(--line)}
+.handoff li{padding:16px 16px 0 0;font-size:14px;color:var(--body)}
+.handoff li+li{padding-left:16px;border-left:1px solid var(--line)}
+.handoff b{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
+@media (max-width:900px){.cons,.rituals{grid-template-columns:1fr 1fr}.cons li{padding-left:0!important;border-left:0!important;margin-bottom:16px}.tracks{grid-template-columns:72px repeat(7,minmax(60px,1fr));overflow-x:auto}.handoff{grid-template-columns:1fr}.handoff li{padding-left:0!important;border-left:0!important}}
+
+.lead-list{list-style:none;margin-top:28px;border-top:1px solid var(--line)}
+.lead-list li{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--body)}
+.lead-list b{color:var(--ink);font-weight:500}
+@media (max-width:600px){.lead-list li{grid-template-columns:1fr;gap:4px}}
+
+.dec.wide{grid-template-columns:1fr;gap:32px}
+.dec.wide>div:first-child{max-width:640px}
+.dec.wide .pair .frame{aspect-ratio:16/10}
+.srcs{display:grid;grid-template-columns:repeat(3,max-content);gap:8px;margin-top:28px;list-style:none}
+@media (max-width:600px){.srcs{display:flex;flex-wrap:wrap}}
+.srcs li{font-size:14px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--ink)}
+.mail{display:inline-flex;align-items:center;gap:10px}
+.copy{font:inherit;font-size:13px;font-weight:500;color:var(--soft);background:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;cursor:pointer;transition:color .2s,border-color .2s}
+.copy:hover{color:var(--ink);border-color:#D1D5DB}
+.copy.done{color:#15803D;border-color:#BBF7D0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (pointer:coarse){.nav a:not(.brand),.foot a,.close a{display:inline-block;padding-block:12px;margin-block:-12px}.nav a.brand{padding-block:6px;margin-block:-6px}.copy{min-height:44px;padding:0 16px}}
+@media (max-width:640px){.full{grid-template-columns:1fr;gap:20px;padding:24px}.full h2{font-size:1.5rem}.full p{font-size:15px;line-height:1.5}.full .btn{justify-self:start;padding:12px 18px;font-size:15px}}
+
+/* card image grows into the case hero (cross-document view transition; browsers without it just navigate) */
+@view-transition{navigation:auto}
+.nav{view-transition-name:nav}
+::view-transition-group(*){animation-duration:.6s;animation-timing-function:cubic-bezier(.16,1,.3,1)}
+::view-transition-group(case-sp),::view-transition-group(case-ep),::view-transition-group(case-bs){z-index:2;overflow:hidden}
+::view-transition-old(case-sp),::view-transition-new(case-sp),::view-transition-old(case-ep),::view-transition-new(case-ep),::view-transition-old(case-bs),::view-transition-new(case-bs){width:100%;height:100%;object-fit:cover}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
+.vt [data-curtain]::after{display:none!important}
+::view-transition-group(nav){z-index:5}
+::view-transition-old(case-sp):only-child,::view-transition-old(case-ep):only-child,::view-transition-old(case-bs):only-child{animation:none;opacity:0}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+
+.nb{white-space:nowrap;display:inline!important;margin:0!important;padding:0!important;font:inherit!important;color:inherit!important}
+.nums span,.steps span{text-wrap:balance}
+@media (max-width:900px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ask{display:grid;gap:12px;justify-items:center}
+.ask .or{font-size:13px;color:#565D6A}
+.ask .copy{border:0;padding:0;color:inherit;text-decoration:underline;text-underline-offset:3px;min-height:0}
+.ask .copy:hover{color:var(--ink)}
+.ask .copy.done{color:#15803D}
+@media (max-width:900px){.ask{justify-items:start}}
+@media (pointer:coarse){.ask .copy{padding:12px 4px;margin:-12px -4px}}
+
+/* full case */
+h2.t{font-size:clamp(1.8rem,3.4vw,2.9rem);font-weight:500;line-height:1.05;letter-spacing:-.04em}
+h2.t .g{color:var(--gh)}
+.toc{margin-top:72px;border-top:1px solid var(--ink);padding-top:24px;display:grid;grid-template-columns:1fr 2fr;gap:clamp(32px,5.5vw,80px)}
+.toc ul{list-style:none;columns:2;column-gap:32px;font-size:16px}
+.toc li{break-inside:avoid;padding:6px 0}
+.toc a{background-image:linear-gradient(var(--ink),var(--ink));background-size:0 1px;background-position:0 100%;background-repeat:no-repeat;transition:background-size .35s var(--out)}
+.toc a:hover{background-size:100% 1px}
+.z{display:block;width:100%;padding:0;border:0;background:var(--panel);border-radius:4px;overflow:hidden;cursor:zoom-in;position:relative}
+.z img{width:100%}
+.z.p{padding:clamp(12px,2vw,28px)}
+.z.p img{border-radius:3px;box-shadow:0 12px 40px rgba(15,20,30,.10)}
+.z.c{aspect-ratio:3/2;border:1px solid var(--line);background:#fff}
+.z.c{display:flex;align-items:flex-start}
+.z.c img{height:auto}
+.z.k{background:#1E1E1E;border-color:#1E1E1E}
+.z:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wide{margin-top:56px}
+.trio{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border-top:1px solid var(--ink)}
+.trio li{padding:24px 24px 24px 0;font-size:15px;color:var(--body)}
+.trio li:not(:nth-child(3n+1)){padding-left:24px;border-left:1px solid var(--line)}
+.trio li:nth-child(n+4){border-top:1px solid var(--line)}
+.trio b{display:block;color:var(--ink);font-weight:500;font-size:17px;letter-spacing:-.02em;margin-bottom:6px}
+.cmp{display:grid;grid-template-columns:1fr 2fr;gap:clamp(32px,5.5vw,80px);padding:40px 0;border-top:1px solid var(--line)}
+.wide+.cmp{margin-top:72px}
+h3.b{font-size:22px;font-weight:500;line-height:1.2;letter-spacing:-.03em}
+.cmp p,.beat p{margin-top:12px;color:var(--body);font-size:15px}
+.cmp .pair{gap:16px}
+.tag{font-size:13px;color:var(--soft);margin-top:10px}
+.beat{padding:48px 0;border-top:1px solid var(--line)}
+.grid+.beat{margin-top:64px}
+.beat.key{background:var(--panel);border:0;border-radius:6px;padding:clamp(24px,4vw,56px);margin:8px 0 48px}
+.beat.key+.beat{border-top:0;padding-top:0}
+.beat.key>div:first-child{grid-template-columns:1fr 2fr}
+.beat.key .who{grid-row:span 2}
+.beat.key h3.b{font-size:clamp(1.6rem,2.8vw,2.4rem);line-height:1.08;letter-spacing:-.04em}
+.beat.key p{font-size:17px;max-width:60ch}.beat.key p.who{font-size:14px}
+.beat.key .z.c{aspect-ratio:4/3}
+.beat>div:first-child{display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(16px,2vw,24px);align-items:start}
+.beat>div:first-child p{margin-top:2px}
+.beat p.who{margin:3px 0 0;font-size:14px;font-weight:500;color:var(--ink)}
+.shots{display:grid;gap:24px;margin-top:32px}
+.shots.n2{grid-template-columns:1fr 1fr}.shots.n3{grid-template-columns:repeat(3,1fr)}
+.phones{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px}
+.phones .z{background:var(--panel);padding:clamp(16px,2.6vw,36px)}
+.story{margin-top:40px;background:var(--panel);border-radius:6px;padding:clamp(24px,3vw,40px)}
+.story .k{font-size:13px;color:#565D6A}
+.story .us{margin-top:10px;font-size:clamp(1.15rem,1.8vw,1.5rem);line-height:1.3;letter-spacing:-.025em;color:var(--ink);max-width:none}
+.story ul{list-style:none;margin-top:20px;border-top:1px solid #DFE2E7}
+.story li{padding:12px 0;border-bottom:1px solid #DFE2E7;font-size:15px;color:var(--body)}
+.story li:last-child{border-bottom:0;padding-bottom:0}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 24px;margin-top:56px}
+.gal figcaption,.shots figcaption{margin-top:10px}
+.road{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px;border-top:1px solid var(--ink)}
+.road li{padding:20px 16px 0 0;font-size:14px;color:var(--body)}
+.road li+li{padding-left:20px;border-left:1px solid var(--line)}
+.road b{display:block;font-size:clamp(2rem,3.6vw,3rem);font-weight:500;letter-spacing:-.05em;line-height:1;color:var(--ink);margin-bottom:10px;font-variant-numeric:tabular-nums}
+dialog.lb{border:0;padding:0;margin:auto;background:none;max-width:min(94vw,1500px);max-height:92vh;overflow:visible}
+dialog.lb::backdrop{background:rgba(11,13,18,.82)}
+dialog.lb img{max-width:min(94vw,1500px);max-height:84vh;width:auto;border-radius:4px;background:#fff}
+dialog.lb p{color:#fff;font-size:14px;margin-top:12px}
+dialog.lb button{position:absolute;right:0;top:-48px;font:inherit;font-size:14px;font-weight:500;color:#fff;background:none;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:7px 14px;cursor:pointer}
+dialog.lb button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media (max-width:900px){.toc,.cmp{grid-template-columns:1fr;gap:20px}.trio{grid-template-columns:1fr}.trio li,.trio li:not(:nth-child(3n+1)){padding:20px 0;border-left:0;border-top:0;border-bottom:1px solid var(--line)}.beat>div:first-child,.beat.key>div:first-child{grid-template-columns:1fr;gap:8px}.beat.key .who{grid-row:auto}.gal{grid-template-columns:1fr 1fr;gap:28px 16px}.phones{grid-template-columns:1fr 1fr;gap:16px}}
+@media (max-width:640px){.toc ul{columns:1}.shots.n2,.shots.n3{grid-template-columns:1fr}.road{grid-template-columns:1fr 1fr}.road li,.road li+li{padding:20px 0;border-left:0}.road li:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}.road li:nth-child(n+3){border-top:1px solid var(--line)}}
+.gantt{margin-top:56px;border-top:1px solid var(--ink);padding-top:20px}
+.gantt ol{list-style:none;display:grid;grid-template-columns:repeat(10,1fr);gap:6px}
+.gantt .w{font-size:12px;color:var(--soft)}
+.gantt .s{background:var(--ink);color:#fff;border-radius:4px;padding:12px;font-size:13px;line-height:1.35;min-height:92px}
+.gantt .s b{display:block;font-weight:500;font-size:12px;opacity:.75;margin-bottom:4px}
+.gantt .s i{display:block;font-style:normal}
+.week{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:32px}
+.week>li{background:var(--panel);border-radius:6px;padding:20px}
+.week>li>b{font-weight:500;font-size:16px}
+.week ul{list-style:none;margin-top:12px;display:grid;gap:10px;font-size:14px;line-height:1.4;color:var(--body)}
+.week em{display:block;font-style:normal;font-size:12px;font-weight:500;color:var(--ink)}
+.sub{margin-top:72px}
+.tb{width:100%;border-collapse:collapse;margin-top:48px;font-size:15px;text-align:left}
+.tb th{font-weight:500;padding:14px 16px 14px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);vertical-align:bottom}
+.tb td,.tb tbody th{padding:16px 16px 16px 0;border-bottom:1px solid var(--line);vertical-align:top;color:var(--body)}
+.tb tbody th{color:var(--ink);font-weight:500;border-top:0}
+.tb .m{display:inline-block;background:var(--ink);color:#fff;border-radius:999px;padding:3px 10px;font-size:13px}
+.tb .v{display:inline-block;border:1px solid #C9CDD4;border-radius:999px;padding:2px 10px;font-size:13px;color:var(--ink)}
+.scroll{overflow-x:auto}
+.chain{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:56px;font-size:15px;color:var(--body)}
+.chain li{border:1px solid var(--line);border-radius:6px;padding:18px 20px;position:relative}
+.chain li b{display:block;color:var(--ink);font-weight:500;font-size:17px}
+.asis{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:56px;counter-reset:a}
+.asis li{background:var(--panel);border-radius:6px;padding:20px;font-size:15px;color:var(--ink);counter-increment:a}
+.asis li::before{content:counter(a);display:block;font-size:13px;color:#565D6A;margin-bottom:10px}
+.asis span{display:block;margin-top:8px;font-size:13px;color:#565D6A}
+.smap{display:grid;grid-template-columns:4fr 5fr 2fr 4fr 1.6fr 1.6fr;gap:12px;margin-top:56px;align-items:start}
+.smap h3{font-size:14px;font-weight:500;line-height:1.3;letter-spacing:-.01em;background:var(--ink);color:#fff;border-radius:4px;padding:12px;min-height:62px}
+.smap ul{list-style:none;margin-top:8px;display:grid;gap:8px;font-size:13px;line-height:1.4;color:var(--ink)}
+.smap li{background:var(--panel);border-radius:4px;padding:10px 12px}
+@media (max-width:1100px){.smap{grid-template-columns:repeat(3,1fr)}.smap h3{min-height:0}}
+@media (max-width:900px){.week{grid-template-columns:1fr 1fr}.chain{grid-template-columns:1fr 1fr}.asis{grid-template-columns:1fr 1fr}.gantt ol{grid-template-columns:1fr}.gantt .w{display:none}.gantt .s{grid-column:auto!important;min-height:0}}
+@media (max-width:640px){.week,.chain,.asis,.smap{grid-template-columns:1fr}.tb.wide{min-width:680px}}
+.z.c,.beat.key .z.c{aspect-ratio:16/9}
+figcaption .k{color:var(--ink);font-weight:500}
+</style>
+<script>addEventListener('pagereveal',function(e){if(e.viewTransition)document.documentElement.classList.add('vt')})</script>
+
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/me-av.webp" alt="" width="32" height="32">Lucas Costa Pena</a>
+    <div class="mid"><a href="./#about"><span class="pl">+</span> About</a><a href="./#work"><span class="pl">+</span> Work</a></div>
+    <a class="end" href="batch-selection.html"><span class="pl">+</span> Short version</a>
+  </div>
+</nav>
+<main id="main">
+  <span id="top"></span>
+  <header class="head">
+    <div class="wrap">
+      <p class="kind">Private sector · Full case</p>
+      <h1>One demand, five sources, eight&nbsp;countries</h1>
+      <p class="intro">The long version of Batch Selection: how planners really worked, the first sketches next to the final screens, and one demand followed from the monthly plan to the production order.</p>
+      <dl class="facts"><div><dt>Role</dt><dd>Lead Product Designer</dd></div><div><dt>Team</dt><dd>2 designers I led,<br>6 partner developers</dd></div><div><dt>Timeline</dt><dd>6 weeks of design,<br>Mar – Apr 2024</dd></div><div><dt>Status</dt><dd>Launched in September 2024.<br>Reported in use in 8&nbsp;countries.</dd></div></dl>
+    </div>
+  </header>
+  <div class="wrap">
+    <figure class="case-hero" data-curtain><img src="assets/bs-home-card.webp" alt="The planner dashboard and the monthly demand screen" width="2400" height="1600" fetchpriority="high" decoding="sync"></figure>
+    <p class="note">Recreated from the real product. Layout, content and flows are the same; colours, type, names and data are changed. Select any image to enlarge it.</p>
+    <nav class="toc" aria-label="In this case"><p class="label">In this case</p><ul><li><a href="#start">The starting point</a></li><li><a href="#asis">How planners really worked</a></li><li><a href="#found">What we found</a></li><li><a href="#smap">The story map</a></li><li><a href="#sketch">From sketch to final</a></li><li><a href="#one">One demand, to the order</a></li><li><a href="#test">What testing changed</a></li><li><a href="#dev">After the hand‑over</a></li><li><a href="#more">More of the product</a></li><li><a href="#outcome">Where it stands</a></li></ul></nav>
+  </div>
+
+  <section aria-labelledby="start">
+    <div class="wrap">
+      <div class="grid"><p class="label">The starting point</p><div class="body"><h2 class="t" id="start" data-sr>The answer was spread <span class="g">across five places.</span></h2><p data-sr>Each month, a plan arrives with the seed that every country needs. Planners had about two days to find which batches in stock could meet it, at the right quality and under each country’s rules.</p><p data-sr>When no single batch was good enough, they blended several. When a batch was out of spec, they asked an expert for approval by email.</p></div></div><div class="grid"><span></span><ul class="srcs" data-sr style="margin-top:28px"><li>Monthly production plan</li><li>ERP stock exports</li><li>Quality reports in PDF</li><li>Country requirements</li><li>Blending rules</li></ul></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="asis">
+    <div class="wrap">
+      <div class="grid"><p class="label">How it really worked</p><div class="body"><h2 class="t" id="asis" data-sr>We mapped the work <span class="g">before designing the tool.</span></h2><p data-sr>The technology partner asked for me to lead the design, after I designed a tool with them for a global engineering company. In three sessions with planners and process experts, my team and I drew the process as it was, including the rules nobody had written down.</p></div></div><ol class="asis" data-sr><li>Receive the monthly plan<span>Spreadsheet</span></li><li>Work out how much to produce, and for which month<span>Spreadsheet</span></li><li>Check the status, quantity and quality of each batch<span>Stock export</span></li><li>Check what each country accepts<span>ERP</span></li><li>Estimate the quality of batches that are still on the way<span>ERP</span></li><li>Export the quality reports and read them one by one<span>PDF</span></li><li>Find out whether the experts have approved the batch<span>ERP and email</span></li><li>Decide: use it, blend it or ask for approval<span>By hand</span></li><li>Write it all down in their own file<span>Spreadsheet</span></li></ol><p class="note">The process map, redrawn and simplified: nine steps, going back and forth between spreadsheets, the ERP and PDFs.</p><div class="grid sub"><div><h3 class="b" data-sr>The decision they made by hand</h3></div><div><ul class="lead-list" data-sr><li><b>Is it good enough?</b><span>If yes, match it with the demand. If not, keep going.</span></li><li><b>Can it be reprocessed?</b><span>If yes, process it and check again.</span></li><li><b>Would a blend reach the standard?</b><span>If yes, estimate the result, and write it down.</span></li><li><b>Does it need approval?</b><span>If yes, send the request to a process expert, and wait.</span></li><li><b>Was it approved?</b><span>If yes, prepare the order. If not, discard it or keep it for a future blend.</span></li></ul></div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="found">
+    <div class="wrap">
+      <div class="grid"><p class="label">What we found</p><div class="body"><h2 class="t" id="found" data-sr>Five problems <span class="g">behind the two-day deadline.</span></h2><p data-sr>With the client’s project manager, planners and territorial leads, we grouped every pain point into five.</p></div></div><div class="grid" style="margin-top:32px"><span></span><div><ul class="lead-list" data-sr><li><b>Disconnected sources</b><span>Spreadsheets, ERP and PDFs, with stock that was rarely up to date.</span></li><li><b>Different ways of working</b><span>Each country had its own process, and its own columns.</span></li><li><b>Manual checks</b><span>Everything was compared by hand, against the clock.</span></li><li><b>Hard-to-read data</b><span>A lot of stock and quality data, with no clear view of it.</span></li><li><b>Complex rules</b><span>So many that new planners took a long time to learn them.</span></li></ul></div></div><div class="grid sub"><h3 class="b" data-sr>Three roles, one tool</h3><div class="body"><p data-sr style="margin-top:0">Each one needed something different from the same data.</p></div></div><ul class="trio" data-sr><li><b>Site planners</b>Match each demand with stock, blend when needed and prepare the order. They need one view, data they can trust and the rules at hand.</li><li><b>Regional planners</b>Send the monthly plan and follow progress across sites. They need a lighter view of demand and stock.</li><li><b>Process experts</b>Approve or deny what is out of spec. They need the whole context of a request, without email threads.</li></ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="smap">
+    <div class="wrap">
+      <div class="grid"><p class="label">The story map</p><div class="body"><h2 class="t" id="smap" data-sr>From 17 stories <span class="g">to more than 60.</span></h2><p data-sr>The first map had 17 stories in six areas. In two co‑creation workshops, the people who would use the tool helped us shape the flow, and the map grew into more than 60 stories, with acceptance criteria and business rules, behind 35 screens.</p></div></div><div class="smap" data-sr><div><h3>View stock</h3><ul><li>Filter options</li><li>Batch characteristics</li><li>Quality by colour</li><li>Incoming stock</li></ul></div><div><h3>Simulate a blend</h3><ul><li>Notes on a batch</li><li>Simulated quality</li><li>Blending rules</li><li>Reason for blending</li><li>Batches below standard</li></ul></div><div><h3>Specific rules</h3><ul><li>Other business rules</li><li>Quality by country</li></ul></div><div><h3>Monthly plan</h3><ul><li>Load the plan</li><li>Filter open demands</li><li>Warn about banned batches</li><li>Link batches to a demand</li></ul></div><div><h3>Quality in detail</h3><ul><li>Future results</li></ul></div><div><h3>Output</h3><ul><li>Export the data</li></ul></div></div><p class="note">The first story map, redrawn: 17 stories, from looking at stock to exporting the result.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="sketch">
+    <div class="wrap">
+      <div class="grid"><p class="label">From sketch to final</p><div class="body"><h2 class="t" id="sketch" data-sr>The screens <span class="g">that changed the most.</span></h2><p data-sr>The first concept opened on a stock dashboard. Planners think in orders to fulfil, so we moved the starting point to the monthly demand, and the rest followed.</p></div></div><div class="wide" style="margin-top:24px"></div><div class="cmp"><div data-sr><h3 class="b">Start from demand, not from stock</h3><p>The first screen showed what was in the warehouse. The final one shows the month’s demand in three work queues: demand to match, process orders and exceptions.</p></div><div><div class="shots n2" style="margin-top:0"><div><button class="z c" type="button" aria-label="Enlarge: First sketch: a stock dashboard"><img src="assets/bs/lofi1-dashboard.webp" alt="First sketch: a stock dashboard" width="1746" height="1098" loading="lazy"></button><p class="tag">First sketch</p></div><div><button class="z c" type="button" aria-label="Enlarge: Final: monthly demand in three queues"><img src="assets/bs/s02-mps.webp" alt="Final: monthly demand in three queues" width="1920" height="1080" loading="lazy"></button><p class="tag">Final</p></div></div></div></div><div class="cmp"><div data-sr><h3 class="b">Demand and stock on one screen</h3><p>Planners compare more than thirty columns. We put demand above stock, grouped the columns and checked each batch against the country’s rules in its own row.</p></div><div><div class="shots n2" style="margin-top:0"><div><button class="z c" type="button" aria-label="Enlarge: First sketch: demand header and stock table"><img src="assets/bs/lofi-match.webp" alt="First sketch: demand header and stock table" width="2000" height="1254" loading="lazy"></button><p class="tag">First sketch</p></div><div><button class="z c" type="button" aria-label="Enlarge: Final: demand and stock with rule checks in each row"><img src="assets/bs/s03-match.webp" alt="Final: demand and stock with rule checks in each row" width="1920" height="1080" loading="lazy"></button><p class="tag">Final</p></div></div></div></div><div class="cmp"><div data-sr><h3 class="b">The simulation was an empty box</h3><p>In the first sketch we didn’t know what it should show, and we said so on the screen. The calculator came later, after a round tested with planners.</p></div><div><div class="shots n2" style="margin-top:0"><div><button class="z c" type="button" aria-label="Enlarge: First sketch: the simulation is a grey box marked as to be defined with the client"><img src="assets/bs/lofi-mix-clean.webp" alt="First sketch: the simulation is a grey box marked as to be defined with the client" width="2000" height="1252" loading="lazy"></button><p class="tag">First sketch</p></div><div><button class="z c" type="button" aria-label="Enlarge: Final: calculator with the quality of the blend and each batch"><img src="assets/bs/s04-mix.webp" alt="Final: calculator with the quality of the blend and each batch" width="1920" height="1080" loading="lazy"></button><p class="tag">Final</p></div></div></div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="one">
+    <div class="wrap">
+      <div class="grid"><p class="label">One demand</p><div class="body"><h2 class="t" id="one" data-sr>From the monthly plan <span class="g">to the production order.</span></h2><p data-sr>The same demand, screen by screen, with the person who has it at each moment.</p></div></div><div class="beat"><div data-sr><p class="who">Site planner</p><h3 class="b">See what is waiting</h3><p>The dashboard shows the stock and what is coming, and says when a new plan has arrived. From there, the planner opens the queue.</p></div><div class="shots n2"><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Dashboard with stock, quality and a notice about the new monthly plan"><img src="assets/bs/s01-dashboard.webp" alt="Dashboard with stock, quality and a notice about the new monthly plan" width="1920" height="1080" loading="lazy"></button><figcaption>Stock, quality, and a notice: the new plan is here.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Monthly demand with overview, filters and status"><img src="assets/bs/s02-mps.webp" alt="Monthly demand with overview, filters and status" width="1920" height="1080" loading="lazy"></button><figcaption>The month’s demand, with the state of each one.</figcaption></figure></div></div><div class="beat"><div data-sr><p class="who">Site planner</p><h3 class="b">Find a batch</h3><p>They pick a demand and see the stock that could meet it. A batch below the country’s requirement is flagged before it is used.</p></div><div class="shots n1"><figure data-curtain><button class="z p" type="button" aria-label="Enlarge: Demand above, stock below, with a warning on one batch"><img src="assets/bs/s03-match.webp" alt="Demand above, stock below, with a warning on one batch" width="1920" height="1080" loading="lazy"></button><figcaption>One batch is below the germination required, and the tool says so.</figcaption></figure></div></div><div class="beat key"><div data-sr><p class="who">Site planner</p><h3 class="b">When no single batch is good enough</h3><p>This was the step with the most errors. A calculator shows the quality of the blend while the planner adds batches, and each parameter is checked against the country’s rules. The tool flags the risk. The planner still makes the decision.</p></div><div class="shots n2"><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Calculator with each parameter in spec, near limit or out of spec"><img src="assets/bs/s14-mix-calculator.webp" alt="Calculator with each parameter in spec, near limit or out of spec" width="2206" height="1224" loading="lazy"></button><figcaption>Each parameter: in spec, near the limit or out of spec.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Three batches being blended, one with more quantity than available"><img src="assets/bs/s04-mix.webp" alt="Three batches being blended, one with more quantity than available" width="1920" height="1080" loading="lazy"></button><figcaption>A quantity above the stock is blocked, and a reason is required.</figcaption></figure></div></div><div class="beat"><div data-sr><p class="who">Site planner</p><h3 class="b">One blend, several countries</h3><p>A good blend often serves more than one demand. The planner splits it, and any amount that breaks a country’s requirement is flagged.</p></div><div class="shots n2"><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Quantities of five blends split across three demands, with one warning"><img src="assets/bs/s05-distribute-warning.webp" alt="Quantities of five blends split across three demands, with one warning" width="1920" height="1080" loading="lazy"></button><figcaption>One blend is below what that country requires.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: The same grid without conflicts"><img src="assets/bs/s12-distribute.webp" alt="The same grid without conflicts" width="1920" height="1080" loading="lazy"></button><figcaption>The same split, with no conflicts.</figcaption></figure></div></div><div class="beat"><div data-sr><p class="who">Process expert</p><h3 class="b">Approve the exception</h3><p>What is out of spec goes to an expert with its batches, the reason and the results. They approve or deny it in the tool, and the decision keeps its date and owner.</p></div><div class="shots n2"><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Exception request with batches and reason"><img src="assets/bs/s13-mps-derogation.webp" alt="Exception request with batches and reason" width="1920" height="1080" loading="lazy"></button><figcaption>The request, with the reason written by the planner.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Expert view with pending, approved and denied requests"><img src="assets/bs/s06-derogation.webp" alt="Expert view with pending, approved and denied requests" width="1920" height="1080" loading="lazy"></button><figcaption>The expert’s view: pending, approved, denied.</figcaption></figure></div></div><div class="beat"><div data-sr><p class="who">Site planner</p><h3 class="b">Send it to production</h3><p>Only what is approved reaches the process orders. When a queue is empty, the tool points to the next one.</p></div><div class="shots n2"><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Process orders ready to export"><img src="assets/bs/s07-process-orders.webp" alt="Process orders ready to export" width="1920" height="1080" loading="lazy"></button><figcaption>Orders ready to export, by type.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Empty queue with a confirmation and a link to the next one"><img src="assets/bs/s11-sent.webp" alt="Empty queue with a confirmation and a link to the next one" width="1920" height="1080" loading="lazy"></button><figcaption>Nothing left, and a link to the next queue.</figcaption></figure></div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="test">
+    <div class="wrap">
+      <div class="grid"><p class="label">Testing</p><div class="body"><h2 class="t" id="test" data-sr>Planners showed us <span class="g">the&nbsp;rules we had missed.</span></h2><p data-sr>Six moderated sessions on a clickable prototype: one in-house and five remote, with planners in Spain, Italy, Türkiye, Ukraine and Russia. Twelve tasks covered the whole journey. Two changes came straight from them.</p></div></div><div class="grid"><span></span><div><ul class="lead-list" data-sr><li><b>Country restrictions</b><span>Some countries can’t receive stock from certain others. Those batches are now flagged before they are matched.</span></li><li><b>Countries that never blend</b><span>Blending became conditional, so those planners never see options they can’t use.</span></li></ul></div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="dev">
+    <div class="wrap">
+      <div class="grid"><p class="label">After the hand‑over</p><div class="body"><h2 class="t" id="dev" data-sr>I stayed for <span class="g">the six sprints that followed.</span></h2><p data-sr>I wrote the documentation the developers built from: user stories, acceptance criteria and business rules. During development, I followed the bugs the client reported and brought the design fixes back into each sprint.</p></div></div>
+      <div class="grid"><span></span><div class="story" data-sr><p class="k">One user story, simplified</p>
+        <p class="us">As a site planner, I want to see the quality of the blend before I confirm it, so that I don’t send an out-of-spec batch to production.</p>
+        <ul><li>Each parameter shows its status against the rules of the destination country.</li><li>Quantities above the available stock are blocked.</li><li>A reason for blending is required before moving on.</li></ul></div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="more">
+    <div class="wrap">
+      <div class="grid"><p class="label">More screens</p><div class="body"><h2 class="t" id="more" data-sr>More of <span class="g">the product.</span></h2><p data-sr>Planners switch between crops all day, so the header changes with the crop. A glance tells them where they are.</p></div></div><div class="gal"><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Dashboard with a dark header for corn"><img src="assets/bs/s10-dashboard-corn.webp" alt="Dashboard with a dark header for corn" width="1920" height="1080" loading="lazy"></button><figcaption>The same dashboard, for another crop</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Stock with filters and quality charts"><img src="assets/bs/s08-stock.webp" alt="Stock with filters and quality charts" width="1920" height="1080" loading="lazy"></button><figcaption>Stock, by quality</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Search results across stock, demands and orders"><img src="assets/bs/s09-search.webp" alt="Search results across stock, demands and orders" width="1920" height="1080" loading="lazy"></button><figcaption>One search for stock, demands and orders</figcaption></figure></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="outcome">
+    <div class="wrap">
+      <div class="grid"><p class="label">Where it stands</p><div class="body"><h2 class="t" id="outcome" data-sr>Launched <span class="g">in September 2024.</span></h2><p data-sr>The technology partner reports the tool in use in eight countries: the five that tested it, plus Brazil, Argentina and China. A country that works with other seeds heard about it from a neighbour, and asked the client for a version of its own.</p></div></div><ul class="nums" data-sr>
+        <li><b>40</b><span>working sessions with the client and the team, in six weeks</span></li>
+        <li><b>8</b><span>countries where the technology partner reports the tool in use</span></li>
+        <li><b>+1</b><span>country that heard about it from a neighbour and asked for its own version</span></li>
+        <li><b>55%</b><span>faster planning response, projected by the client from prototype timings</span></li>
+      </ul><p class="note">The 55% is the client’s projection, not a measured result.</p>
+    </div>
+  </section>
+
+  <section aria-label="What I learned">
+    <div class="wrap grid">
+      <p class="label">What I learned</p>
+      <p class="learn" data-sr>Two of the rules that mattered most only came up in testing, when planners from five countries used the prototype. <span class="g">Discovery alone would have missed them.</span></p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <aside class="full" aria-labelledby="full-title">
+      <div>
+        <h2 id="full-title">Want to go through it together?</h2>
+        <p>I can walk you through any part of this case on a call.</p>
+      </div>
+      <a class="btn" href="mailto:lucascostapena@gmail.com?subject=Batch%20Selection%3A%20full%20case" target="_blank" rel="noopener">Email me <span aria-hidden="true">→</span></a>
+    </aside>
+
+    <footer class="close">
+      <a href="./#work"><span class="pl">+</span> All work</a>
+      <div class="links"><span class="mail"><a href="mailto:lucascostapena@gmail.com" target="_blank" rel="noopener">lucascostapena@gmail.com</a><button class="copy" type="button" data-copy="lucascostapena@gmail.com">Copy</button><span class="sr" aria-live="polite"></span></span><a href="https://www.linkedin.com/in/lucascostapena/" target="_blank" rel="noopener"><span class="pl">+</span> LinkedIn</a><a href="#top">Back to top <span class="up">↑</span></a></div>
+    </footer>
+  </div>
+</main>
+<dialog class="lb" aria-label="Enlarged image"><button type="button">Close</button><img alt=""><p></p></dialog>
+<script>
+(function(){
+  var els=[].slice.call(document.querySelectorAll('[data-sr],[data-curtain]'));
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting||e.boundingClientRect.top<0){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{rootMargin:'0px 0px 15% 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  } else els.forEach(function(el){ el.classList.add('in'); });
+
+  /* enlarge a screen */
+  var lb=document.querySelector('dialog.lb'), li=lb.querySelector('img'), lp=lb.querySelector('p');
+  [].forEach.call(document.querySelectorAll('.z'),function(z){ z.addEventListener('click',function(){ var i=z.querySelector('img'); li.src=i.getAttribute('src'); li.alt=i.alt; lp.textContent=i.alt; lb.showModal(); }); });
+  lb.addEventListener('click',function(e){ if(e.target!==li) lb.close(); });
+
+  /* copy the email: mailto does nothing for people without a mail app */
+  [].forEach.call(document.querySelectorAll('.copy'),function(b){
+    b.addEventListener('click',function(){
+      var v=b.getAttribute('data-copy'), live=b.nextElementSibling, was=b.getAttribute('data-label')||b.textContent; b.setAttribute('data-label',was);
+      function ok(){ b.textContent='Copied'; b.classList.add('done'); if(live) live.textContent='Email copied'; setTimeout(function(){ b.textContent=was; b.classList.remove('done'); if(live) live.textContent=''; },2000); }
+      if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(v).then(ok,function(){}); }
+      else { var t=document.createElement('textarea'); t.value=v; document.body.appendChild(t); t.select(); try{ document.execCommand('copy'); ok(); }catch(e){} t.remove(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>

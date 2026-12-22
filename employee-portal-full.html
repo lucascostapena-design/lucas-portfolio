@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Employee Portal, full case — Lucas Costa Pena</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta property="og:image" content="https://lucascostapena.vercel.app/assets/og/og-ep.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Employee Portal, full case — Lucas Costa Pena">
+<meta property="og:description" content="Ten modules in ten weeks, approved sprint by sprint.">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B0D12;--body:#374151;--soft:#6B7280;--gh:#858B95;--line:#ECEDEF;--panel:#F4F5F7;--pad:clamp(20px,8.33vw,120px);--ease:cubic-bezier(.65,0,.35,1);--out:cubic-bezier(.16,1,.3,1);--curtain:cubic-bezier(.76,0,.24,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;touch-action:manipulation;-webkit-tap-highlight-color:transparent;scroll-behavior:smooth}
+body{background:#fff;color:var(--ink);font-family:Geist,"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55;letter-spacing:-.015em;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:12px;top:-48px;z-index:50;background:var(--ink);color:#fff;padding:8px 12px;border-radius:6px;font-size:14px}
+.skip:focus{top:12px}
+[id]{scroll-margin-top:88px}
+h1,h2,h3,h4{text-wrap:balance}
+p,li,dd,figcaption{text-wrap:pretty}
+.wrap{max-width:calc(1200px + var(--pad)*2);margin:0 auto;padding:0 var(--pad)}
+.pl{display:inline-block;transition:transform .3s var(--out)}
+a:hover>.pl{transform:rotate(90deg)}
+
+.nav{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.nav .wrap{height:68px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;font-size:14px;font-weight:500}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{width:32px;height:32px;border-radius:50%;filter:grayscale(1)}
+.nav .mid{display:flex;gap:28px}
+.nav .end{justify-self:end}
+
+/* header */
+.head{padding:clamp(56px,8vw,112px) 0 48px}
+.kind{font-size:14px;color:var(--soft);margin-bottom:24px}
+h1{font-size:clamp(2.4rem,5.4vw,4.75rem);font-weight:500;line-height:1;letter-spacing:-.045em;max-width:17ch}
+.intro{max-width:640px;margin-top:28px;font-size:18px;color:var(--body)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.facts dt{color:var(--soft)}
+.facts dd{margin-top:4px}
+
+figure{margin:0}
+figcaption{margin-top:12px;font-size:13px;color:var(--soft);max-width:640px}
+.frame{background:var(--panel);padding:clamp(12px,2vw,28px);border-radius:4px}
+.frame img{border-radius:3px;box-shadow:0 12px 40px rgba(15,20,30,.10)}
+
+/* quick read */
+.quick{display:grid;grid-template-columns:repeat(4,1fr);margin-top:72px;border-top:1px solid var(--ink)}
+.quick div{padding:24px 24px 0 0}
+.quick div+div{padding-left:24px;border-left:1px solid var(--line)}
+.quick h2{font-size:14px;font-weight:500;letter-spacing:-.01em}
+.quick p{margin-top:10px;font-size:16px;line-height:1.5}
+@media (min-width:901px) and (max-width:1180px){.quick{grid-template-columns:1fr 1fr}.quick div:nth-child(3){padding-left:0;border-left:0}.quick div:nth-child(n+3){border-top:1px solid var(--line);margin-top:24px}}
+a.ul{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--gh);transition:text-decoration-color .2s}
+a.ul:hover{text-decoration-color:var(--ink)}
+
+/* sections */
+section{padding:clamp(104px,12vw,176px) 0 0}
+.grid{display:grid;grid-template-columns:1fr 2fr;gap:clamp(32px,5.5vw,80px)}
+.label{font-size:15px;font-weight:500;letter-spacing:-.02em}
+h3{font-size:clamp(1.8rem,3.4vw,2.9rem);font-weight:500;line-height:1.05;letter-spacing:-.04em}
+h3 .g{color:var(--gh)}
+.body p{max-width:620px;margin-top:20px;color:var(--body)}
+.body p b{color:var(--ink);font-weight:500}
+
+/* role */
+.owned{list-style:none;margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:0 32px;border-top:1px solid var(--line)}
+.owned li{padding:16px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--body)}
+.owned b{display:block;color:var(--ink);font-weight:500;font-size:16px;margin-bottom:2px}
+
+/* end to end */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);margin-top:40px;border-top:1px solid var(--ink);counter-reset:s}
+.steps li{padding:20px 16px 0 0;counter-increment:s}
+.steps li+li{padding-left:16px;border-left:1px solid var(--line)}
+.steps .t{font-size:13px;color:var(--soft)}
+.steps .t::before{content:counter(s) " · "}
+.steps b{display:block;margin-top:10px;font-size:26px;font-weight:500;letter-spacing:-.04em;line-height:1.05;font-variant-numeric:tabular-nums}
+.steps span{display:block;margin-top:8px;font-size:14px;line-height:1.45;color:var(--body)}
+
+/* decisions */
+.dec{display:grid;grid-template-columns:1fr 2fr;gap:clamp(32px,5.5vw,80px);padding:40px 0;border-top:1px solid var(--line)}
+.dec:first-child{border-top:0;padding-top:8px}
+.dec .n{font-size:14px;color:var(--soft)}
+.dec h3{margin-top:0;font-size:24px;font-weight:500;line-height:1.2;letter-spacing:-.03em}
+.dec p{margin-top:14px;color:var(--body);font-size:15px}
+.dec p b{color:var(--ink);font-weight:500}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pair .frame,.flow .frame{aspect-ratio:4/3;overflow:hidden}
+.pair .frame,.flow .frame{display:grid;place-items:center}
+.pair .frame img,.flow .frame img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+
+/* self-service flow */
+.flow{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:40px 24px;margin-top:48px;counter-reset:f}
+.flow li{counter-increment:f}
+.flow .cap{margin-top:20px;display:grid;grid-template-columns:28px 1fr;gap:4px 8px;font-size:15px;color:var(--body)}
+.flow .cap::before{content:counter(f);grid-row:span 2;width:24px;height:24px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:500;color:var(--ink)}
+.flow .cap b{color:var(--ink);font-weight:500}
+
+/* outcome */
+.nums{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:40px;border-top:1px solid var(--line)}
+.nums li{padding:24px 24px 24px 0;border-bottom:1px solid var(--line)}
+.nums li:not(:nth-child(4n+1)){padding-left:24px;border-left:1px solid var(--line)}
+.nums.three{grid-template-columns:repeat(3,1fr)}
+.nums.three li:not(:nth-child(4n+1)){padding-left:0;border-left:0}
+.nums.three li:not(:nth-child(3n+1)){padding-left:24px;border-left:1px solid var(--line)}
+.nums b{display:block;font-size:clamp(2rem,3.6vw,3rem);font-weight:500;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
+.nums span{display:block;margin-top:10px;font-size:14px;color:var(--body);max-width:30ch}
+.note{margin-top:16px;font-size:13px;color:var(--soft)}
+
+.learn{font-size:clamp(1.6rem,3vw,2.5rem);font-weight:500;line-height:1.15;letter-spacing:-.035em;max-width:24ch}
+.learn .g{color:var(--gh)}
+
+.next{margin-top:clamp(72px,9vw,120px);border-top:1px solid var(--line);padding-top:32px}
+.next .label{margin-bottom:16px;color:var(--soft)}
+.next-link{display:block;font-size:clamp(2rem,4.6vw,4rem);font-weight:500;letter-spacing:-.045em;line-height:1.05;max-width:22ch}
+.next-link span:first-child{background-image:linear-gradient(var(--ink),var(--ink));background-position:0 92%;background-repeat:no-repeat;background-size:0 2px;transition:background-size .5s var(--out);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.next-link:hover span:first-child{background-size:100% 2px}
+.next-link .arr{display:inline-block;margin-left:.25em;transition:transform .4s var(--out)}
+.next-link:hover .arr{transform:translateX(8px)}
+.up{display:inline-block}
+a:hover>.up{animation:hop .6s var(--out)}
+@keyframes hop{0%{transform:none}35%{transform:translateY(-5px)}100%{transform:none}}
+
+/* full case */
+.full{margin-top:clamp(96px,12vw,160px);background:var(--panel);border-radius:6px;padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end}
+.full h2{font-size:clamp(1.5rem,2.6vw,2.1rem);font-weight:500;letter-spacing:-.04em;line-height:1.1}
+.full p{margin-top:10px;color:var(--body);max-width:56ch;font-size:15px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;border-radius:999px;padding:14px 20px;font-size:15px;font-weight:500;white-space:nowrap;transition:background-color .25s,transform .25s var(--out)}
+.btn:hover{background:#262A33}
+.btn:active{transform:scale(.97)}
+.close{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 56px;display:flex;justify-content:space-between;gap:24px;font-size:14px;font-weight:500}
+.close .links{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px}
+
+/* reveal, as on the home page */
+.js [data-sr]{opacity:0;transition:opacity .5s var(--out)}
+.js [data-sr].in{opacity:1}
+[data-curtain]{position:relative;overflow:hidden}
+.js [data-curtain]::after{content:"";position:absolute;inset:0;z-index:2;background:#fff;transform-origin:center bottom;transform:scaleY(1);transition:transform .6s var(--curtain)}
+.js [data-curtain].in::after{transform:scaleY(0)}
+
+@media (max-width:1000px){.steps{grid-template-columns:repeat(3,1fr)}.steps li:nth-child(4){padding-left:0;border-left:0}.steps li:nth-child(n+4){border-top:1px solid var(--line);margin-top:20px}}
+@media (max-width:900px){
+  .nav .mid{display:none}
+  .nav .wrap{grid-template-columns:1fr auto}
+  .facts{grid-template-columns:1fr 1fr}
+  .quick{grid-template-columns:1fr}
+  .quick div,.quick div+div{padding:20px 0;border-left:0;border-bottom:1px solid var(--line)}
+  .grid,.dec{grid-template-columns:1fr;gap:20px}
+  .owned{grid-template-columns:1fr}
+  .pair{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr}
+  .nums{grid-template-columns:1fr 1fr}
+  .nums li:not(:nth-child(4n+1)){padding-left:0;border-left:0}
+  .nums li:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}
+  .full{grid-template-columns:1fr}
+  .close{flex-direction:column}
+}
+@media (max-width:900px){.nums.three{grid-template-columns:1fr 1fr}.nums.three li:not(:nth-child(3n+1)){padding-left:0;border-left:0}.nums.three li:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}}
+
+@media (max-width:560px){.steps{grid-template-columns:1fr 1fr}.steps li{padding-left:0!important;border-left:0!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}[data-sr]{opacity:1!important}[data-curtain]::after{display:none}}
+/* constraints */
+.cons{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:40px;border-top:1px solid var(--ink)}
+.cons li{padding:20px 20px 0 0}
+.cons li+li{padding-left:20px;border-left:1px solid var(--line)}
+.cons .c{font-size:13px;color:var(--soft)}
+.cons b{display:block;margin-top:10px;font-size:19px;font-weight:500;letter-spacing:-.03em;line-height:1.2}
+.cons span{display:block;margin-top:8px;font-size:14px;color:var(--body)}
+/* rituals + tracks */
+.rituals{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
+.rituals>li{background:var(--panel);border-radius:6px;padding:20px}
+.rituals .w{font-size:12px;color:#565D6A}
+.rituals>li>b{display:block;margin-top:6px;font-size:17px;font-weight:500;letter-spacing:-.02em}
+.rituals ol{list-style:none;margin-top:12px;display:grid;gap:8px;counter-reset:q}
+.rituals ol li{background:none;padding:0;font-size:14px;line-height:1.4;color:var(--body);display:grid;grid-template-columns:18px 1fr}
+.rituals ol li::before{counter-increment:q;content:counter(q);font-size:12px;color:#565D6A;padding-top:1px}
+.rituals ol li:first-child{color:var(--ink);font-weight:500}
+.tracks{margin-top:40px;display:grid;grid-template-columns:110px repeat(7,1fr);gap:6px;font-size:12px}
+.tracks .h{color:var(--soft);align-self:center}
+.tracks .s{border-radius:4px;padding:10px 10px;line-height:1.3;min-height:56px}
+.tracks .d{background:var(--ink);color:#fff}
+.tracks .v{background:#E5E7EB;color:var(--ink)}
+.tracks .n{font-size:11px;opacity:.7;display:block;margin-bottom:2px}
+.tracks i{display:block;font-style:normal}
+.tracks .e{visibility:hidden}
+.handoff{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin-top:28px;border-top:1px solid var(--line)}
+.handoff li{padding:16px 16px 0 0;font-size:14px;color:var(--body)}
+.handoff li+li{padding-left:16px;border-left:1px solid var(--line)}
+.handoff b{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
+@media (max-width:900px){.cons,.rituals{grid-template-columns:1fr 1fr}.cons li{padding-left:0!important;border-left:0!important;margin-bottom:16px}.tracks{grid-template-columns:72px repeat(7,minmax(104px,1fr));overflow-x:auto}.handoff{grid-template-columns:1fr}.handoff li{padding-left:0!important;border-left:0!important}}
+
+.lead-list{list-style:none;margin-top:28px;border-top:1px solid var(--line)}
+.lead-list li{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--body)}
+.lead-list b{color:var(--ink);font-weight:500}
+@media (max-width:600px){.lead-list li{grid-template-columns:1fr;gap:4px}}
+.mail{display:inline-flex;align-items:center;gap:10px}
+.copy{font:inherit;font-size:13px;font-weight:500;color:var(--soft);background:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;cursor:pointer;transition:color .2s,border-color .2s}
+.copy:hover{color:var(--ink);border-color:#D1D5DB}
+.copy.done{color:#15803D;border-color:#BBF7D0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (pointer:coarse){.nav a:not(.brand),.foot a,.close a{display:inline-block;padding-block:12px;margin-block:-12px}.nav a.brand{padding-block:6px;margin-block:-6px}.copy{min-height:44px;padding:0 16px}}
+@media (max-width:640px){.full{grid-template-columns:1fr;gap:20px;padding:24px}.full h2{font-size:1.5rem}.full p{font-size:15px;line-height:1.5}.full .btn{justify-self:start;padding:12px 18px;font-size:15px}}
+
+/* card image grows into the case hero (cross-document view transition; browsers without it just navigate) */
+@view-transition{navigation:auto}
+.nav{view-transition-name:nav}
+::view-transition-group(*){animation-duration:.6s;animation-timing-function:cubic-bezier(.16,1,.3,1)}
+::view-transition-group(case-sp),::view-transition-group(case-ep),::view-transition-group(case-bs){z-index:2;overflow:hidden}
+::view-transition-old(case-sp),::view-transition-new(case-sp),::view-transition-old(case-ep),::view-transition-new(case-ep),::view-transition-old(case-bs),::view-transition-new(case-bs){width:100%;height:100%;object-fit:cover}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
+.vt [data-curtain]::after{display:none!important}
+::view-transition-group(nav){z-index:5}
+::view-transition-old(case-sp):only-child,::view-transition-old(case-ep):only-child,::view-transition-old(case-bs):only-child{animation:none;opacity:0}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+
+
+/* dual-track: each column enters in time order, development one step after design */
+.js .tracks .s:not(.e){opacity:0;transform:translateX(-14px);transition:opacity .45s var(--out),transform .45s var(--out);transition-delay:calc(var(--t)*.22s)}
+.js .tracks.in .s:not(.e){opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .tracks .s:not(.e){opacity:1;transform:none;transition:none}}
+@media (max-width:600px){.rituals,.cons{grid-template-columns:1fr}}
+.nb{white-space:nowrap;display:inline!important;margin:0!important;padding:0!important;font:inherit!important;color:inherit!important}
+.nums span,.steps span{text-wrap:balance}
+@media (max-width:900px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ask{display:grid;gap:12px;justify-items:center}
+.ask .or{font-size:13px;color:#565D6A}
+.ask .copy{border:0;padding:0;color:inherit;text-decoration:underline;text-underline-offset:3px;min-height:0}
+.ask .copy:hover{color:var(--ink)}
+.ask .copy.done{color:#15803D}
+@media (max-width:900px){.ask{justify-items:start}}
+@media (pointer:coarse){.ask .copy{padding:12px 4px;margin:-12px -4px}}
+
+/* full case */
+h2.t{font-size:clamp(1.8rem,3.4vw,2.9rem);font-weight:500;line-height:1.05;letter-spacing:-.04em}
+h2.t .g{color:var(--gh)}
+.toc{margin-top:72px;border-top:1px solid var(--ink);padding-top:24px;display:grid;grid-template-columns:1fr 2fr;gap:clamp(32px,5.5vw,80px)}
+.toc ul{list-style:none;columns:2;column-gap:32px;font-size:16px}
+.toc li{break-inside:avoid;padding:6px 0}
+.toc a{background-image:linear-gradient(var(--ink),var(--ink));background-size:0 1px;background-position:0 100%;background-repeat:no-repeat;transition:background-size .35s var(--out)}
+.toc a:hover{background-size:100% 1px}
+.z{display:block;width:100%;padding:0;border:0;background:var(--panel);border-radius:4px;overflow:hidden;cursor:zoom-in;position:relative}
+.z img{width:100%}
+.z.p{padding:clamp(12px,2vw,28px)}
+.z.p img{border-radius:3px;box-shadow:0 12px 40px rgba(15,20,30,.10)}
+.z.c{aspect-ratio:3/2;border:1px solid var(--line);background:#fff}
+.z.c{display:flex;align-items:flex-start}
+.z.c img{height:auto}
+.z.k{background:#1E1E1E;border-color:#1E1E1E}
+.z:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wide{margin-top:56px}
+.trio{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border-top:1px solid var(--ink)}
+.trio li{padding:24px 24px 24px 0;font-size:15px;color:var(--body)}
+.trio li:not(:nth-child(3n+1)){padding-left:24px;border-left:1px solid var(--line)}
+.trio li:nth-child(n+4){border-top:1px solid var(--line)}
+.trio b{display:block;color:var(--ink);font-weight:500;font-size:17px;letter-spacing:-.02em;margin-bottom:6px}
+.cmp{display:grid;grid-template-columns:1fr 2fr;gap:clamp(32px,5.5vw,80px);padding:40px 0;border-top:1px solid var(--line)}
+.wide+.cmp{margin-top:72px}
+h3.b{font-size:22px;font-weight:500;line-height:1.2;letter-spacing:-.03em}
+.cmp p,.beat p{margin-top:12px;color:var(--body);font-size:15px}
+.cmp .pair{gap:16px}
+.tag{font-size:13px;color:var(--soft);margin-top:10px}
+.beat{padding:48px 0;border-top:1px solid var(--line)}
+.grid+.beat{margin-top:64px}
+.beat.key{background:var(--panel);border:0;border-radius:6px;padding:clamp(24px,4vw,56px);margin:8px 0 48px}
+.beat.key+.beat{border-top:0;padding-top:0}
+.beat.key>div:first-child{grid-template-columns:1fr 2fr}
+.beat.key .who{grid-row:span 2}
+.beat.key h3.b{font-size:clamp(1.6rem,2.8vw,2.4rem);line-height:1.08;letter-spacing:-.04em}
+.beat.key p{font-size:17px;max-width:60ch}.beat.key p.who{font-size:14px}
+.beat.key .z.c{aspect-ratio:4/3}
+.beat>div:first-child{display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(16px,2vw,24px);align-items:start}
+.beat>div:first-child p{margin-top:2px}
+.beat p.who{margin:3px 0 0;font-size:14px;font-weight:500;color:var(--ink)}
+.shots{display:grid;gap:24px;margin-top:32px}
+.shots.n2{grid-template-columns:1fr 1fr}.shots.n3{grid-template-columns:repeat(3,1fr)}
+.phones{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px}
+.phones .z{background:var(--panel);padding:clamp(16px,2.6vw,36px)}
+.story{margin-top:40px;background:var(--panel);border-radius:6px;padding:clamp(24px,3vw,40px)}
+.story .k{font-size:13px;color:#565D6A}
+.story .us{margin-top:10px;font-size:clamp(1.15rem,1.8vw,1.5rem);line-height:1.3;letter-spacing:-.025em;color:var(--ink);max-width:none}
+.story ul{list-style:none;margin-top:20px;border-top:1px solid #DFE2E7}
+.story li{padding:12px 0;border-bottom:1px solid #DFE2E7;font-size:15px;color:var(--body)}
+.story li:last-child{border-bottom:0;padding-bottom:0}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 24px;margin-top:56px}
+.gal figcaption,.shots figcaption{margin-top:10px}
+.road{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px;border-top:1px solid var(--ink)}
+.road li{padding:20px 16px 0 0;font-size:14px;color:var(--body)}
+.road li+li{padding-left:20px;border-left:1px solid var(--line)}
+.road b{display:block;font-size:clamp(2rem,3.6vw,3rem);font-weight:500;letter-spacing:-.05em;line-height:1;color:var(--ink);margin-bottom:10px;font-variant-numeric:tabular-nums}
+dialog.lb{border:0;padding:0;margin:auto;background:none;max-width:min(94vw,1500px);max-height:92vh;overflow:visible}
+dialog.lb::backdrop{background:rgba(11,13,18,.82)}
+dialog.lb img{max-width:min(94vw,1500px);max-height:84vh;width:auto;border-radius:4px;background:#fff}
+dialog.lb p{color:#fff;font-size:14px;margin-top:12px}
+dialog.lb button{position:absolute;right:0;top:-48px;font:inherit;font-size:14px;font-weight:500;color:#fff;background:none;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:7px 14px;cursor:pointer}
+dialog.lb button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media (max-width:900px){.toc,.cmp{grid-template-columns:1fr;gap:20px}.trio{grid-template-columns:1fr}.trio li,.trio li:not(:nth-child(3n+1)){padding:20px 0;border-left:0;border-top:0;border-bottom:1px solid var(--line)}.beat>div:first-child,.beat.key>div:first-child{grid-template-columns:1fr;gap:8px}.beat.key .who{grid-row:auto}.gal{grid-template-columns:1fr 1fr;gap:28px 16px}.phones{grid-template-columns:1fr 1fr;gap:16px}}
+@media (max-width:640px){.toc ul{columns:1}.shots.n2,.shots.n3{grid-template-columns:1fr}.road{grid-template-columns:1fr 1fr}.road li,.road li+li{padding:20px 0;border-left:0}.road li:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}.road li:nth-child(n+3){border-top:1px solid var(--line)}}
+.gantt{margin-top:56px;border-top:1px solid var(--ink);padding-top:20px}
+.gantt ol{list-style:none;display:grid;grid-template-columns:repeat(10,1fr);gap:6px}
+.gantt .w{font-size:12px;color:var(--soft)}
+.gantt .s{background:var(--ink);color:#fff;border-radius:4px;padding:12px;font-size:13px;line-height:1.35;min-height:92px}
+.gantt .s b{display:block;font-weight:500;font-size:12px;opacity:.75;margin-bottom:4px}
+.gantt .s i{display:block;font-style:normal}
+.week{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:32px}
+.week>li{background:var(--panel);border-radius:6px;padding:20px}
+.week>li>b{font-weight:500;font-size:16px}
+.week ul{list-style:none;margin-top:12px;display:grid;gap:10px;font-size:14px;line-height:1.4;color:var(--body)}
+.week em{display:block;font-style:normal;font-size:12px;font-weight:500;color:var(--ink)}
+.sub{margin-top:72px}
+.tb{width:100%;border-collapse:collapse;margin-top:48px;font-size:15px;text-align:left}
+.tb th{font-weight:500;padding:14px 16px 14px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);vertical-align:bottom}
+.tb td,.tb tbody th{padding:16px 16px 16px 0;border-bottom:1px solid var(--line);vertical-align:top;color:var(--body)}
+.tb tbody th{color:var(--ink);font-weight:500;border-top:0}
+.tb .m{display:inline-block;background:var(--ink);color:#fff;border-radius:999px;padding:3px 10px;font-size:13px}
+.tb .v{display:inline-block;border:1px solid #C9CDD4;border-radius:999px;padding:2px 10px;font-size:13px;color:var(--ink)}
+.scroll{overflow-x:auto}
+.chain{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:56px;font-size:15px;color:var(--body)}
+.chain li{border:1px solid var(--line);border-radius:6px;padding:18px 20px;position:relative}
+.chain li b{display:block;color:var(--ink);font-weight:500;font-size:17px}
+.asis{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:56px;counter-reset:a}
+.asis li{background:var(--panel);border-radius:6px;padding:20px;font-size:15px;color:var(--ink);counter-increment:a}
+.asis li::before{content:counter(a);display:block;font-size:13px;color:#565D6A;margin-bottom:10px}
+.asis span{display:block;margin-top:8px;font-size:13px;color:#565D6A}
+.smap{display:grid;grid-template-columns:4fr 5fr 2fr 4fr 1.6fr 1.6fr;gap:12px;margin-top:56px;align-items:start}
+.smap h3{font-size:14px;font-weight:500;line-height:1.3;letter-spacing:-.01em;background:var(--ink);color:#fff;border-radius:4px;padding:12px;min-height:62px}
+.smap ul{list-style:none;margin-top:8px;display:grid;gap:8px;font-size:13px;line-height:1.4;color:var(--ink)}
+.smap li{background:var(--panel);border-radius:4px;padding:10px 12px}
+@media (max-width:1100px){.smap{grid-template-columns:repeat(3,1fr)}.smap h3{min-height:0}}
+@media (max-width:900px){.week{grid-template-columns:1fr 1fr}.chain{grid-template-columns:1fr 1fr}.asis{grid-template-columns:1fr 1fr}.gantt ol{grid-template-columns:1fr}.gantt .w{display:none}.gantt .s{grid-column:auto!important;min-height:0}}
+@media (max-width:640px){.week,.chain,.asis,.smap{grid-template-columns:1fr}.tb.wide{min-width:680px}}
+figcaption .k{color:var(--ink);font-weight:500}
+</style>
+<script>addEventListener('pagereveal',function(e){if(e.viewTransition)document.documentElement.classList.add('vt')})</script>
+
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/me-av.webp" alt="" width="32" height="32">Lucas Costa Pena</a>
+    <div class="mid"><a href="./#about"><span class="pl">+</span> About</a><a href="./#work"><span class="pl">+</span> Work</a></div>
+    <a class="end" href="employee-portal.html"><span class="pl">+</span> Short version</a>
+  </div>
+</nav>
+<main id="main">
+  <span id="top"></span>
+  <header class="head">
+    <div class="wrap">
+      <p class="kind">Public sector · Leadership · Full case</p>
+      <h1>Ten modules, four levels, ten&nbsp;weeks</h1>
+      <p class="intro">The long version of the Employee Portal: the way of working I set up before the first screen, how a government’s hierarchy became permissions, and one piece of news followed through every approval.</p>
+      <dl class="facts"><div><dt>Role</dt><dd>Lead Product Designer,<br>also acting as Product Owner</dd></div><div><dt>Team</dt><dd>2 designers I led,<br>5 developers</dd></div><div><dt>Timeline</dt><dd>Sep – Dec 2025,<br>10 weeks of design</dd></div><div><dt>Status</dt><dd>Delivered in December 2025.<br>Awaiting go‑live.</dd></div></dl>
+    </div>
+  </header>
+  <div class="wrap">
+    <figure class="case-hero" data-curtain><img src="assets/ep-home-card.webp" alt="The employee workspace and the approvals list" width="2400" height="1600" fetchpriority="high" decoding="sync"></figure>
+    <p class="note">Recreated from the real product. Layout, content and flows are the same; colours, type, names and data are changed. The interface is in Portuguese. Select any image to enlarge it.</p>
+    <nav class="toc" aria-label="In this case"><p class="label">In this case</p><ul><li><a href="#start">The starting point</a></li><li><a href="#framework">The framework</a></li><li><a href="#plan">The sprint plan</a></li><li><a href="#board">From requirements to questions</a></li><li><a href="#levels">From hierarchy to permissions</a></li><li><a href="#news">One piece of news, every level</a></li><li><a href="#trade">The trade-off</a></li><li><a href="#dev">Working with the developers</a></li><li><a href="#team">Leading the team</a></li><li><a href="#more">More of the product</a></li><li><a href="#outcome">Where it stands</a></li></ul></nav>
+  </div>
+
+  <section aria-labelledby="start">
+    <div class="wrap">
+      <div class="grid"><p class="label">The starting point</p><div class="body"><h2 class="t" id="start" data-sr>Every level publishes, <span class="g">and answers to the one above.</span></h2><p data-sr>The portal had to bring news, documents, colleagues, services and tools together for a whole regional administration. The hard part was the hierarchy behind the screens: government, departments, entities and sub‑entities each publish, approve and manage their own people.</p></div></div><ul class="trio" data-sr><li><b>A fixed scope</b>Set by contract. It couldn’t grow or shrink.</li><li><b>A short deadline</b>Ten weeks of design, too short to design everything first and build it later.</li><li><b>Four levels</b>Who can publish, who approves and who sees it changes at each one.</li></ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="framework">
+    <div class="wrap">
+      <div class="grid"><p class="label">Before the design</p><div class="body"><h2 class="t" id="framework" data-sr>Before the first screen, <span class="g">I&nbsp;designed how we would work.</span></h2><p data-sr>The client asked for me by name to lead it. Before any design, I took each constraint and decided how we would work with it.</p></div></div>
+      <ol class="cons" data-sr style="margin-top:56px">
+        <li><p class="c">A scope fixed by contract</p><b>Turn requirements into questions</b><span>Client sessions were for understanding each requirement, not renegotiating it.</span></li>
+        <li><p class="c">A ten-week deadline</p><b>Work in two tracks</b><span>Design went first. Development followed one sprint later on the same modules.</span></li>
+        <li><p class="c">An existing design system</p><b>Go straight to high fidelity</b><span>The Services Portal components covered most needs, so we skipped wireframes.</span></li>
+        <li><p class="c">The same users and ecosystem</p><b>Reuse before designing</b><span>Users, permissions and notifications followed the Services Portal patterns.</span></li>
+      </ol>
+      <div class="grid sub"><h3 class="b" data-sr>Who did what</h3><div><ul class="lead-list" data-sr><li><b>Me</b><span>Led the product and the design, ran the client sessions, wrote the requirements and user stories, and worked with the developers every week.</span></li><li><b>Mid-level designer</b><span>Designed the final screens, and took on more of the decisions sprint after sprint.</span></li><li><b>Junior designer</b><span>Worked with me between the interface and the requirements, to grow on both sides.</span></li><li><b>Five developers</b><span>Started each module as soon as its design sprint closed.</span></li></ul></div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="plan">
+    <div class="wrap">
+      <div class="grid"><p class="label">The sprint plan</p><div class="body"><h2 class="t" id="plan" data-sr>Six sprints, <span class="g">each as long as its modules needed.</span></h2><p data-sr>Simple modules took one week. Modules with many rules or integrations took two. The client approved every sprint before the next one started, so nothing from the second sprint could come back in the last week.</p></div></div><div class="gantt" data-sr><ol aria-label="Design sprints and their length in weeks"><li class="w" aria-hidden="true">Week 1</li><li class="w" aria-hidden="true">Week 2</li><li class="w" aria-hidden="true">Week 3</li><li class="w" aria-hidden="true">Week 4</li><li class="w" aria-hidden="true">Week 5</li><li class="w" aria-hidden="true">Week 6</li><li class="w" aria-hidden="true">Week 7</li><li class="w" aria-hidden="true">Week 8</li><li class="w" aria-hidden="true">Week 9</li><li class="w" aria-hidden="true">Week 10</li><li class="s" style="grid-column:1/span 2"><b>S1 · 2 weeks</b><i>Content and communication</i></li><li class="s" style="grid-column:3/span 2"><b>S2 · 2 weeks</b><i>Institutional directory</i><i>Back office</i></li><li class="s" style="grid-column:5/span 1"><b>S3 · 1 week</b><i>Search</i><i>Feedback</i></li><li class="s" style="grid-column:6/span 1"><b>S4 · 1 week</b><i>Notifications</i><i>Documents</i></li><li class="s" style="grid-column:7/span 3"><b>S5 · 3 weeks</b><i>Dashboards</i><i>Service desk</i></li><li class="s" style="grid-column:10/span 1"><b>S6 · 1 week</b><i>Quick links</i></li></ol></div><p class="note">Sprint 5 was planned for two weeks. We took a third rather than hand over something the client hadn’t validated.</p><div class="grid sub"><h3 class="b" data-sr>One week, from requirement to hand‑over</h3><div class="body"><p data-sr style="margin-top:0">Each week had a fixed rhythm: understand on Monday, agree with the client on Thursday, hand over on Friday.</p></div></div><ol class="week" data-sr><li><b>Monday</b><ul><li><em>Developers</em>Planning of last week’s module</li><li><em>Design team</em>Our own sprint planning</li><li><em>Client</em>Requirements session</li></ul></li><li><b>Tuesday</b><ul><li><em>Design team</em>Morning kick‑off, design and user stories, evening wrap‑up</li></ul></li><li><b>Wednesday</b><ul><li><em>Design team</em>Build, review, repeat</li><li><em>Developers</em>Design and development sync</li></ul></li><li><b>Thursday</b><ul><li><em>Client</em>Co‑creation session on the screens and the journeys</li></ul></li><li><b>Friday</b><ul><li><em>Design team</em>Client feedback goes in</li><li><em>Developers</em>Sprint review and hand‑over</li></ul></li></ol><div class="grid sub"><h3 class="b" data-sr>Four meetings, three questions each</h3><div class="body"><p data-sr style="margin-top:0">I wrote the invites, with the questions already in them. Every meeting had to end with a decision.</p></div></div><ul class="rituals" data-sr>
+        <li><p class="w">Day 1 · 30 min</p><b>Sprint Planning</b><ol><li>What is our North Star for this sprint?</li><li>Which tasks look like the biggest mountains?</li><li>How will we know we’re done?</li></ol></li>
+        <li><p class="w">Every morning · 30 min</p><b>Morning <span style="white-space:nowrap">Kick‑off</span></b><ol><li>What’s my top focus today?</li><li>What’s blocking me?</li><li>Where can I ask for backup?</li></ol></li>
+        <li><p class="w">Every evening · 30 min</p><b>Evening <span style="white-space:nowrap">Wrap‑up</span></b><ol><li>What did I get done today that I’m proud of?</li><li>What will I pick up tomorrow?</li><li>Did we learn something worth sharing?</li></ol></li>
+        <li><p class="w">Last day · 30 min</p><b>Sprint Review</b><ol><li>What did we actually deliver this sprint?</li><li>How did it bring value to users?</li><li>What feedback will make the next sprint sharper?</li></ol></li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="board">
+    <div class="wrap">
+      <div class="grid"><p class="label">Requirements</p><div class="body"><h2 class="t" id="board" data-sr>Every requirement became <span class="g">a question for the client.</span></h2><p data-sr>For each module I built the same board: the requirement, the questions it raised, and then the features, profiles and integrations. We filled it in with the client, in 8 sessions on requirements and 8 more to co‑create the screens.</p></div></div><div><table class="tb"><caption class="sr">Part of the board for the documents module</caption><thead><tr><th scope="col" style="width:45%">What the requirement said</th><th scope="col">What we asked the client</th></tr></thead><tbody>
+ <tr><th scope="row">A dedicated area to view files, integrated with the document management system.</th><td>Which documents will employees see? Inside the portal, or in the system they come from?</td></tr>
+ <tr><th scope="row">Documents shown according to each user’s access.</th><td>What does an admin see that an employee doesn’t?</td></tr>
+ <tr><th scope="row">A library per entity and one per user.</th><td>Who manages each entity’s library? Which documents go to entities, and which to employees?</td></tr></tbody></table></div>
+ <p class="note">From the documents module, sprint 4. The answer: employees browse their documents here and open them where they live, so there is only one copy.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="levels">
+    <div class="wrap">
+      <div class="grid"><p class="label">The hierarchy</p><div class="body"><h2 class="t" id="levels" data-sr>The organisation chart became <span class="g">the permission model.</span></h2><p data-sr>The turning point was the institutional directory. When the client sent us the real posts, reporting lines and heads of each unit, our job became turning that structure into profiles the platform could use.</p><p data-sr>There are six core profiles, and they add up: whoever manages a department also manages every entity and sub‑entity below it. <b>That gives around fifteen combinations, and every journey had to work for all of them.</b></p></div></div><ol class="chain" data-sr><li><b>Government</b>Sees and manages everything below</li><li><b>Department</b>Manages its entities</li><li><b>Entity</b>Manages its sub‑entities</li><li><b>Sub‑entity</b>Manages its own people</li></ol><div class="scroll" tabindex="0" role="region" aria-label="What each core profile can do in six areas"><table class="tb wide"><caption class="sr">What each core profile can do in six areas</caption><thead><tr><th scope="col">Core profile</th><th scope="col">Content</th><th scope="col">Directory</th><th scope="col">Back office</th><th scope="col">Search</th><th scope="col">Documents</th><th scope="col">Notifications</th></tr></thead><tbody><tr><th scope="row">Employee</th><td><span class="v">View</span></td><td><span class="v">View</span></td><td><span aria-label="Nothing extra">–</span></td><td><span class="v">View</span></td><td><span class="v">View</span></td><td><span class="v">View</span></td></tr><tr><th scope="row">Manager</th><td><span class="m">Manage</span></td><td><span class="v">View</span></td><td><span class="v">View</span></td><td><span class="v">View</span></td><td><span class="m">Manage</span></td><td><span class="m">Manage</span></td></tr><tr><th scope="row">Communication</th><td><span class="m">Manage</span></td><td><span aria-label="Nothing extra">–</span></td><td><span aria-label="Nothing extra">–</span></td><td><span class="v">View</span></td><td><span aria-label="Nothing extra">–</span></td><td><span class="m">Manage</span></td></tr><tr><th scope="row">Admin</th><td><span class="m">Manage</span></td><td><span class="m">Manage</span></td><td><span class="m">Manage</span></td><td><span class="m">Manage</span></td><td><span class="m">Manage</span></td><td><span class="m">Manage</span></td></tr><tr><th scope="row">Government admin</th><td><span class="m">Manage</span></td><td><span class="m">Manage</span></td><td><span class="m">Manage</span></td><td><span class="m">Manage</span></td><td><span class="m">Manage</span></td><td><span class="m">Manage</span></td></tr><tr><th scope="row">Auditor</th><td><span class="v">View</span></td><td><span class="v">View</span></td><td><span class="v">View</span></td><td><span class="v">View</span></td><td><span class="v">View</span></td><td><span aria-label="Nothing extra">–</span></td></tr></tbody></table></div><p class="note">Recreated and simplified. Each profile adds to what every employee already has. An admin manages one level; a government admin, all four.</p><div class="grid" style="margin-top:56px"><span></span><figure data-curtain><button class="z p" type="button" aria-label="Enlarge: A user record listing every profile and level the person holds"><img src="assets/ep/g-user-profiles.webp" alt="A user record listing every profile and level the person holds" width="1600" height="1912" loading="lazy"></button><figcaption>One person’s record. Admins add a profile and a level together, and every combination is listed.</figcaption></figure></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="news">
+    <div class="wrap">
+      <div class="grid"><p class="label">One journey</p><div class="body"><h2 class="t" id="news" data-sr>One piece of news, <span class="g">through every level.</span></h2><p data-sr>An entity’s communication team wants to publish for the whole government. Before anyone reads it, the news climbs every level above.</p></div></div><div class="beat"><div data-sr><p class="who">Author</p><h3 class="b">Choose who it speaks for</h3><p>They pick the type of content, the unit it is published as, and who will see it: from one sub‑entity to the whole government.</p></div><div class="shots n3"><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Choosing the type of content: news, guidelines, FAQs, wikis, legislation, manuals or events"><img src="assets/ep/j-type.webp" alt="Choosing the type of content: news, guidelines, FAQs, wikis, legislation, manuals or events" width="1600" height="911" loading="lazy"></button><figcaption>News, guidelines, FAQs, wikis, legislation, manuals or events.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Choosing the unit that publishes and who can see it"><img src="assets/ep/g-bo-publish.webp" alt="Choosing the unit that publishes and who can see it" width="1600" height="1044" loading="lazy"></button><figcaption>Published as, and visible to.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Side panel with the state of the approval at each level"><img src="assets/ep/g-bo-flow.webp" alt="Side panel with the state of the approval at each level" width="1600" height="1155" loading="lazy"></button><figcaption>Where it stands, level by level.</figcaption></figure></div></div><div class="beat key"><div data-sr><p class="who">Approvers</p><h3 class="b">Four possible answers</h3><p>Each level has its own administrator, with the requests that belong to them. They can reject it, ask for changes, approve it and send it to the level above, or approve it for good. Before deciding, they see who approved it before them, and what they said.</p></div><div class="shots n2"><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Approval request with four buttons: reject, ask for changes, approve and forward, approve"><img src="assets/ep/g-ap-detail.webp" alt="Approval request with four buttons: reject, ask for changes, approve and forward, approve" width="1600" height="1256" loading="lazy"></button><figcaption>Four answers, always in the same place.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: History with each approver, date and comment"><img src="assets/ep/g-ap-history.webp" alt="History with each approver, date and comment" width="1600" height="1670" loading="lazy"></button><figcaption>Who approved it before, when, and why.</figcaption></figure></div></div><div class="beat"><div data-sr><p class="who">Employee</p><h3 class="b">Read it once it is approved</h3><p>The news reaches everyone at the chosen level. When it matters, they are asked to confirm they have read it.</p></div><div class="shots n2"><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: News feed with tabs for government, departments, entities and sub-entities"><img src="assets/ep/g-feed.webp" alt="News feed with tabs for government, departments, entities and sub-entities" width="1600" height="1111" loading="lazy"></button><figcaption>The feed, by level.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: News article about a new remote work policy"><img src="assets/ep/g-detail.webp" alt="News article about a new remote work policy" width="1600" height="1668" loading="lazy"></button><figcaption>The news.</figcaption></figure></div></div><div class="grid"><p class="label">The exceptions</p><div class="body"><p data-sr style="margin-top:0">When the author already holds a profile higher up, the steps it covers are skipped. None of these rules were in the requirements. <b>We defined each one, and each exception, with the client</b>, and wrote them down for the developers.</p></div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="trade">
+    <div class="wrap">
+      <div class="grid"><p class="label">The trade-off</p><div class="body"><h2 class="t" id="trade" data-sr>We traded customisation <span class="g">for a simpler integration.</span></h2><p data-sr>The dashboard depended on data from many government entities. I met the people behind each source to find out whether an API existed, and only about one in five did. The initial concept was raw&#8209;data dashboards.</p><p data-sr>Instead of designing around the data we had, I started from what employees needed, proposed curated widgets and defined with engineering how each API had to be built. <b>Engineering estimated more than 45% less integration effort. In exchange, employees can customise less.</b></p></div></div><div class="shots n3" style="margin-top:56px"><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Empty dashboard inviting the employee to add widgets"><img src="assets/ep/k-dash-empty.webp" alt="Empty dashboard inviting the employee to add widgets" width="1600" height="911" loading="lazy"></button><figcaption>It starts empty, because one fixed dashboard would be wrong for most profiles.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Widget library grouped by the system that feeds them"><img src="assets/ep/k-widgets.webp" alt="Widget library grouped by the system that feeds them" width="1600" height="1944" loading="lazy"></button><figcaption>The library, grouped by the system behind each widget.</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: A dashboard with six widgets, one being moved"><img src="assets/ep/g-dash-custom.webp" alt="A dashboard with six widgets, one being moved" width="1600" height="1311" loading="lazy"></button><figcaption>A dashboard, once built.</figcaption></figure></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="dev">
+    <div class="wrap">
+      <div class="grid"><p class="label">With the developers</p><div class="body"><h2 class="t" id="dev" data-sr>One report, <span class="g">for the client and the developers.</span></h2><p data-sr>Every sprint fed a formal report that the client signed off. To avoid writing everything twice, AI turned each module of that report into user stories in Jira, and I reviewed them. Developers never had to wait for a ticket.</p><p data-sr>With the design system in place, each sprint ended with final screens, ready to build.</p></div></div><div style="margin-top:56px"><ul class="handoff" data-sr>
+        <li><b>Friday · <span class="nb">hand‑over</span></b>Sprint Review with the developers in the room and the documentation delivered.</li>
+        <li><b>Monday · their planning</b>I joined the development sprint planning to answer questions on the spot.</li>
+        <li><b>Monday · our planning</b>Then the design team planned the next module, with the developers’ feedback fresh.</li>
+      </ul></div><div class="shots n2" style="margin-top:56px"><figure data-curtain><button class="z c k" type="button" aria-label="Enlarge: Figma file with ten front office boards"><img src="assets/ep/figma-front.webp" alt="Figma file with ten front office boards" width="1400" height="757" loading="lazy"></button><figcaption>The Figma file, front office: ten boards.</figcaption></figure><figure data-curtain><button class="z c k" type="button" aria-label="Enlarge: Figma file with six back office boards"><img src="assets/ep/figma-back.webp" alt="Figma file with six back office boards" width="1400" height="928" loading="lazy"></button><figcaption>Back office: six boards.</figcaption></figure></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="team">
+    <div class="wrap">
+      <div class="grid"><p class="label">Leading the team</p><div class="body"><h2 class="t" id="team" data-sr>I asked the team <span class="g">to&nbsp;critique my work too.</span></h2><p data-sr>We held three sessions. The designers told me how the framework was working for them, critiqued each other’s work and, above all, my role as lead. The feedback I got was about holding both sides at once: leading the work and still being one of the team.</p></div></div><div class="grid"><span></span><div><ul class="lead-list" data-sr><li><b>Ownership</b><span>In the later sprints, many decisions no longer needed me. The mid-level designer designed the whole employee workspace, presented it to the client and had it approved in the first round.</span></li><li><b>Growth</b><span>She was promoted after the project, with my feedback to management.</span></li></ul></div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="more">
+    <div class="wrap">
+      <div class="grid"><p class="label">More screens</p><div class="body"><h2 class="t" id="more" data-sr>More of <span class="g">the product.</span></h2><p data-sr>The portal sits next to the <a class="ul" href="services-portal.html">Services Portal</a> I also led. An employee who works as an operator there starts the day here and goes straight to their requests.</p></div></div><div class="gal"><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Gateway to the Services Portal"><img src="assets/ep/g-eco-requests.webp" alt="Gateway to the Services Portal" width="1600" height="911" loading="lazy"></button><figcaption>The way into the Services Portal</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Links and applications"><img src="assets/ep/g-eco-apps.webp" alt="Links and applications" width="1600" height="1000" loading="lazy"></button><figcaption>Every internal app in one place</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Internal services directory"><img src="assets/ep/g-services.webp" alt="Internal services directory" width="1600" height="1155" loading="lazy"></button><figcaption>Internal services</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: My requests with their state"><img src="assets/ep/g-my-requests.webp" alt="My requests with their state" width="1600" height="911" loading="lazy"></button><figcaption>My requests</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: A request with its timeline"><img src="assets/ep/g-request.webp" alt="A request with its timeline" width="1600" height="911" loading="lazy"></button><figcaption>A request and its timeline</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: List of documents, for consultation"><img src="assets/ep/g-docs.webp" alt="List of documents, for consultation" width="1600" height="911" loading="lazy"></button><figcaption>Documents, opened where they live</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Training cards with dates and places"><img src="assets/ep/g-trainings.webp" alt="Training cards with dates and places" width="1600" height="1155" loading="lazy"></button><figcaption>Training, by level</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Training detail with enrolment"><img src="assets/ep/g-training.webp" alt="Training detail with enrolment" width="1600" height="1155" loading="lazy"></button><figcaption>Training detail</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Notifications with priority"><img src="assets/ep/g-notif.webp" alt="Notifications with priority" width="1600" height="911" loading="lazy"></button><figcaption>Notifications</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Notification preferences by system"><img src="assets/ep/g-notif-pref.webp" alt="Notification preferences by system" width="1600" height="911" loading="lazy"></button><figcaption>What to be told, and where</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Users with their profiles and state"><img src="assets/ep/g-users.webp" alt="Users with their profiles and state" width="1600" height="1033" loading="lazy"></button><figcaption>Back office: users</figcaption></figure><figure data-curtain><button class="z c" type="button" aria-label="Enlarge: Content categories for each unit"><img src="assets/ep/g-categories.webp" alt="Content categories for each unit" width="1600" height="1384" loading="lazy"></button><figcaption>Back office: categories per unit</figcaption></figure></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="outcome">
+    <div class="wrap">
+      <div class="grid"><p class="label">Where it stands</p><div class="body"><h2 class="t" id="outcome" data-sr>Delivered in December 2025, <span class="g">awaiting go‑live.</span></h2><p data-sr>All ten modules were designed, documented and handed over sprint by sprint. Development finished in under three months, with me alongside until the end. The portal is complete, and the client will set the date to open it.</p></div></div><ul class="nums three" data-sr>
+        <li><b>6</b><span>design sprints, all approved by the client</span></li>
+        <li><b>10</b><span>modules designed, documented and handed over in ten weeks</span></li>
+        <li><b>&lt;3</b><span>months for engineering to build it, with me alongside until the end</span></li>
+        <li><b>&gt;45%</b><span>less integration effort, estimated by engineering, after we redefined the APIs</span></li>
+        <li><b>~15</b><span>permission combinations, from 4 levels of hierarchy and 6 cumulative profiles</span></li>
+        <li><b>5</b><span>formal delivery reports, all approved by the client, and a formal <span class="nb">hand‑over</span></span></li>
+      </ul><p class="note">Usage figures come after go‑live.</p>
+    </div>
+  </section>
+
+  <section aria-label="What I learned">
+    <div class="wrap grid">
+      <p class="label">What I learned</p>
+      <p class="learn" data-sr>With ten weeks and a fixed scope, I planned around the client’s approvals, not around speed: <span class="g">one <span class="nb">sign-off</span> per sprint, one <span class="nb">hand‑over</span> per review.</span></p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <aside class="full" aria-labelledby="full-title">
+      <div>
+        <h2 id="full-title">Want to go through it together?</h2>
+        <p>I can walk you through any part of this case on a call.</p>
+      </div>
+      <a class="btn" href="mailto:lucascostapena@gmail.com?subject=Employee%20Portal%3A%20full%20case" target="_blank" rel="noopener">Email me <span aria-hidden="true">→</span></a>
+    </aside>
+
+    <footer class="close">
+      <a href="./#work"><span class="pl">+</span> All work</a>
+      <div class="links"><span class="mail"><a href="mailto:lucascostapena@gmail.com" target="_blank" rel="noopener">lucascostapena@gmail.com</a><button class="copy" type="button" data-copy="lucascostapena@gmail.com">Copy</button><span class="sr" aria-live="polite"></span></span><a href="https://www.linkedin.com/in/lucascostapena/" target="_blank" rel="noopener"><span class="pl">+</span> LinkedIn</a><a href="#top">Back to top <span class="up">↑</span></a></div>
+    </footer>
+  </div>
+</main>
+<dialog class="lb" aria-label="Enlarged image"><button type="button">Close</button><img alt=""><p></p></dialog>
+<script>
+(function(){
+  var els=[].slice.call(document.querySelectorAll('[data-sr],[data-curtain]'));
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting||e.boundingClientRect.top<0){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{rootMargin:'0px 0px 15% 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  } else els.forEach(function(el){ el.classList.add('in'); });
+
+  /* enlarge a screen */
+  var lb=document.querySelector('dialog.lb'), li=lb.querySelector('img'), lp=lb.querySelector('p');
+  [].forEach.call(document.querySelectorAll('.z'),function(z){ z.addEventListener('click',function(){ var i=z.querySelector('img'); li.src=i.getAttribute('src'); li.alt=i.alt; lp.textContent=i.alt; lb.showModal(); }); });
+  lb.addEventListener('click',function(e){ if(e.target!==li) lb.close(); });
+
+  /* copy the email: mailto does nothing for people without a mail app */
+  [].forEach.call(document.querySelectorAll('.copy'),function(b){
+    b.addEventListener('click',function(){
+      var v=b.getAttribute('data-copy'), live=b.nextElementSibling, was=b.getAttribute('data-label')||b.textContent; b.setAttribute('data-label',was);
+      function ok(){ b.textContent='Copied'; b.classList.add('done'); if(live) live.textContent='Email copied'; setTimeout(function(){ b.textContent=was; b.classList.remove('done'); if(live) live.textContent=''; },2000); }
+      if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(v).then(ok,function(){}); }
+      else { var t=document.createElement('textarea'); t.value=v; document.body.appendChild(t); t.select(); try{ document.execCommand('copy'); ok(); }catch(e){} t.remove(); }
+    });
+  });
+
+  /* the sprint grid waits until it is really on screen */
+  (function(){ var g=document.querySelector('.tracks'); if(!g) return; if(!('IntersectionObserver' in window)){ g.classList.add('in'); return; }
+    var o=new IntersectionObserver(function(e){ if(e[0].isIntersecting||e[0].boundingClientRect.top<0){ g.classList.add('in'); o.disconnect(); } },{threshold:.6}); o.observe(g); })();
+})();
+</script>
+</body>
+</html>
