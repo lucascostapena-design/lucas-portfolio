@@ -213,7 +213,27 @@ a:hover>.up{animation:hop .6s var(--out)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (pointer:coarse){.nav a:not(.brand),.foot a,.close a{display:inline-block;padding-block:12px;margin-block:-12px}.nav a.brand{padding-block:6px;margin-block:-6px}.copy{min-height:44px;padding:0 16px}}
 @media (max-width:640px){.full{grid-template-columns:1fr;gap:20px;padding:24px}.full h2{font-size:1.5rem}.full p{font-size:15px;line-height:1.5}.full .btn{justify-self:start;padding:12px 18px;font-size:15px}}
+
+/* card image grows into the case hero (cross-document view transition; browsers without it just navigate) */
+@view-transition{navigation:auto}
+.nav{view-transition-name:nav}
+::view-transition-group(*){animation-duration:.6s;animation-timing-function:cubic-bezier(.16,1,.3,1)}
+::view-transition-group(case-sp),::view-transition-group(case-ep),::view-transition-group(case-bs){z-index:2;overflow:hidden}
+::view-transition-old(case-sp),::view-transition-new(case-sp),::view-transition-old(case-ep),::view-transition-new(case-ep),::view-transition-old(case-bs),::view-transition-new(case-bs){width:100%;height:100%;object-fit:cover}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
+.vt [data-curtain]::after{display:none!important}
+::view-transition-group(nav){z-index:5}
+::view-transition-old(case-sp):only-child,::view-transition-old(case-ep):only-child,::view-transition-old(case-bs):only-child{animation:none;opacity:0}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+.case-hero{view-transition-name:case-ep}
+
+/* dual-track: each column enters in time order, development one step after design */
+.js .tracks .s:not(.e){opacity:0;transform:translateX(-14px);transition:opacity .45s var(--out),transform .45s var(--out);transition-delay:calc(var(--t)*.22s)}
+.js .tracks.in .s:not(.e){opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .tracks .s:not(.e){opacity:1;transform:none;transition:none}}
 </style>
+<script>addEventListener('pagereveal',function(e){if(e.viewTransition)document.documentElement.classList.add('vt')})</script>
+
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -241,8 +261,8 @@ a:hover>.up{animation:hop .6s var(--out)}
     </div>
   </header>
   <div class="wrap">
-    <figure data-curtain>
-      <img src="assets/ep-home-card.webp" alt="The employee workspace and the approvals list" width="2400" height="1600" fetchpriority="high">
+    <figure class="case-hero" data-curtain>
+      <img src="assets/ep-home-card.webp" alt="The employee workspace and the approvals list" width="2400" height="1600" fetchpriority="high" decoding="sync">
     </figure>
     <p class="note">Recreated from the real product. Layout, content and flows are the same; colours, type, names and data are changed.</p>
     <div class="quick" aria-label="Quick read" data-sr>
@@ -279,11 +299,11 @@ a:hover>.up{animation:hop .6s var(--out)}
   <section aria-labelledby="eng">
     <div class="wrap">
       <div class="grid"><p class="label">Dual-track</p><div class="body"><h3 id="eng" data-sr>Design and development <span class="g">ran one sprint apart.</span></h3><p data-sr>Every Sprint Review was also a hand-over. Developers built a module while the design team moved on to the next one. To avoid writing everything twice, the sprint report for the client became the developers’ Jira stories, drafted with AI and reviewed by me.</p></div></div>
-      <div class="tracks" data-sr tabindex="0" role="img" aria-label="Design sprints S1 to S6, each followed one step later by the development sprint for the same modules">
+      <div class="tracks" tabindex="0" role="img" aria-label="Design sprints S1 to S6, each followed one step later by the development sprint for the same modules">
         <span class="h">Design</span>
-        <span class="s d"><span class="n">S1</span>Content</span><span class="s d"><span class="n">S2</span>Directory · back office</span><span class="s d"><span class="n">S3</span>Search · feedback</span><span class="s d"><span class="n">S4</span>Notifications · documents</span><span class="s d"><span class="n">S5</span>Dashboards · service desk</span><span class="s d"><span class="n">S6</span>Quick links</span><span class="s e"></span>
+        <span class="s d" style="--t:0"><span class="n">S1</span>Content</span><span class="s d" style="--t:1"><span class="n">S2</span>Directory · back office</span><span class="s d" style="--t:2"><span class="n">S3</span>Search · feedback</span><span class="s d" style="--t:3"><span class="n">S4</span>Notifications · documents</span><span class="s d" style="--t:4"><span class="n">S5</span>Dashboards · service desk</span><span class="s d" style="--t:5"><span class="n">S6</span>Quick links</span><span class="s e"></span>
         <span class="h">Development</span>
-        <span class="s e"></span><span class="s v"><span class="n">S1</span>Content</span><span class="s v"><span class="n">S2</span>Directory · back office</span><span class="s v"><span class="n">S3</span>Search · feedback</span><span class="s v"><span class="n">S4</span>Notifications · documents</span><span class="s v"><span class="n">S5</span>Dashboards · service desk</span><span class="s v"><span class="n">S6</span>Quick links</span>
+        <span class="s e"></span><span class="s v" style="--t:1"><span class="n">S1</span>Content</span><span class="s v" style="--t:2"><span class="n">S2</span>Directory · back office</span><span class="s v" style="--t:3"><span class="n">S3</span>Search · feedback</span><span class="s v" style="--t:4"><span class="n">S4</span>Notifications · documents</span><span class="s v" style="--t:5"><span class="n">S5</span>Dashboards · service desk</span><span class="s v" style="--t:6"><span class="n">S6</span>Quick links</span>
       </div>
       <ul class="handoff" data-sr>
         <li><b>Friday · hand-over</b>Sprint Review with the developers in the room and the documentation delivered.</li>
@@ -385,6 +405,10 @@ a:hover>.up{animation:hop .6s var(--out)}
       else { var t=document.createElement('textarea'); t.value=v; document.body.appendChild(t); t.select(); try{ document.execCommand('copy'); ok(); }catch(e){} t.remove(); }
     });
   });
+
+  /* the sprint grid waits until it is really on screen */
+  (function(){ var g=document.querySelector('.tracks'); if(!g) return; if(!('IntersectionObserver' in window)){ g.classList.add('in'); return; }
+    var o=new IntersectionObserver(function(e){ if(e[0].isIntersecting||e[0].boundingClientRect.top<0){ g.classList.add('in'); o.disconnect(); } },{threshold:.6}); o.observe(g); })();
 })();
 </script>
 </body>
