@@ -169,7 +169,7 @@ a:hover>.up{animation:hop .6s var(--out)}
   .close{flex-direction:column}
 }
 @media (max-width:900px){.nums.three{grid-template-columns:1fr 1fr}.nums.three li:not(:nth-child(3n+1)){padding-left:0;border-left:0}.nums.three li:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}}
-@media (max-width:600px){.rituals,.cons{grid-template-columns:1fr}}
+
 @media (max-width:560px){.steps{grid-template-columns:1fr 1fr}.steps li{padding-left:0!important;border-left:0!important}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}[data-sr]{opacity:1!important}[data-curtain]::after{display:none}}
 /* constraints */
@@ -194,6 +194,7 @@ a:hover>.up{animation:hop .6s var(--out)}
 .tracks .d{background:var(--ink);color:#fff}
 .tracks .v{background:#E5E7EB;color:var(--ink)}
 .tracks .n{font-size:11px;opacity:.7;display:block;margin-bottom:2px}
+.tracks i{display:block;font-style:normal}
 .tracks .e{visibility:hidden}
 .handoff{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin-top:28px;border-top:1px solid var(--line)}
 .handoff li{padding:16px 16px 0 0;font-size:14px;color:var(--body)}
@@ -230,6 +231,10 @@ a:hover>.up{animation:hop .6s var(--out)}
 .js .tracks .s:not(.e){opacity:0;transform:translateX(-14px);transition:opacity .45s var(--out),transform .45s var(--out);transition-delay:calc(var(--t)*.22s)}
 .js .tracks.in .s:not(.e){opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.js .tracks .s:not(.e){opacity:1;transform:none;transition:none}}
+@media (max-width:600px){.rituals,.cons{grid-template-columns:1fr}}
+.nb{white-space:nowrap;display:inline!important;margin:0!important;padding:0!important;font:inherit!important;color:inherit!important}
+.nums span,.steps span{text-wrap:balance}
+@media (max-width:900px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <script>addEventListener('pagereveal',function(e){if(e.viewTransition)document.documentElement.classList.add('vt')})</script>
 
@@ -248,14 +253,14 @@ a:hover>.up{animation:hop .6s var(--out)}
   <span id="top"></span>
   <header class="head">
     <div class="wrap">
-      <p class="kind">Public sector · Leadership · Case study</p>
-      <h1>Ten modules in ten weeks, approved sprint by sprint</h1>
-      <p class="intro">News, documents, search, requests and dashboards in one place, for a whole regional administration and a potential 18,000 civil servants. The client asked for me by name to lead it.</p>
+      <p class="kind">Public sector · Leadership · Case study</p>
+      <h1>Ten modules in ten weeks, approved sprint by sprint</h1>
+      <p class="intro">News, documents, search, requests and dashboards in one place, for a whole regional administration and a potential 18,000 civil servants. The client asked for me by name to lead it.</p>
       <dl class="facts">
-        <div><dt>Role</dt><dd>Lead Product Designer,<br>also acting as Product Owner</dd></div>
+        <div><dt>Role</dt><dd>Lead Product Designer,<br>also acting as Product Owner</dd></div>
         <div><dt>Team</dt><dd>2 designers I led,<br>5 developers</dd></div>
-        <div><dt>Timeline</dt><dd>Sep – Dec 2025,<br>10 weeks of design</dd></div>
-        <div><dt>Status</dt><dd>Delivered in December 2025.<br>Awaiting go-live.</dd></div>
+        <div><dt>Timeline</dt><dd>Sep – Dec 2025,<br>10 weeks of design</dd></div>
+        <div><dt>Status</dt><dd>Delivered in December 2025.<br>Awaiting <span class="nb">go-live.</span></dd></div>
       </dl>
     </div>
   </header>
@@ -263,72 +268,72 @@ a:hover>.up{animation:hop .6s var(--out)}
     <figure class="case-hero" data-curtain>
       <img src="assets/ep-home-card.webp" alt="The employee workspace and the approvals list" width="2400" height="1600" fetchpriority="high" decoding="sync">
     </figure>
-    <p class="note">Recreated from the real product. Layout, content and flows are the same; colours, type, names and data are changed.</p>
+    <p class="note">Recreated from the real product. Layout, content and flows are the same; colours, type, names and data are changed.</p>
     <div class="quick" aria-label="Quick read" data-sr>
-      <div><h2>The problem</h2><p>One portal for every employee of a regional administration. Fixed scope, ten weeks of design, and four levels of hierarchy behind every permission.</p></div>
-      <div><h2>My task</h2><p>Lead the product, the design team and the day-to-day work with five developers, also acting as Product Owner.</p></div>
-      <div><h2>What I did</h2><p>Before any screen, defined the framework: roles, dual-track sprints and meetings. Then ran 16 sessions with the client and replaced raw-data dashboards with curated widgets.</p></div>
-      <div><h2>The result</h2><p>Every sprint approved by the client and development finished in under three months. Engineering estimated more than 45% less integration effort. Awaiting go-live.</p></div>
+      <div><h2>The problem</h2><p>One portal for every employee of a regional administration. Fixed scope, ten weeks of design, and four levels of hierarchy behind every permission.</p></div>
+      <div><h2>My task</h2><p>Lead the product, the design team and the <span class="nb">day-to-day</span> work with five developers, also acting as Product Owner.</p></div>
+      <div><h2>What I did</h2><p>Before any screen, defined the framework: roles, <span class="nb">dual-track</span> sprints and meetings. Then ran 16 sessions with the client and replaced <span class="nb">raw-data</span> dashboards with curated widgets.</p></div>
+      <div><h2>The result</h2><p>Every sprint approved by the client and development finished in under three months. Engineering estimated more than 45% less integration effort. Awaiting <span class="nb">go-live.</span></p></div>
     </div>
   </div>
 
   <section aria-labelledby="setup">
     <div class="wrap">
-      <div class="grid"><p class="label">Before the design</p><div class="body"><h3 id="setup" data-sr>Before the first screen, <span class="g">I&nbsp;designed how we would work.</span></h3><p data-sr>The deadline was too short to design everything first and build it later. So I started with the project framework: who would do what, when engineering would come in, and what would go into each sprint.</p></div></div>
+      <div class="grid"><p class="label">Before the design</p><div class="body"><h3 id="setup" data-sr>Before the first screen, <span class="g">I&nbsp;designed how we would work.</span></h3><p data-sr>The deadline was too short to design everything first and build it later. So I started with the project framework: who would do what, when engineering would come in, and what would go into each sprint.</p></div></div>
       <ol class="cons" data-sr>
-        <li><p class="c">Who does what</p><b>Roles first</b><span>I defined what each designer would own. I&nbsp;led the product and the backlog.</span></li>
-        <li><p class="c">When engineering comes in</p><b>Dual-track agile</b><span>Design went first, and development followed one sprint later on the same modules.</span></li>
-        <li><p class="c">What goes into each sprint</p><b>Ten modules, six sprints</b><span>One or two modules per sprint, planned for one or two weeks, with a client approval before the next one.</span></li>
-        <li><p class="c">When we meet</p><b>Four fixed meetings</b><span>I set the agenda, wrote the invites and gave each meeting three questions.</span></li>
+        <li><p class="c">Who does what</p><b>Roles first</b><span>I defined what each designer would own. I&nbsp;led the product and the backlog.</span></li>
+        <li><p class="c">When engineering comes in</p><b>Dual-track agile</b><span>Design went first, and development followed one sprint later on the same modules.</span></li>
+        <li><p class="c">What goes into each sprint</p><b>Ten modules, six sprints</b><span>One or two modules per sprint, planned for one or two weeks, with a client approval before the next one.</span></li>
+        <li><p class="c">When we meet</p><b>Four fixed meetings</b><span>I set the agenda, wrote the invites and gave each meeting three questions.</span></li>
       </ol>
     </div>
   </section>
 
   <section aria-labelledby="eng">
     <div class="wrap">
-      <div class="grid"><p class="label">Dual-track</p><div class="body"><h3 id="eng" data-sr>Design and development <span class="g">ran one sprint apart.</span></h3><p data-sr>Every Sprint Review was also a hand-over. Developers built a module while the design team moved on to the next one. With the Services Portal design system in place, we skipped wireframes and went straight to high fidelity. To avoid writing everything twice, the sprint report for the client became the developers’ Jira stories, drafted with AI and reviewed by me.</p></div></div>
+      <div class="grid"><p class="label">Dual-track</p><div class="body"><h3 id="eng" data-sr>Design and development <span class="g">ran one sprint apart.</span></h3><p data-sr>Every Sprint Review was also a <span class="nb">hand-over.</span> Developers built a module while the design team moved on to the next one. With the Services Portal design system in place, we skipped wireframes and went straight to high fidelity. To avoid writing everything twice, the sprint report for the client became the developers’ Jira stories, drafted with AI and reviewed by me.</p></div></div>
       <div class="tracks" tabindex="0" role="img" aria-label="Design sprints S1 to S6, each followed one step later by the development sprint for the same modules">
         <span class="h">Design</span>
-        <span class="s d" style="--t:0"><span class="n">S1</span>Content</span><span class="s d" style="--t:1"><span class="n">S2</span>Directory · back office</span><span class="s d" style="--t:2"><span class="n">S3</span>Search · feedback</span><span class="s d" style="--t:3"><span class="n">S4</span>Notifications · documents</span><span class="s d" style="--t:4"><span class="n">S5</span>Dashboards · service desk</span><span class="s d" style="--t:5"><span class="n">S6</span>Quick links</span><span class="s e"></span>
+        <span class="s d" style="--t:0"><span class="n">S1</span>Content</span><span class="s d" style="--t:1"><span class="n">S2</span><i>Directory</i><i>Back office</i></span><span class="s d" style="--t:2"><span class="n">S3</span><i>Search</i><i>Feedback</i></span><span class="s d" style="--t:3"><span class="n">S4</span><i>Notifications</i><i>Documents</i></span><span class="s d" style="--t:4"><span class="n">S5</span><i>Dashboards</i><i>Service desk</i></span><span class="s d" style="--t:5"><span class="n">S6</span>Quick links</span><span class="s e"></span>
         <span class="h">Development</span>
-        <span class="s e"></span><span class="s v" style="--t:1"><span class="n">S1</span>Content</span><span class="s v" style="--t:2"><span class="n">S2</span>Directory · back office</span><span class="s v" style="--t:3"><span class="n">S3</span>Search · feedback</span><span class="s v" style="--t:4"><span class="n">S4</span>Notifications · documents</span><span class="s v" style="--t:5"><span class="n">S5</span>Dashboards · service desk</span><span class="s v" style="--t:6"><span class="n">S6</span>Quick links</span>
+        <span class="s e"></span><span class="s v" style="--t:1"><span class="n">S1</span>Content</span><span class="s v" style="--t:2"><span class="n">S2</span><i>Directory</i><i>Back office</i></span><span class="s v" style="--t:3"><span class="n">S3</span><i>Search</i><i>Feedback</i></span><span class="s v" style="--t:4"><span class="n">S4</span><i>Notifications</i><i>Documents</i></span><span class="s v" style="--t:5"><span class="n">S5</span><i>Dashboards</i><i>Service desk</i></span><span class="s v" style="--t:6"><span class="n">S6</span>Quick links</span>
       </div>
       <ul class="handoff" data-sr>
-        <li><b>Friday · hand-over</b>Sprint Review with the developers in the room and the documentation delivered.</li>
-        <li><b>Monday · their planning</b>I joined the development sprint planning to answer questions on the spot.</li>
-        <li><b>Monday · our planning</b>Then the design team planned the next module, with the developers’ feedback fresh.</li>
+        <li><b>Friday · <span class="nb">hand-over</span></b>Sprint Review with the developers in the room and the documentation delivered.</li>
+        <li><b>Monday · their planning</b>I joined the development sprint planning to answer questions on the spot.</li>
+        <li><b>Monday · our planning</b>Then the design team planned the next module, with the developers’ feedback fresh.</li>
       </ul>
     </div>
   </section>
 
   <section aria-labelledby="rhythm">
     <div class="wrap">
-      <div class="grid"><p class="label">The rhythm</p><div class="body"><h3 id="rhythm" data-sr>Every meeting had to end <span class="g">with a decision.</span></h3></div></div>
+      <div class="grid"><p class="label">The rhythm</p><div class="body"><h3 id="rhythm" data-sr>Every meeting had to end <span class="g">with a decision.</span></h3></div></div>
       <ul class="rituals" data-sr>
-        <li><p class="w">Day 1 · 30 min</p><b>Sprint Planning</b><ol><li>What is our North Star for this sprint?</li><li>Which tasks look like the biggest mountains?</li><li>How will we know we’re done?</li></ol></li>
-        <li><p class="w">Every morning · 30 min</p><b>Morning <span style="white-space:nowrap">Kick-off</span></b><ol><li>What’s my top focus today?</li><li>What’s blocking me?</li><li>Where can I ask for backup?</li></ol></li>
-        <li><p class="w">Every evening · 30 min</p><b>Evening <span style="white-space:nowrap">Wrap-up</span></b><ol><li>What did I get done today that I’m proud of?</li><li>What will I pick up tomorrow?</li><li>Did we learn something worth sharing?</li></ol></li>
-        <li><p class="w">Last day · 30 min</p><b>Sprint Review</b><ol><li>What did we actually deliver this sprint?</li><li>How did it bring value to users?</li><li>What feedback will make the next sprint sharper?</li></ol></li>
+        <li><p class="w">Day 1 · 30 min</p><b>Sprint Planning</b><ol><li>What is our North Star for this sprint?</li><li>Which tasks look like the biggest mountains?</li><li>How will we know we’re done?</li></ol></li>
+        <li><p class="w">Every morning · 30 min</p><b>Morning <span style="white-space:nowrap">Kick-off</span></b><ol><li>What’s my top focus today?</li><li>What’s blocking me?</li><li>Where can I ask for backup?</li></ol></li>
+        <li><p class="w">Every evening · 30 min</p><b>Evening <span style="white-space:nowrap">Wrap-up</span></b><ol><li>What did I get done today that I’m proud of?</li><li>What will I pick up tomorrow?</li><li>Did we learn something worth sharing?</li></ol></li>
+        <li><p class="w">Last day · 30 min</p><b>Sprint Review</b><ol><li>What did we actually deliver this sprint?</li><li>How did it bring value to users?</li><li>What feedback will make the next sprint sharper?</li></ol></li>
       </ul>
     </div>
   </section>
 
   <section aria-labelledby="trade">
     <div class="wrap">
-      <div class="grid"><p class="label">The trade-off</p><div class="body"><h3 id="trade" data-sr>We traded customisation <span class="g">for a simpler integration.</span></h3><p data-sr>The dashboard depended on data from many government entities, and only about one in five of the APIs existed. The initial concept was raw-data dashboards. I proposed curated widgets designed from what employees needed, and defined with engineering how each API had to be built. <b>Engineering estimated more than 45% less integration effort. In exchange, employees can customise less.</b></p></div></div>
+      <div class="grid"><p class="label">The trade-off</p><div class="body"><h3 id="trade" data-sr>We traded customisation <span class="g">for a simpler integration.</span></h3><p data-sr>The dashboard depended on data from many government entities, and only about one in five of the APIs existed. The initial concept was <span class="nb">raw-data</span> dashboards. I proposed curated widgets designed from what employees needed, and defined with engineering how each API had to be built. <b>Engineering estimated more than 45% less integration effort. In exchange, employees can customise less.</b></p></div></div>
       <div class="grid" style="margin-top:48px"><div></div><figure data-curtain>
         <div class="frame"><img src="assets/ep/k-widgets-top.webp" alt="Widget library grouped by source system: services portal and human resources" width="1600" height="1350" loading="lazy"></div>
-        <figcaption>Widgets grouped by the system that feeds them, each one with an API defined for it.</figcaption>
+        <figcaption>Widgets grouped by the system that feeds them, each one with an API defined for it.</figcaption>
       </figure></div>
     </div>
   </section>
 
   <section aria-labelledby="stake">
     <div class="wrap">
-      <div class="grid"><p class="label">With the client</p><div class="body"><h3 id="stake" data-sr>Who publishes, who approves, <span class="g">and at which level.</span></h3><p data-sr>Government, departments, entities and sub-entities each publish, approve and manage their own people. The scope was fixed by contract, so our sessions were for understanding each requirement, not renegotiating it. In 16 of them, 8 on requirements and 8 co-creating the screens, we turned that structure into six cumulative profiles and designed every approval rule with them.</p></div></div>
+      <div class="grid"><p class="label">With the client</p><div class="body"><h3 id="stake" data-sr>Who publishes, who approves, <span class="g">and at which level.</span></h3><p data-sr>Government, departments, entities and <span class="nb">sub-entities</span> each publish, approve and manage their own people. The scope was fixed by contract, so we used 8 sessions to understand each requirement, not to renegotiate it, and 8 more to <span class="nb">co-create</span> the screens. Together we turned that structure into six cumulative profiles and designed every approval rule.</p></div></div>
       <div class="pair" style="margin-top:40px">
-        <figure data-curtain><div class="frame"><img src="assets/ep/g-user-profiles.webp" alt="A user record listing every profile and level the person holds" width="1600" height="1912" loading="lazy"></div><figcaption>Every profile a person holds, by level, in one record.</figcaption></figure>
-        <figure data-curtain><div class="frame"><img src="assets/ep/g-ap-detail.webp" alt="An approval request showing who approved before and the four possible decisions" width="1600" height="1256" loading="lazy"></div><figcaption>A news item goes to each level for approval, from sub-entity up to government.</figcaption></figure>
+        <figure data-curtain><div class="frame"><img src="assets/ep/g-user-profiles.webp" alt="A user record listing every profile and level the person holds" width="1600" height="1912" loading="lazy"></div><figcaption>Every profile a person holds, by level, in one record.</figcaption></figure>
+        <figure data-curtain><div class="frame"><img src="assets/ep/g-ap-detail.webp" alt="An approval request showing who approved before and the four possible decisions" width="1600" height="1256" loading="lazy"></div><figcaption>A news item goes to each level for approval, from <span class="nb">sub-entity</span> up to government.</figcaption></figure>
       </div>
     </div>
   </section>
@@ -337,12 +342,12 @@ a:hover>.up{animation:hop .6s var(--out)}
     <div class="wrap">
       <div class="grid"><p class="label">Leading the team</p>
       <div class="body">
-        <h3 id="team" data-sr>I asked the team <span class="g">to critique my work too.</span></h3>
-        <p data-sr>I led two designers hired for this project and gave each of them parts of the product to own.</p>
+        <h3 id="team" data-sr>I asked the team <span class="g">to critique my work too.</span></h3>
+        <p data-sr>I led two designers, both hired for this project.</p>
         <ul class="lead-list" data-sr>
-          <li><b>Critique</b><span>Three sessions in which the designers reviewed the work, the method and my role as lead.</span></li>
-          <li><b>Ownership</b><span>I handed one designer the employee workspace, from design to the client presentation. It was approved in the first round.</span></li>
-          <li><b>Growth</b><span>She was promoted after the project, with my feedback to management.</span></li>
+          <li><b>Critique</b><span>Three sessions in which the designers reviewed the work, the method and my role as lead.</span></li>
+          <li><b>Ownership</b><span>I handed one designer the employee workspace, from design to the client presentation. It was approved in the first round.</span></li>
+          <li><b>Growth</b><span>She was promoted after the project, with my feedback to management.</span></li>
         </ul>
       </div></div>
     </div>
@@ -357,30 +362,30 @@ a:hover>.up{animation:hop .6s var(--out)}
         <li><b>&lt;3</b><span>months for engineering to build it, with me alongside until the end</span></li>
         <li><b>&gt;45%</b><span>less integration effort, estimated by engineering, after we redefined the APIs</span></li>
         <li><b>~15</b><span>permission combinations, from 4 levels of hierarchy and 6 cumulative profiles</span></li>
-        <li><b>5</b><span>formal delivery reports, all approved by the client, and a formal hand-over</span></li>
+        <li><b>5</b><span>formal delivery reports, all approved by the client, and a formal <span class="nb">hand-over</span></span></li>
       </ul>
-      <p class="note">Usage figures come after go-live.</p>
+      <p class="note">Usage figures come after <span class="nb">go-live.</span></p>
     </div>
   </section>
 
   <section aria-label="What I learned">
     <div class="wrap grid">
       <p class="label">What I learned</p>
-      <p class="learn" data-sr>With ten weeks and a fixed scope, I planned around the client’s approvals, not around speed: <span class="g">one sign-off per sprint, one hand-over per review.</span></p>
+      <p class="learn" data-sr>With ten weeks and a fixed scope, I planned around the client’s approvals, not around speed: <span class="g">one <span class="nb">sign-off</span> per sprint, one <span class="nb">hand-over</span> per review.</span></p>
     </div>
   </section>
 
   <div class="wrap">
     <aside class="full" id="full-case" aria-labelledby="full-title">
       <div>
-        <h2 id="full-title">Want the full case?</h2>
-        <p>If you have the time (we rarely do), I’ll send you the full case: the sprint plan, every module, the permissions matrix and a sample of the documentation.</p>
+        <h2 id="full-title">Want the full case?</h2>
+        <p>If you have the time (we rarely do), I’ll send you the full case: the sprint plan, every module, the permissions matrix and a sample of the documentation.</p>
       </div>
       <a class="btn" href="mailto:lucascostapena@gmail.com?subject=Full%20case%3A%20Employee%20Portal" target="_blank" rel="noopener">Ask for the full case <span aria-hidden="true">→</span></a>
     </aside>
     <nav class="next" aria-label="Next case">
       <p class="label">Next case</p>
-      <a class="next-link" href="batch-selection.html"><span>Five data sources, one place to decide</span> <span class="arr" aria-hidden="true">→</span></a>
+      <a class="next-link" href="batch-selection.html"><span>Five data sources, one place to decide</span> <span class="arr" aria-hidden="true">→</span></a>
     </nav>
     <footer class="close">
       <a href="./#work"><span class="pl">+</span> All work</a>

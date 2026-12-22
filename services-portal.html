@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
 <title>Services Portal — Lucas Costa Pena</title>
-<meta name="description" content="Case study: one front door to a regional government’s public services. Lead Product Designer, also acting as Product Owner, from requirements to launch.">
+<meta name="description" content="Case study: one front door to a regional government’s public services. Lead Product Designer, also acting as Product Owner, from requirements to launch.">
 <meta property="og:image" content="https://lucascostapena.vercel.app/assets/og/og-sp.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -187,6 +187,9 @@ a:hover>.up{animation:hop .6s var(--out)}
 ::view-transition-old(case-sp):only-child,::view-transition-old(case-ep):only-child,::view-transition-old(case-bs):only-child{animation:none;opacity:0}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
 .case-hero{view-transition-name:case-sp}
+.nb{white-space:nowrap;display:inline!important;margin:0!important;padding:0!important;font:inherit!important;color:inherit!important}
+.nums span,.steps span{text-wrap:balance}
+@media (max-width:900px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <script>addEventListener('pagereveal',function(e){if(e.viewTransition)document.documentElement.classList.add('vt')})</script>
 
@@ -207,14 +210,14 @@ a:hover>.up{animation:hop .6s var(--out)}
   <span id="top"></span>
   <header class="head">
     <div class="wrap">
-      <p class="kind">Public sector · Case study</p>
+      <p class="kind">Public sector · Case study</p>
       <h1>One front door to a regional government’s public services</h1>
-      <p class="intro">50+ public entities, each with its own forms and its own process. I led the product and the design team, from the first requirements to client validation. Citizens request any service in one place, and each entity publishes new services without a developer.</p>
+      <p class="intro">50+ public entities, each with its own forms and its own process. I led the product and the design team, from the first requirements to client validation. Citizens request any service in one place, and each entity publishes new services without a developer.</p>
       <dl class="facts">
-        <div><dt>Role</dt><dd>Lead Product Designer,<br>also acting as Product Owner</dd></div>
+        <div><dt>Role</dt><dd>Lead Product Designer,<br>also acting as Product Owner</dd></div>
         <div><dt>Team</dt><dd>6 designers I led,<br>12 developers</dd></div>
-        <div><dt>Timeline</dt><dd>Jan 2025 – May 2026</dd></div>
-        <div><dt>Status</dt><dd>Launching in January 2027.<br>Validated by the client.</dd></div>
+        <div><dt>Timeline</dt><dd>Jan 2025 – May 2026</dd></div>
+        <div><dt>Status</dt><dd>Launching in January 2027.<br>Validated by the client.</dd></div>
       </dl>
     </div>
   </header>
@@ -223,13 +226,13 @@ a:hover>.up{animation:hop .6s var(--out)}
     <figure class="case-hero" data-curtain>
       <img src="assets/sp/hf-hero.webp" alt="The citizen portal on desktop and the citizen app on a phone" width="1600" height="1000" fetchpriority="high" decoding="sync">
     </figure>
-    <p class="note">Recreated from the real product. Layout, content and flows are the same; colours, type, names and data are changed.</p>
+    <p class="note">Recreated from the real product. Layout, content and flows are the same; colours, type, names and data are changed.</p>
 
     <div class="quick" aria-label="Quick read" data-sr>
-      <div><h2>The problem</h2><p>Citizens had to know which of 50+ public entities owned their request, and every new digital service was a new development project. The client needed one platform for citizens, operators and entities: six products in one.</p></div>
-      <div><h2>My task</h2><p>Lead them as one product, end to end, also acting as Product Owner. I had a team of six designers and worked with twelve developers.</p></div>
-      <div><h2>What I did</h2><p>Cut and rewrote requirements with the client, defined one request lifecycle for every entity, and led the design of a form builder so entities publish services themselves.</p></div>
-      <div><h2>The result</h2><p>Validated by the client, with 150 services planned for the January 2027 launch. The same client asked me to lead their next product, the <a class="ul" href="employee-portal.html">Employee Portal</a>.</p></div>
+      <div><h2>The problem</h2><p>Citizens had to know which of 50+ public entities owned their request, and every new digital service was a new development project. The client needed one platform for citizens, operators and entities: six products in one.</p></div>
+      <div><h2>My task</h2><p>Lead all six as one product, end to end, also acting as Product Owner. I had a team of six designers and worked with twelve developers.</p></div>
+      <div><h2>What I did</h2><p>Cut and rewrote requirements with the client, defined one request lifecycle for every entity, and led the design of a form builder so entities publish services themselves.</p></div>
+      <div><h2>The result</h2><p>Validated by the client, with 150 services planned for the January 2027 launch. The same client asked me to lead their next product, the <a class="ul" href="employee-portal.html">Employee Portal</a>.</p></div>
     </div>
   </div>
 
@@ -240,26 +243,26 @@ a:hover>.up{animation:hop .6s var(--out)}
 
         <div class="dec">
           <div data-sr>
-            <h3>Question the scope before designing it</h3>
-            <p>The brief listed features. In the workshops with the client, each session showed me more requirements we could cut or change. <b>We removed about 15% of the main requirements and rewrote more than 25% before visual design.</b></p>
+            <h3>Question the scope before designing it</h3>
+            <p>The brief listed features. In the workshops with the client, each session showed me more requirements we could cut or change. <b>We removed about 15% of the main requirements and rewrote more than 25% before visual design.</b></p>
           </div>
           <figure data-curtain>
             <div class="frame"><img src="assets/sp/hf-req-matrix.webp" alt="Requirements matrix mapping each requirement to features per user profile" width="1800" height="1148" loading="lazy"></div>
-            <figcaption>Each requirement mapped to features and user profiles.</figcaption>
+            <figcaption>Each requirement mapped to features and user profiles.</figcaption>
           </figure>
         </div>
 
         <div class="dec">
           <div data-sr>
-            <h3>One way to handle a request, for 50+ entities</h3>
-            <p>Each entity had its own steps and its own names for the same states. I proposed one lifecycle and one history, worked it through with the entities in the requirements workshops, and the client signed it off. <b>So a citizen who starts at a desk and checks on a phone sees the same states and history as the operator.</b></p>
+            <h3>One way to handle a request, for 50+ entities</h3>
+            <p>Each entity had its own steps and its own names for the same states. I proposed one lifecycle and one history, worked it through with the entities in the requirements workshops, and the client signed it off. <b>So a citizen who starts at a desk and checks on a phone sees the same states and history as the operator.</b></p>
           </div>
           <figure data-curtain>
             <div class="pair">
               <div class="frame"><img src="assets/sp/hf-cj-5-timeline.webp" alt="Citizen view of a request timeline" width="1800" height="1517" loading="lazy"></div>
               <div class="frame"><img src="assets/sp/hf-op-route.webp" alt="Operator dashboard with the same requests, their state and SLA" width="1800" height="1388" loading="lazy"></div>
             </div>
-            <figcaption>The same request: the citizen’s timeline and the operator’s queue.</figcaption>
+            <figcaption>The same request: the citizen’s timeline and the operator’s queue.</figcaption>
           </figure>
         </div>
 
@@ -269,12 +272,12 @@ a:hover>.up{animation:hop .6s var(--out)}
 
   <section aria-labelledby="self">
     <div class="wrap">
-      <div class="grid"><p class="label">Self-service</p><div class="body"><h3 id="self" data-sr>A new service, <span class="g">without a developer.</span></h3><p data-sr>Every new digital service used to be a development project. With the form builder, each entity builds its own service in the back office, sends it for approval and launches it. That is how 150 services can become 300.</p></div></div>
+      <div class="grid"><p class="label">Self-service</p><div class="body"><h3 id="self" data-sr>A new service, <span class="g">without a developer.</span></h3><p data-sr>Every new digital service used to be a development project. With the form builder, each entity builds its own service in the back office, sends it for approval and launches it. That is how 150 services can become 300.</p></div></div>
       <ol class="flow">
-        <li data-sr><div class="frame"><img src="assets/sp/hf-cfg-builder.webp" alt="Form builder in the back office, with fields dragged into the form and editors chosen" width="1800" height="1366" loading="lazy"></div><p class="cap"><b>Build the form</b><span>The entity drags fields into the form and invites colleagues to edit it.</span></p></li>
-        <li data-sr><div class="frame"><img src="assets/sp/hf-g-frm-list.webp" alt="Forms list with draft, in validation and published states, and versions" width="1800" height="1403" loading="lazy"></div><p class="cap"><b>Send it for approval</b><span>Every form goes through validation, and every version keeps its state.</span></p></li>
-        <li data-sr><div class="frame"><img src="assets/sp/hf-g-frm-associate.webp" alt="Dialog linking an approved form to a service in the catalogue" width="1800" height="1125" loading="lazy"></div><p class="cap"><b>Link it to a service</b><span>Once approved, the form is attached to a service in the catalogue.</span></p></li>
-        <li data-sr><div class="frame"><img src="assets/sp/hf-cfg-service.webp" alt="Service settings with homepage highlight, SLA and alerts" width="1800" height="1441" loading="lazy"></div><p class="cap"><b>Configure and launch</b><span>The entity sets the deadlines, alerts and homepage highlight, and the service goes live.</span></p></li>
+        <li data-sr><div class="frame"><img src="assets/sp/hf-cfg-builder.webp" alt="Form builder in the back office, with fields dragged into the form and editors chosen" width="1800" height="1366" loading="lazy"></div><p class="cap"><b>Build the form</b><span>The entity drags fields into the form and invites colleagues to edit it.</span></p></li>
+        <li data-sr><div class="frame"><img src="assets/sp/hf-g-frm-list.webp" alt="Forms list with draft, in validation and published states, and versions" width="1800" height="1403" loading="lazy"></div><p class="cap"><b>Send it for approval</b><span>Every form goes through validation, and every version keeps its state.</span></p></li>
+        <li data-sr><div class="frame"><img src="assets/sp/hf-g-frm-associate.webp" alt="Dialog linking an approved form to a service in the catalogue" width="1800" height="1125" loading="lazy"></div><p class="cap"><b>Link it to a service</b><span>Once approved, the form is attached to a service in the catalogue.</span></p></li>
+        <li data-sr><div class="frame"><img src="assets/sp/hf-cfg-service.webp" alt="Service settings with homepage highlight, SLA and alerts" width="1800" height="1441" loading="lazy"></div><p class="cap"><b>Configure and launch</b><span>The entity sets the deadlines, alerts and homepage highlight, and the service goes live.</span></p></li>
       </ol>
     </div>
   </section>
@@ -285,17 +288,17 @@ a:hover>.up{animation:hop .6s var(--out)}
       <div class="body">
         <h3 id="role" data-sr>What I was <span class="g">accountable for.</span></h3>
         <ul class="owned" data-sr>
-          <li><b>Structure</b>Defined one request lifecycle, seven user profiles and how services are published.</li>
-          <li><b>Team</b>Led six designers through low-fi, hi-fi and the design system, and reviewed every screen with the client.</li>
-          <li><b>Backlog</b>Wrote the user stories, acceptance criteria and business rules, and prioritised them with the client.</li>
-          <li><b>After hand-over</b>Analysed and designed the client’s change requests, and followed each one to production.</li>
+          <li><b>Structure</b>Defined one request lifecycle, seven user profiles and how services are published.</li>
+          <li><b>Team</b>Led six designers through <span class="nb">low-fi,</span> <span class="nb">hi-fi</span> and the design system, and reviewed every screen with the client.</li>
+          <li><b>Backlog</b>Wrote the user stories, acceptance criteria and business rules, and prioritised them with the client.</li>
+          <li><b>After <span class="nb">hand-over</span></b>Analysed and designed the client’s change requests, and followed each one to production.</li>
         </ul>
       </div></div>
       <ol class="steps" data-sr style="margin-top:64px">
         <li><p class="t">Requirements</p><b>130</b><span>pages of requirements mapped feature by feature and profile by profile</span></li>
         <li><p class="t">Discovery</p><b>12</b><span>requirements workshops with the public entities and service operators</span></li>
         <li><p class="t">Scope</p><b>~15%</b><span>of the main requirements removed, and more than 25% rewritten</span></li>
-        <li><p class="t">Structure</p><b>~90</b><span>low-fi screens, all reviewed with the client</span></li>
+        <li><p class="t">Structure</p><b>~90</b><span><span class="nb">low-fi</span> screens, all reviewed with the client</span></li>
         <li><p class="t">Design</p><b>8</b><span>co-creation sessions in high fidelity, on an accessible design system</span></li>
         <li><p class="t">Delivery</p><b>22</b><span>sprints and 60+ refinements with twelve developers</span></li>
       </ol>
@@ -308,36 +311,36 @@ a:hover>.up{animation:hop .6s var(--out)}
       <ul class="nums" data-sr>
         <li><b>150</b><span>public services planned for the January 2027 launch</span></li>
         <li><b>300</b><span>services on the roadmap by January 2028, published by the entities themselves</span></li>
-        <li><b>50+</b><span>public entities publishing their services on one platform</span></li>
+        <li><b>50+</b><span>public entities on the same platform</span></li>
         <li><b>7</b><span>user profiles, from citizen to platform admin, each with its own permissions</span></li>
         <li><b>6</b><span>connected products: public portal, citizen area, operator area, integrations and audit console, form builder and back office</span></li>
         <li><b>~70%</b><span>less time to audit the inherited design system, with Claude connected to Figma (estimate)</span></li>
         <li><b>AA</b><span>WCAG 2.1 requirements, tested with screen readers, as the law requires</span></li>
         <li><b>+1</b><span>product: the client asked me to lead their <a class="ul" href="employee-portal.html">Employee Portal</a></span></li>
       </ul>
-      <p class="note">Usage figures come after the January 2027 launch.</p>
+      <p class="note">Usage figures come after the January 2027 launch.</p>
     </div>
   </section>
 
   <section aria-label="What I learned">
     <div class="wrap grid">
       <p class="label">What I learned</p>
-      <p class="learn" data-sr>My most useful work was the request states, rules and permissions <span class="g">that 50+ entities could all sign off.</span></p>
+      <p class="learn" data-sr>My most useful work was the request states, rules and permissions <span class="g">that 50+ entities could all sign off.</span></p>
     </div>
   </section>
 
   <div class="wrap">
     <aside class="full" id="full-case" aria-labelledby="full-title">
       <div>
-        <h2 id="full-title">Want the full case?</h2>
-        <p>If you have the time (we rarely do), I’ll send you the full case: the low-fi flows, every screen and a sample of the documentation.</p>
+        <h2 id="full-title">Want the full case?</h2>
+        <p>If you have the time (we rarely do), I’ll send you the full case: the <span class="nb">low-fi</span> flows, every screen and a sample of the documentation.</p>
       </div>
       <a class="btn" href="mailto:lucascostapena@gmail.com?subject=Full%20case%3A%20Services%20Portal" target="_blank" rel="noopener">Ask for the full case <span aria-hidden="true">→</span></a>
     </aside>
 
     <nav class="next" aria-label="Next case">
       <p class="label">Next case</p>
-      <a class="next-link" href="employee-portal.html"><span>Ten modules in ten weeks, approved sprint by sprint</span> <span class="arr" aria-hidden="true">→</span></a>
+      <a class="next-link" href="employee-portal.html"><span>Ten modules in ten weeks, approved sprint by sprint</span> <span class="arr" aria-hidden="true">→</span></a>
     </nav>
 
     <footer class="close">

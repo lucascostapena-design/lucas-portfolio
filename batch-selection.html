@@ -232,6 +232,9 @@ a:hover>.up{animation:hop .6s var(--out)}
 ::view-transition-old(case-sp):only-child,::view-transition-old(case-ep):only-child,::view-transition-old(case-bs):only-child{animation:none;opacity:0}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
 .case-hero{view-transition-name:case-bs}
+.nb{white-space:nowrap;display:inline!important;margin:0!important;padding:0!important;font:inherit!important;color:inherit!important}
+.nums span,.steps span{text-wrap:balance}
+@media (max-width:900px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <script>addEventListener('pagereveal',function(e){if(e.viewTransition)document.documentElement.classList.add('vt')})</script>
 
@@ -250,14 +253,14 @@ a:hover>.up{animation:hop .6s var(--out)}
   <span id="top"></span>
   <header class="head">
     <div class="wrap">
-      <p class="kind">Private sector · Case study</p>
-      <h1>Five data sources, one place to decide</h1>
-      <p class="intro">Every month, seed production planners had about two days to decide which batches could meet each country’s demand. I led the design of the tool where they now make that decision. The technology partner asked for me to lead it, after I designed a tool with them for a global engineering company.</p>
+      <p class="kind">Private sector · Case study</p>
+      <h1>Five data sources, one place to decide</h1>
+      <p class="intro">Every month, seed production planners had about two days to decide which batches could meet each country’s demand. I led the design of the tool where they now make that decision. The technology partner asked for me to lead it, after I designed a tool with them for a global engineering company.</p>
       <dl class="facts">
         <div><dt>Role</dt><dd>Lead Product Designer</dd></div>
         <div><dt>Team</dt><dd>2 designers I led,<br>6 partner developers</dd></div>
-        <div><dt>Timeline</dt><dd>6 weeks of design,<br>Mar – Apr 2024</dd></div>
-        <div><dt>Status</dt><dd>Launched in September 2024.<br>Reported in use in 8 countries.</dd></div>
+        <div><dt>Timeline</dt><dd>6 weeks of design,<br>Mar – Apr 2024</dd></div>
+        <div><dt>Status</dt><dd>Launched in September 2024.<br>Reported in use in 8 countries.</dd></div>
       </dl>
     </div>
   </header>
@@ -265,12 +268,12 @@ a:hover>.up{animation:hop .6s var(--out)}
     <figure class="case-hero" data-curtain>
       <img src="assets/bs-home-card.webp" alt="The planner dashboard and the monthly demand screen" width="2400" height="1600" fetchpriority="high" decoding="sync">
     </figure>
-    <p class="note">Recreated from the real product. Layout, content and flows are the same; colours, type, names and data are changed.</p>
+    <p class="note">Recreated from the real product. Layout, content and flows are the same; colours, type, names and data are changed.</p>
     <div class="quick" aria-label="Quick read" data-sr>
-      <div><h2>The problem</h2><p>Planners cross-checked five sources by hand under a two-day deadline. Blending batches and approving exceptions happened in spreadsheets and email.</p></div>
-      <div><h2>My task</h2><p>Lead the design from discovery to hand-over, with two designers. The client’s project manager owned scope and priorities.</p></div>
-      <div><h2>What I did</h2><p>Mapped the real process with the planners, moved the starting point from stock to demand, and tested the prototype with planners in five countries.</p></div>
-      <div><h2>The result</h2><p>Designed and tested in six weeks, launched in September 2024. The technology partner reports it in use in eight countries.</p></div>
+      <div><h2>The problem</h2><p>Planners cross-checked five sources by hand under a two-day deadline. Blending batches and approving exceptions happened in spreadsheets and email.</p></div>
+      <div><h2>My task</h2><p>Lead the design from discovery to <span class="nb">hand-over,</span> with two designers. The client’s project manager owned scope and priorities.</p></div>
+      <div><h2>What I did</h2><p>Mapped the real process with the planners, moved the starting point from stock to demand, and tested the prototype with planners in five countries.</p></div>
+      <div><h2>The result</h2><p>Designed and tested in six weeks, launched in September 2024. The technology partner reports it in use in eight countries.</p></div>
     </div>
   </div>
 
@@ -279,8 +282,8 @@ a:hover>.up{animation:hop .6s var(--out)}
       <p class="label">Discovery</p>
       <div class="body">
         <h3 id="disc" data-sr>Some rules had never <span class="g">been written down.</span></h3>
-        <p data-sr>The information was in five places, and part of the rules lived only in people’s heads. In three sessions with planners and process experts, we mapped how they really worked. The tool had to serve three roles: site planners who match and blend, regional planners who follow progress, and process experts who approve exceptions.</p>
-        <ul class="srcs" data-sr><li>Monthly production plan</li><li>ERP stock exports</li><li>Quality reports in PDF</li><li>Country requirements</li><li>Blending rules</li></ul>
+        <p data-sr>The information was in five places, and part of the rules lived only in people’s heads. In three sessions with planners and process experts, we mapped how they really worked. The tool had to serve three roles: site planners who match and blend, regional planners who follow progress, and process experts who approve exceptions.</p>
+        <ul class="srcs" data-sr><li>Monthly production plan</li><li>ERP stock exports</li><li>Quality reports in PDF</li><li>Country requirements</li><li>Blending rules</li></ul>
       </div>
     </div>
   </section>
@@ -291,32 +294,32 @@ a:hover>.up{animation:hop .6s var(--out)}
       <div style="margin-top:32px">
         <div class="dec wide">
           <div data-sr>
-            <h3>Start from demand, not from stock</h3>
-            <p>The first concept opened on a stock dashboard. Planners think in orders to fulfil, so we moved the starting point to the monthly demand, split into three work queues: to match, process orders and exceptions.</p>
+            <h3>Start from demand, not from stock</h3>
+            <p>The first concept opened on a stock dashboard. Planners think in orders to fulfil, so we moved the starting point to the monthly demand, split into three work queues: demand to match, process orders and exceptions.</p>
           </div>
           <div class="pair" data-curtain>
-            <figure><div class="frame"><img src="assets/bs/lofi1-dashboard.webp" alt="First concept: a stock-first dashboard in low fidelity" width="1746" height="1098" loading="lazy"></div><figcaption>First concept: stock first.</figcaption></figure>
-            <figure><div class="frame"><img src="assets/bs/s02-mps.webp" alt="Final design: the monthly demand in three work queues" width="1920" height="1080" loading="lazy"></div><figcaption>Final: the month’s demand, in three queues.</figcaption></figure>
+            <figure><div class="frame"><img src="assets/bs/lofi1-dashboard.webp" alt="First concept: a stock-first dashboard in low fidelity" width="1746" height="1098" loading="lazy"></div><figcaption>First concept: stock first.</figcaption></figure>
+            <figure><div class="frame"><img src="assets/bs/s02-mps.webp" alt="Final design: the monthly demand in three work queues" width="1920" height="1080" loading="lazy"></div><figcaption>Final: the month’s demand, in three queues.</figcaption></figure>
           </div>
         </div>
         <div class="dec wide">
           <div data-sr>
-            <h3>Simulate the blend before making it</h3>
-            <p>Blending was the step with the most errors. A calculator shows the quality of the blend while the planner adds batches, with every parameter checked against the country’s rules. <b>The tool flags the risk. The planner still makes the decision.</b></p>
+            <h3>Simulate the blend before making it</h3>
+            <p>Blending was the step with the most errors. A calculator shows the quality of the blend while the planner adds batches, with every parameter checked against the country’s rules. <b>The tool flags the risk. The planner still makes the decision.</b></p>
           </div>
           <figure data-curtain>
             <div class="frame"><img src="assets/bs/s14-mix-calculator.webp" alt="The blend calculator: each quality parameter marked in spec, near limit or out of spec" width="2206" height="1224" loading="lazy"></div>
-            <figcaption>Each parameter updates as quantities change: in spec, near the limit or out of spec.</figcaption>
+            <figcaption>Each parameter updates as quantities change: in spec, near the limit or out of spec.</figcaption>
           </figure>
         </div>
         <div class="dec wide">
           <div data-sr>
-            <h3>Approve exceptions inside the tool</h3>
-            <p>A batch out of spec goes to an exception queue for a process expert to approve or deny. Only approved requests move on to production, and each decision keeps its reason, date and owner.</p>
+            <h3>Approve exceptions inside the tool</h3>
+            <p>A batch out of spec goes to an exception queue for a process expert to approve or deny. Only approved requests move on to production, and each decision keeps its reason, date and owner.</p>
           </div>
           <div class="pair" data-curtain>
-            <figure><div class="frame"><img src="assets/bs/s06-derogation.webp" alt="Exception requests with pending, approved and denied tabs" width="1920" height="1080" loading="lazy"></div><figcaption>Requests by state: pending, approved, denied.</figcaption></figure>
-            <figure><div class="frame"><img src="assets/bs/s13-mps-derogation.webp" alt="One request expanded with the batches, the reason and who approved it" width="1920" height="1080" loading="lazy"></div><figcaption>Each request shows its batches, reason and approver.</figcaption></figure>
+            <figure><div class="frame"><img src="assets/bs/s06-derogation.webp" alt="Exception requests with pending, approved and denied tabs" width="1920" height="1080" loading="lazy"></div><figcaption>Requests by state: pending, approved, denied.</figcaption></figure>
+            <figure><div class="frame"><img src="assets/bs/s13-mps-derogation.webp" alt="One request expanded with the batches, the reason and who approved it" width="1920" height="1080" loading="lazy"></div><figcaption>Each request shows its batches, reason and approver.</figcaption></figure>
           </div>
         </div>
       </div>
@@ -327,22 +330,22 @@ a:hover>.up{animation:hop .6s var(--out)}
     <div class="wrap grid">
       <p class="label">Testing</p>
       <div class="body">
-        <h3 id="test" data-sr>Planners showed us <span class="g">the rules we had missed.</span></h3>
-        <p data-sr>Six moderated sessions on a clickable prototype: one in-house and five remote, with planners in Spain, Italy, Türkiye, Ukraine and Russia. Twelve tasks covered the whole journey. Two changes came straight from them.</p>
+        <h3 id="test" data-sr>Planners showed us <span class="g">the rules we had missed.</span></h3>
+        <p data-sr>Six moderated sessions on a clickable prototype: one in-house and five remote, with planners in Spain, Italy, Türkiye, Ukraine and Russia. Twelve tasks covered the whole journey. Two changes came straight from them.</p>
         <ul class="lead-list" data-sr>
-          <li><b>Country restrictions</b><span>Some countries can’t receive stock from certain others. Those batches are now flagged before they are matched.</span></li>
-          <li><b>Countries that never blend</b><span>Blending became conditional, so those planners never see options they can’t use.</span></li>
+          <li><b>Country restrictions</b><span>Some countries can’t receive stock from certain others. Those batches are now flagged before they are matched.</span></li>
+          <li><b>Countries that never blend</b><span>Blending became conditional, so those planners never see options they can’t use.</span></li>
         </ul>
       </div>
     </div>
     <div class="wrap grid" style="margin-top:48px"><div></div>
-      <figure data-curtain><div class="frame"><img src="assets/bs/s03-match.webp" alt="Matching demand and stock, with a warning on a batch that fails the destination country’s germination requirement" width="1920" height="1080" loading="lazy"></div><figcaption>A batch that fails the destination country’s requirement is flagged during the match.</figcaption></figure>
+      <figure data-curtain><div class="frame"><img src="assets/bs/s03-match.webp" alt="Matching demand and stock, with a warning on a batch that fails the destination country’s germination requirement" width="1920" height="1080" loading="lazy"></div><figcaption>A batch that fails the destination country’s requirement is flagged during the match.</figcaption></figure>
     </div>
   </section>
 
   <section aria-labelledby="e2e">
     <div class="wrap">
-      <div class="grid"><p class="label">End to end</p><h3 id="e2e" data-sr>Six weeks of design, <span class="g">then six sprints with the developers.</span></h3></div>
+      <div class="grid"><p class="label">End to end</p><h3 id="e2e" data-sr>Six weeks of design, <span class="g">then six sprints with the developers.</span></h3></div>
       <ol class="steps" data-sr>
         <li><p class="t">Discovery</p><b>3</b><span>knowledge-sharing sessions with planners and process experts</span></li>
         <li><p class="t">Co-creation</p><b>2</b><span>workshops to shape the flow with the people who would use it</span></li>
@@ -360,31 +363,31 @@ a:hover>.up{animation:hop .6s var(--out)}
       <ul class="nums" data-sr>
         <li><b>40</b><span>working sessions with the client and the team, in six weeks</span></li>
         <li><b>8</b><span>countries where the technology partner reports the tool in use</span></li>
-        <li><b>+1</b><span>neighbouring country that asked for its own version, for other seeds</span></li>
+        <li><b>+1</b><span>country that heard about it from a neighbour and asked for its own version</span></li>
         <li><b>55%</b><span>faster planning response, projected by the client from prototype timings</span></li>
       </ul>
-      <p class="note">The 55% is the client’s projection, not a measured result.</p>
+      <p class="note">The 55% is the client’s projection, not a measured result.</p>
     </div>
   </section>
 
   <section aria-label="What I learned">
     <div class="wrap grid">
       <p class="label">What I learned</p>
-      <p class="learn" data-sr>Two of the rules that mattered most only came up in testing, when planners from five countries used the prototype. <span class="g">Discovery alone would have missed them.</span></p>
+      <p class="learn" data-sr>Two of the rules that mattered most only came up in testing, when planners from five countries used the prototype. <span class="g">Discovery alone would have missed them.</span></p>
     </div>
   </section>
 
   <div class="wrap">
     <aside class="full" id="full-case" aria-labelledby="full-title">
       <div>
-        <h2 id="full-title">Want the full case?</h2>
-        <p>If you have the time (we rarely do), I’ll send you the full case: the process maps, the story map, every screen and the test plan.</p>
+        <h2 id="full-title">Want the full case?</h2>
+        <p>If you have the time (we rarely do), I’ll send you the full case: the process maps, the story map, every screen and the test plan.</p>
       </div>
       <a class="btn" href="mailto:lucascostapena@gmail.com?subject=Full%20case%3A%20Batch%20Selection%20Tool" target="_blank" rel="noopener">Ask for the full case <span aria-hidden="true">→</span></a>
     </aside>
     <nav class="next" aria-label="Next case">
       <p class="label">Next case</p>
-      <a class="next-link" href="services-portal.html"><span>One front door to a regional government’s public services</span> <span class="arr" aria-hidden="true">→</span></a>
+      <a class="next-link" href="services-portal.html"><span>One front door to a regional government’s public services</span> <span class="arr" aria-hidden="true">→</span></a>
     </nav>
     <footer class="close">
       <a href="./#work"><span class="pl">+</span> All work</a>
