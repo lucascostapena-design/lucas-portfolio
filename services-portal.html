@@ -58,11 +58,12 @@ figcaption{margin-top:12px;font-size:13px;color:var(--soft);max-width:640px}
 .frame img{border-radius:3px;box-shadow:0 12px 40px rgba(15,20,30,.10)}
 
 /* quick read */
-.quick{display:grid;grid-template-columns:repeat(3,1fr);margin-top:72px;border-top:1px solid var(--ink)}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);margin-top:72px;border-top:1px solid var(--ink)}
 .quick div{padding:24px 24px 0 0}
 .quick div+div{padding-left:24px;border-left:1px solid var(--line)}
 .quick h2{font-size:14px;font-weight:500;letter-spacing:-.01em}
-.quick p{margin-top:10px;font-size:17px;line-height:1.45}
+.quick p{margin-top:10px;font-size:16px;line-height:1.5}
+@media (min-width:901px) and (max-width:1180px){.quick{grid-template-columns:1fr 1fr}.quick div:nth-child(3){padding-left:0;border-left:0}.quick div:nth-child(n+3){border-top:1px solid var(--line);margin-top:24px}}
 a.ul{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--gh);transition:text-decoration-color .2s}
 a.ul:hover{text-decoration-color:var(--ink)}
 
@@ -210,7 +211,7 @@ a:hover>.up{animation:hop .6s var(--out)}
     <div class="wrap">
       <p class="kind">Public sector · Case study</p>
       <h1>One front door to a regional government’s public services</h1>
-      <p class="intro">50+ public entities, each with its own forms and its own process. I led the product until the client validated it. Citizens request any service in one place, and each entity publishes new services without a developer.</p>
+      <p class="intro">50+ public entities, each with its own forms and its own process. I led the product and the design team, from the first requirements to client validation. Citizens request any service in one place, and each entity publishes new services without a developer.</p>
       <dl class="facts">
         <div><dt>Role</dt><dd>Lead Product Designer,<br>also acting as Product Owner</dd></div>
         <div><dt>Team</dt><dd>6 designers I led,<br>12 developers</dd></div>
@@ -227,9 +228,10 @@ a:hover>.up{animation:hop .6s var(--out)}
     <p class="note">Recreated from the real product. Layout, content and flows are the same; colours, type, names and data are changed.</p>
 
     <div class="quick" aria-label="Quick read" data-sr>
-      <div><h2>The problem</h2><p>Citizens had to know which of 50+ public entities owned their request. Every new digital service meant a new development project.</p></div>
-      <div><h2>My role</h2><p>I owned the product end to end: scope, structure, design team, backlog and delivery with the developers.</p></div>
-      <div><h2>The outcome</h2><p>Validated by the client, with 150 services planned for launch. The same client then asked me to lead their next product, the <a class="ul" href="employee-portal.html">Employee Portal</a>.</p></div>
+      <div><h2>Situation</h2><p>Citizens had to know which of 50+ public entities owned their request. Every new digital service meant a new development project.</p></div>
+      <div><h2>My task</h2><p>Lead the product end to end, also acting as Product Owner, with six designers and twelve developers.</p></div>
+      <div><h2>What I did</h2><p>Cut and rewrote requirements with the client, defined one request lifecycle for every entity, and led the design of a form builder so entities publish services themselves.</p></div>
+      <div><h2>Result</h2><p>Validated by the client, with 150 services planned for the January 2027 launch. The same client asked me to lead their next product, the <a class="ul" href="employee-portal.html">Employee Portal</a>.</p></div>
     </div>
   </div>
 
@@ -237,7 +239,7 @@ a:hover>.up{animation:hop .6s var(--out)}
     <div class="wrap grid">
       <p class="label">My role</p>
       <div class="body">
-        <h3 id="role" data-sr>What I owned, <span class="g">from scope to production.</span></h3>
+        <h3 id="role" data-sr>What I was <span class="g">accountable for.</span></h3>
         <ul class="owned" data-sr>
           <li><b>Scope</b>Mapped 130 pages of requirements, led discovery with the public entities and service operators, and challenged the initial scope.</li>
           <li><b>Structure</b>Defined one request lifecycle, seven user profiles and how services are published.</li>
@@ -252,7 +254,7 @@ a:hover>.up{animation:hop .6s var(--out)}
 
   <section aria-labelledby="e2e">
     <div class="wrap">
-      <div class="grid"><p class="label">End to end</p><h3 id="e2e" data-sr>The work, <span class="g">in numbers.</span></h3></div>
+      <div class="grid"><p class="label">End to end</p><h3 id="e2e" data-sr>From 130 pages of requirements <span class="g">to 22 sprints.</span></h3></div>
       <ol class="steps" data-sr>
         <li><p class="t">Requirements</p><b>130</b><span>pages of requirements mapped feature by feature and profile by profile</span></li>
         <li><p class="t">Discovery</p><b>12</b><span>requirements workshops with the public entities and service operators</span></li>
@@ -272,7 +274,7 @@ a:hover>.up{animation:hop .6s var(--out)}
         <div class="dec">
           <div data-sr>
             <h3>Question the scope before designing it</h3>
-            <p>The brief listed features. Discovery showed what citizens and operators needed. <b>Cutting requirements before visual design meant fewer screens to design, build and test.</b></p>
+            <p>The brief listed features. In the workshops with the client, each session showed me more requirements we could cut or change. <b>We removed about 15% of the main requirements and rewrote more than 25% before visual design.</b></p>
           </div>
           <figure data-curtain>
             <div class="frame"><img src="assets/sp/hf-req-matrix.webp" alt="Requirements matrix mapping each requirement to features per user profile" width="1800" height="1148" loading="lazy"></div>

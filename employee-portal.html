@@ -58,11 +58,12 @@ figcaption{margin-top:12px;font-size:13px;color:var(--soft);max-width:640px}
 .frame img{border-radius:3px;box-shadow:0 12px 40px rgba(15,20,30,.10)}
 
 /* quick read */
-.quick{display:grid;grid-template-columns:repeat(3,1fr);margin-top:72px;border-top:1px solid var(--ink)}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);margin-top:72px;border-top:1px solid var(--ink)}
 .quick div{padding:24px 24px 0 0}
 .quick div+div{padding-left:24px;border-left:1px solid var(--line)}
 .quick h2{font-size:14px;font-weight:500;letter-spacing:-.01em}
-.quick p{margin-top:10px;font-size:17px;line-height:1.45}
+.quick p{margin-top:10px;font-size:16px;line-height:1.5}
+@media (min-width:901px) and (max-width:1180px){.quick{grid-template-columns:1fr 1fr}.quick div:nth-child(3){padding-left:0;border-left:0}.quick div:nth-child(n+3){border-top:1px solid var(--line);margin-top:24px}}
 a.ul{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--gh);transition:text-decoration-color .2s}
 a.ul:hover{text-decoration-color:var(--ink)}
 
@@ -266,15 +267,16 @@ a:hover>.up{animation:hop .6s var(--out)}
     </figure>
     <p class="note">Recreated from the real product. Layout, content and flows are the same; colours, type, names and data are changed.</p>
     <div class="quick" aria-label="Quick read" data-sr>
-      <div><h2>The problem</h2><p>One portal for every employee of a regional administration, with a fixed scope, a short deadline and four levels of hierarchy behind every permission.</p></div>
-      <div><h2>My role</h2><p>I designed the way we worked, led the design team, ran the sessions with the client and worked day to day with the five developers.</p></div>
-      <div><h2>The outcome</h2><p>Six design sprints, each approved by the client. Development finished in under three months. Delivered, validated and awaiting go-live.</p></div>
+      <div><h2>Situation</h2><p>One portal for every employee of a regional administration. Fixed scope, ten weeks of design, and four levels of hierarchy behind every permission.</p></div>
+      <div><h2>My task</h2><p>Lead the product, the design team and the day-to-day work with five developers, also acting as Product Owner.</p></div>
+      <div><h2>What I did</h2><p>Set up a dual-track framework with six design sprints, ran 16 sessions with the client, and replaced raw-data dashboards with curated widgets.</p></div>
+      <div><h2>Result</h2><p>Every sprint approved by the client and development finished in under three months. Engineering estimated more than 45% less integration effort. Awaiting go-live.</p></div>
     </div>
   </div>
 
   <section aria-labelledby="setup">
     <div class="wrap">
-      <div class="grid"><p class="label">How I set it up</p><h3 id="setup" data-sr>Four constraints, <span class="g">four ways of working.</span></h3></div>
+      <div class="grid"><p class="label">How I set it up</p><h3 id="setup" data-sr>The scope and the date were fixed, <span class="g">so I changed how we worked.</span></h3></div>
       <ol class="cons" data-sr>
         <li><p class="c">A scope fixed by contract</p><b>Turn requirements into questions</b><span>Client sessions were for understanding each requirement, not renegotiating it.</span></li>
         <li><p class="c">A ten-week deadline</p><b>Work in design sprints</b><span>One or two modules per sprint, and a client approval before the next one started.</span></li>
@@ -286,7 +288,7 @@ a:hover>.up{animation:hop .6s var(--out)}
 
   <section aria-labelledby="rhythm">
     <div class="wrap">
-      <div class="grid"><p class="label">The rhythm</p><div class="body"><h3 id="rhythm" data-sr>Four rituals, <span class="g">three questions each.</span></h3><p data-sr>Before the first sprint, I set the team’s routine. Each meeting had three fixed questions, so it stayed short and ended with a decision.</p></div></div>
+      <div class="grid"><p class="label">The rhythm</p><div class="body"><h3 id="rhythm" data-sr>Every meeting had to end <span class="g">with a decision.</span></h3><p data-sr>Before the first sprint, I set the team’s routine: four meetings, each with three fixed questions to keep it short.</p></div></div>
       <ul class="rituals" data-sr>
         <li><p class="w">Day 1 · 30 min</p><b>Sprint Planning</b><ol><li>What is our North Star for this sprint?</li><li>Which tasks look like the biggest mountains?</li><li>How will we know we’re done?</li></ol></li>
         <li><p class="w">Every morning · 30 min</p><b>Morning Kick-off</b><ol><li>What’s my top focus today?</li><li>What’s blocking me?</li><li>Where can I ask for backup?</li></ol></li>
@@ -315,7 +317,7 @@ a:hover>.up{animation:hop .6s var(--out)}
 
   <section aria-labelledby="trade">
     <div class="wrap">
-      <div class="grid"><p class="label">The trade-off</p><div class="body"><h3 id="trade" data-sr>Employees first, <span class="g">then the APIs.</span></h3><p data-sr>The dashboard depended on data from many government entities, and only about one in five of the APIs existed. The initial concept was raw-data dashboards. I proposed curated widgets designed from what employees needed, and defined with engineering how each API had to be built. <b>Engineering estimated more than 45% less integration effort. The price was less customisation.</b></p></div></div>
+      <div class="grid"><p class="label">The trade-off</p><div class="body"><h3 id="trade" data-sr>We traded customisation <span class="g">for a simpler integration.</span></h3><p data-sr>The dashboard depended on data from many government entities, and only about one in five of the APIs existed. The initial concept was raw-data dashboards. I proposed curated widgets designed from what employees needed, and defined with engineering how each API had to be built. <b>Engineering estimated more than 45% less integration effort. In exchange, employees can customise less.</b></p></div></div>
       <div class="grid" style="margin-top:48px"><div></div><figure data-curtain>
         <div class="frame"><img src="assets/ep/k-widgets-top.webp" alt="Widget library grouped by source system: services portal and human resources" width="1600" height="1350" loading="lazy"></div>
         <figcaption>Widgets grouped by the system that feeds them, each one with an API defined for it.</figcaption>
@@ -325,7 +327,7 @@ a:hover>.up{animation:hop .6s var(--out)}
 
   <section aria-labelledby="stake">
     <div class="wrap">
-      <div class="grid"><p class="label">With the client</p><div class="body"><h3 id="stake" data-sr>A hierarchy, <span class="g">turned into permissions.</span></h3><p data-sr>Government, departments, entities and sub-entities each publish, approve and manage their own people. In 16 sessions with the client, 8 on requirements and 8 co-creating the screens, we turned that structure into six cumulative profiles and designed every approval rule with them.</p></div></div>
+      <div class="grid"><p class="label">With the client</p><div class="body"><h3 id="stake" data-sr>Who publishes, who approves, <span class="g">and at which level.</span></h3><p data-sr>Government, departments, entities and sub-entities each publish, approve and manage their own people. In 16 sessions with the client, 8 on requirements and 8 co-creating the screens, we turned that structure into six cumulative profiles and designed every approval rule with them.</p></div></div>
       <div class="pair" style="margin-top:40px">
         <figure data-curtain><div class="frame"><img src="assets/ep/g-user-profiles.webp" alt="A user record listing every profile and level the person holds" width="1600" height="1912" loading="lazy"></div><figcaption>Every profile a person holds, by level, in one record.</figcaption></figure>
         <figure data-curtain><div class="frame"><img src="assets/ep/g-ap-detail.webp" alt="An approval request showing who approved before and the four possible decisions" width="1600" height="1256" loading="lazy"></div><figcaption>A news item goes to each level for approval, from sub-entity up to government.</figcaption></figure>
@@ -337,10 +339,10 @@ a:hover>.up{animation:hop .6s var(--out)}
     <div class="wrap grid">
       <p class="label">Leading the team</p>
       <div class="body">
-        <h3 id="team" data-sr>Critique in both directions, <span class="g">ownership in front of the client.</span></h3>
-        <p data-sr>I led two designers hired for this project. I gave each of them parts of the product to own, and asked them to critique my work as well as theirs.</p>
+        <h3 id="team" data-sr>I asked the team <span class="g">to critique my work too.</span></h3>
+        <p data-sr>I led two designers hired for this project and gave each of them parts of the product to own.</p>
         <ul class="lead-list" data-sr>
-          <li><b>Critique, both ways</b><span>Three critique sessions in which the designers reviewed the work, the method and my role as lead.</span></li>
+          <li><b>Critique</b><span>Three sessions in which the designers reviewed the work, the method and my role as lead.</span></li>
           <li><b>Ownership</b><span>I handed one designer the employee workspace, from design to the client presentation. It was approved in the first round.</span></li>
           <li><b>Growth</b><span>She was promoted after the project, with my feedback to management.</span></li>
         </ul>

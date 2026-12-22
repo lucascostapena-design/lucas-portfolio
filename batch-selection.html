@@ -58,11 +58,12 @@ figcaption{margin-top:12px;font-size:13px;color:var(--soft);max-width:640px}
 .frame img{border-radius:3px;box-shadow:0 12px 40px rgba(15,20,30,.10)}
 
 /* quick read */
-.quick{display:grid;grid-template-columns:repeat(3,1fr);margin-top:72px;border-top:1px solid var(--ink)}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);margin-top:72px;border-top:1px solid var(--ink)}
 .quick div{padding:24px 24px 0 0}
 .quick div+div{padding-left:24px;border-left:1px solid var(--line)}
 .quick h2{font-size:14px;font-weight:500;letter-spacing:-.01em}
-.quick p{margin-top:10px;font-size:17px;line-height:1.45}
+.quick p{margin-top:10px;font-size:16px;line-height:1.5}
+@media (min-width:901px) and (max-width:1180px){.quick{grid-template-columns:1fr 1fr}.quick div:nth-child(3){padding-left:0;border-left:0}.quick div:nth-child(n+3){border-top:1px solid var(--line);margin-top:24px}}
 a.ul{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--gh);transition:text-decoration-color .2s}
 a.ul:hover{text-decoration-color:var(--ink)}
 
@@ -268,9 +269,10 @@ a:hover>.up{animation:hop .6s var(--out)}
     </figure>
     <p class="note">Recreated from the real product. Layout, content and flows are the same; colours, type, names and data are changed.</p>
     <div class="quick" aria-label="Quick read" data-sr>
-      <div><h2>The problem</h2><p>Planners cross-checked five sources by hand under a two-day deadline. Blending batches and approving exceptions happened in spreadsheets and email.</p></div>
-      <div><h2>My role</h2><p>I led the design from discovery to hand-over: research with the planners, the product structure, the design team and the documentation the developers built from. The client’s project manager owned scope and priorities.</p></div>
-      <div><h2>The outcome</h2><p>Designed and tested in six weeks, launched in September 2024. The technology partner reports it in use in eight countries.</p></div>
+      <div><h2>Situation</h2><p>Planners cross-checked five sources by hand under a two-day deadline. Blending batches and approving exceptions happened in spreadsheets and email.</p></div>
+      <div><h2>My task</h2><p>Lead the design from discovery to hand-over, with two designers. The client’s project manager owned scope and priorities.</p></div>
+      <div><h2>What I did</h2><p>Mapped the real process with the planners, moved the starting point from stock to demand, and tested the prototype with planners in five countries.</p></div>
+      <div><h2>Result</h2><p>Designed and tested in six weeks, launched in September 2024. The technology partner reports it in use in eight countries.</p></div>
     </div>
   </div>
 
@@ -292,7 +294,7 @@ a:hover>.up{animation:hop .6s var(--out)}
     <div class="wrap grid">
       <p class="label">Discovery</p>
       <div class="body">
-        <h3 id="disc" data-sr>The answer lived <span class="g">in five places.</span></h3>
+        <h3 id="disc" data-sr>Some rules had never <span class="g">been written down.</span></h3>
         <ul class="srcs" data-sr><li>Monthly production plan</li><li>ERP stock exports</li><li>Quality reports in PDF</li><li>Country requirements</li><li>Blending rules</li></ul>
         <p data-sr style="margin-top:28px">In three knowledge-sharing sessions with planners and process experts, we mapped the real process, including the rules nobody had written down. The tool had to serve three roles: site planners who match and blend, regional planners who follow progress, and process experts who approve exceptions.</p>
       </div>
@@ -325,7 +327,7 @@ a:hover>.up{animation:hop .6s var(--out)}
         </div>
         <div class="dec wide">
           <div data-sr>
-            <h3>Exceptions inside the tool, not in email</h3>
+            <h3>Approve exceptions inside the tool</h3>
             <p>A batch out of spec goes to an exception queue for a process expert to approve or deny. Only approved requests move on to production, and each decision keeps its reason, date and owner.</p>
           </div>
           <div class="pair" data-curtain>
