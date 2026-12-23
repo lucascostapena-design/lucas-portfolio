@@ -241,6 +241,11 @@ a:hover>.up{animation:hop .6s var(--out)}
 .ask .copy.done{color:#15803D}
 @media (max-width:900px){.ask{justify-items:start}}
 @media (pointer:coarse){.ask .copy{padding:12px 4px;margin:-12px -4px}}
+/* product screens: same size inside every frame, cropped only at the bottom */
+.pair.even{row-gap:40px}
+.pair.even .frame{aspect-ratio:auto;display:block}
+.pair.even .frame img{display:block;width:100%;height:auto;max-height:none;aspect-ratio:1600/911;object-fit:cover;object-position:top}
+.pair.even.tall .frame img{aspect-ratio:1600/1256}
 
 /* full case */
 h2.t{font-size:clamp(1.8rem,3.4vw,2.9rem);font-weight:500;line-height:1.05;letter-spacing:-.04em}
