@@ -196,6 +196,10 @@ a:hover>.up{animation:hop .6s var(--out)}
 .ask .copy.done{color:#15803D}
 @media (max-width:900px){.ask{justify-items:start}}
 @media (pointer:coarse){.ask .copy{padding:12px 4px;margin:-12px -4px}}
+.lead-list{list-style:none;margin-top:28px;border-top:1px solid var(--line)}
+.lead-list li{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--body)}
+.lead-list b{color:var(--ink);font-weight:500}
+@media (max-width:600px){.lead-list li{grid-template-columns:1fr;gap:4px}}
 
 /* full case */
 h2.t{font-size:clamp(1.8rem,3.4vw,2.9rem);font-weight:500;line-height:1.05;letter-spacing:-.04em}
@@ -275,11 +279,6 @@ figcaption .k{color:var(--ink);font-weight:500}
 .onward li a:hover .arr{transform:translateX(6px)}
 .onward .note{margin-top:20px}
 @media (max-width:640px){.onward li a{grid-template-columns:1fr auto;gap:4px 16px;padding:18px 0}.onward li a span:not(.arr){grid-row:2}.onward li .arr{grid-row:1;grid-column:2}}
-.sub{margin-top:72px}
-.lead-list{list-style:none;border-top:1px solid var(--line)}
-.lead-list li{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--body)}
-.lead-list b{color:var(--ink);font-weight:500}
-@media (max-width:600px){.lead-list li{grid-template-columns:1fr;gap:4px}}
 </style>
 <script>addEventListener('pagereveal',function(e){if(e.viewTransition)document.documentElement.classList.add('vt')})</script>
 
@@ -316,7 +315,7 @@ figcaption .k{color:var(--ink);font-weight:500}
     <figure class="case-hero" data-curtain><img src="assets/sp/hf-hero.webp" alt="The citizen portal on desktop and the citizen app on a phone" width="1600" height="1000" fetchpriority="high" decoding="sync"></figure>
     <p class="note">Recreated from the real product. Layout, content and flows are the same; colours, type, names and data are changed. The interface is in Portuguese. Select any image to enlarge it.</p>
     <nav class="toc" aria-label="In this case"><p class="label">In this case</p><ul>
-      <li><a href="#start">The starting point</a></li><li><a href="#scope">Questioning the scope</a></li><li><a href="#wires">Structure in wireframes</a></li><li><a href="#journey">One request, both sides</a></li><li><a href="#self">Publishing without a developer</a></li><li><a href="#control">Permissions and audit</a></li><li><a href="#ds">Design system and app</a></li><li><a href="#dev">Working with the developers</a></li><li><a href="#more">More of the product</a></li><li><a href="#outcome">Where it stands</a></li>
+      <li><a href="#start">The starting point</a></li><li><a href="#scope">Questioning the scope</a></li><li><a href="#wires">Structure in wireframes</a></li><li><a href="#journey">One request, both sides</a></li><li><a href="#self">Publishing without a developer</a></li><li><a href="#control">Permissions and audit</a></li><li><a href="#ds">Design system and app</a></li><li><a href="#team">Running the team</a></li><li><a href="#dev">Working with the developers</a></li><li><a href="#more">More of the product</a></li><li><a href="#outcome">Where it stands</a></li>
     </ul></nav>
   </div>
 
@@ -328,7 +327,7 @@ figcaption .k{color:var(--ink);font-weight:500}
         <li><b>Public servants</b>Requests moved between entities by email and paper, with no shared view of where each one stood.</li>
         <li><b>The government</b>Every new digital service was a new development project, and the plan was to have 300 of them.</li>
       </ul>
-      <div class="grid sub"><h3 class="b" data-sr>Who did what</h3><div><ul class="lead-list" data-sr><li><b>Me</b><span>Led the product and ran the design team: who took on each journey, what came first, and feedback, including the client’s. Worked through the requirements with the client, defined the request lifecycle and the user profiles, and wrote the backlog.</span></li><li><b>Six designers</b><span>Took the screens from low‑fi to high fidelity and extended the design system, under my lead.</span></li><li><b>Twelve developers</b><span>Built the platform from the user stories I wrote, with me following every sprint.</span></li><li><b>The client</b><span>Reviewed every low‑fi screen and signed off the lifecycle.</span></li></ul></div></div>
+      <div class="grid sub"><h3 class="b" data-sr>Who did what</h3><div><ul class="lead-list" data-sr><li><b>Me</b><span>Led the product and ran the design team. Worked through the requirements with the client, defined the request lifecycle and the user profiles, and wrote the backlog.</span></li><li><b>Six designers</b><span>Took the screens from low‑fi to high fidelity and extended the design system, under my lead.</span></li><li><b>Twelve developers</b><span>Built the platform from the user stories I wrote, with me following every sprint.</span></li><li><b>The client</b><span>Reviewed every low‑fi screen and signed off the lifecycle.</span></li></ul></div></div>
     </div>
   </section>
 
@@ -375,6 +374,12 @@ figcaption .k{color:var(--ink);font-weight:500}
   <section aria-labelledby="ds">
     <div class="wrap">
       <div class="grid"><p class="label">Design system and app</p><div class="body"><h2 class="t" id="ds" data-sr>We extended what they had <span class="g">instead of starting over.</span></h2><p data-sr>The government already had a design system, inherited from another agency. Keeping it meant citizens would recognise it, and the next team could carry on. We added the components that were missing, with accessibility from the start: WCAG 2.1 AA requirements, tested with screen readers.</p><p data-sr>Before extending it, I audited it with Claude connected to Figma. An earlier audit by hand had taken the team about ten days. This one took about three, with the documentation included.</p></div></div><div class="wide"><figure data-curtain><button class="z " type="button" aria-label="Enlarge: The same search on desktop and in the app"><img src="assets/sp/hf-ds-search.webp" alt="The same search on desktop and in the app" width="1400" height="760" loading="lazy"></button><figcaption>The same search, from the same components, on desktop and in the app.</figcaption></figure></div><div class="phones"><figure data-curtain><button class="z " type="button" aria-label="Enlarge: App search by category"><img src="assets/sp/hf-phone-mob-search.webp" alt="App search by category" width="420" height="859" loading="lazy"></button><figcaption>Search by category</figcaption></figure><figure data-curtain><button class="z " type="button" aria-label="Enlarge: App notifications"><img src="assets/sp/hf-phone-mob-notifications.webp" alt="App notifications" width="420" height="859" loading="lazy"></button><figcaption>Notifications</figcaption></figure><figure data-curtain><button class="z " type="button" aria-label="Enlarge: App menu with the citizen and entity switch"><img src="assets/sp/hf-phone-mob-menu.webp" alt="App menu with the citizen and entity switch" width="420" height="859" loading="lazy"></button><figcaption>One menu for citizens and companies</figcaption></figure><figure data-curtain><button class="z " type="button" aria-label="Enlarge: App unavailable message with a link to the web portal"><img src="assets/sp/hf-phone-mob-unavailable.webp" alt="App unavailable message with a link to the web portal" width="420" height="859" loading="lazy"></button><figcaption>Even the downtime is designed</figcaption></figure></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="team">
+    <div class="wrap">
+      <div class="grid"><p class="label">Running the team</p><div class="body"><h2 class="t" id="team" data-sr>I answered for the work <span class="g">of six designers.</span></h2><p data-sr>The whole team was in the client meetings. The final call on the design, and the responsibility for it, were mine.</p></div></div><div class="grid"><span></span><div><ul class="lead-list" data-sr><li><b>Ownership</b><span>I decided which journeys each designer took on, and what each one was responsible for.</span></li><li><b>Priorities</b><span>I turned the client’s feedback into next steps for the team, with the urgent ones first.</span></li><li><b>Feedback</b><span>I gave the designers direct feedback on their work.</span></li><li><b>Steering meetings</b><span>Once a month, I presented the team’s work and defended our decisions to the senior management of the client and of askblue.</span></li></ul></div></div>
     </div>
   </section>
 
