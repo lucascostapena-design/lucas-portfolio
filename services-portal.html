@@ -201,6 +201,14 @@ a:hover>.up{animation:hop .6s var(--out)}
 .lead-list li{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--body)}
 .lead-list b{color:var(--ink);font-weight:500}
 @media (max-width:600px){.lead-list li{grid-template-columns:1fr;gap:4px}}
+/* product screens: same size inside every frame, cropped only at the bottom */
+.dec.wide{grid-template-columns:1fr;gap:32px}
+.dec.wide>div:first-child{max-width:640px}
+.pair.even{row-gap:16px}
+.pair.even .frame{aspect-ratio:auto;display:block}
+.pair.even .frame img{display:block;width:100%;height:auto;max-height:none;aspect-ratio:1800/1450;object-fit:cover;object-position:top}
+.flow .frame{aspect-ratio:auto;display:block}
+.flow .frame img{display:block;width:100%;height:auto;max-height:none;aspect-ratio:1800/1125;object-fit:cover;object-position:top}
 </style>
 <script>addEventListener('pagereveal',function(e){if(e.viewTransition)document.documentElement.classList.add('vt')})</script>
 
@@ -263,17 +271,17 @@ a:hover>.up{animation:hop .6s var(--out)}
           </figure>
         </div>
 
-        <div class="dec">
+        <div class="dec wide">
           <div data-sr>
             <h3>One way to handle a request, for 50+ entities</h3>
             <p>Each entity had its own steps and its own names for the same states. I proposed one lifecycle and one history, worked it through with the entities in the requirements workshops, and the client signed it off. <b>So a citizen who starts at a desk and checks on a phone sees the same states and history as the operator.</b></p>
           </div>
           <figure data-curtain>
-            <div class="pair">
-              <div class="frame"><img src="assets/sp/hf-cj-5-timeline.webp" alt="Citizen view of a request timeline" width="1800" height="1517" loading="lazy"></div>
-              <div class="frame"><img src="assets/sp/hf-op-route.webp" alt="Operator dashboard with the same requests, their state and SLA" width="1800" height="1388" loading="lazy"></div>
+            <div class="pair even">
+              <div class="frame"><img src="assets/sp/hf-cj-5-timeline.webp" alt="Citizen view of a request: its timeline and what is happening at the current step" width="1800" height="1517" loading="lazy"></div>
+              <div class="frame"><img src="assets/sp/hf-st-operator.webp" alt="Operator view of the same request: the same timeline, a checklist, messages, notes and the button to move it forward" width="1800" height="1502" loading="lazy"></div>
             </div>
-            <figcaption>The same request: the citizen’s timeline and the operator’s queue.</figcaption>
+            <figcaption>Same request, same step. The citizen sees what is happening, the operator sees what is left to do.</figcaption>
           </figure>
         </div>
 
