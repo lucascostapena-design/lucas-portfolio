@@ -212,7 +212,7 @@ a:hover>.up{animation:hop .6s var(--out)}
 /* requirements board, redrawn */
 .rq{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff}
 .rq-h{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;padding:18px 24px;background:var(--ink);color:#fff;font-size:15px}
-.rq-h b{font-weight:500}.rq-h span{color:#C3C7CE;font-size:14px}
+.rq-h b{font-weight:500}.rq-h span{color:#C3C7CE;font-size:14px}.rq-h .pt{margin-left:auto}
 .rq-q{display:grid;grid-template-columns:3fr 2fr;background:var(--panel);border-bottom:1px solid var(--line)}
 .rq-q p{margin:0;padding:18px 24px;font-size:15px;line-height:1.45;color:var(--ink)}
 .rq-q p+p{border-left:1px solid var(--line)}
@@ -230,7 +230,7 @@ a:hover>.up{animation:hop .6s var(--out)}
 .rq .nt{display:block;margin-top:6px;font-size:13px;color:var(--body)}
 .rq .lb{display:none}
 @media (max-width:700px){
-  .rq-h,.rq-q p{padding:16px}.rq-q{grid-template-columns:1fr}.rq-q p+p{border-left:0;padding-top:0}
+  .rq-h,.rq-q p{padding:16px}.rq-h .pt{margin-left:0;flex-basis:100%;font-size:13px}.rq-q{grid-template-columns:1fr}.rq-q p+p{border-left:0;padding-top:0}
   .rq table,.rq tbody{display:block}.rq thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   .rq tbody tr{display:grid;grid-template-columns:1fr auto;gap:8px 12px;padding:16px}
   .rq tbody th,.rq td{padding:0}.rq tbody th{font-size:15px}.rq td:nth-child(2){grid-column:1/-1;grid-row:2}.rq td:nth-child(3){text-align:right}
@@ -294,11 +294,11 @@ a:hover>.up{animation:hop .6s var(--out)}
           </div>
           <figure>
             <div class="rq" data-sr>
-              <div class="rq-h"><b>Public portal</b><span>Homepage and navigation</span></div>
+              <div class="rq-h"><b>Public portal</b><span>Homepage and navigation</span><span class="pt">Part of one module</span></div>
               <div class="rq-q"><p><span>We asked</span>Once someone signs in, do the public pages go away, or does the personal area come on top?</p><p><span>We agreed</span>They stay. Signing in only adds to what everyone sees.</p></div>
               <table role="table"><caption class="sr">Part of the requirements board for the public portal</caption><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">In the brief</th><th role="columnheader" scope="col">In the session</th><th role="columnheader" scope="col">Decision</th></tr></thead><tbody role="rowgroup"><tr role="row"><th role="rowheader" scope="row">Welcome and institutional message</th><td role="cell"><span class="lb" aria-hidden="true">In the session</span>A personal greeting after signing in, with different shortcuts for each profile.<span class="who"><b>Citizen</b>appointments and requests</span><span class="who"><b>Company</b>licences, taxes, contracts</span></td><td role="cell"><span class="lb" aria-hidden="true">Decision</span><span class="dc">Agreed</span></td></tr><tr role="row"><th role="rowheader" scope="row">Highlights of the most used services</th><td role="cell"><span class="lb" aria-hidden="true">In the session</span><span class="qs">Questioned</span>Chosen by an admin, or matched to the profile of the person signed in.</td><td role="cell"><span class="lb" aria-hidden="true">Decision</span><span class="dc">Agreed</span><span class="nt">Added to the back office</span></td></tr><tr role="row"><th role="rowheader" scope="row">Search bar</th><td role="cell"><span class="lb" aria-hidden="true">In the session</span>Find any service from the homepage.</td><td role="cell"><span class="lb" aria-hidden="true">Decision</span><span class="dc">Agreed</span></td></tr><tr role="row"><th role="rowheader" scope="row">Menu with service categories</th><td role="cell"><span class="lb" aria-hidden="true">In the session</span>Browse by theme: health, education, taxes, transport.</td><td role="cell"><span class="lb" aria-hidden="true">Decision</span><span class="dc">Agreed</span></td></tr><tr role="row"><th role="rowheader" scope="row">Links to other information and resources</th><td role="cell"><span class="lb" aria-hidden="true">In the session</span><span class="qs">Questioned</span>In the brief, part of the main navigation.</td><td role="cell"><span class="lb" aria-hidden="true">Decision</span><span class="dc on">Changed</span><span class="nt">Moved to the homepage</span></td></tr></tbody></table>
             </div>
-            <figcaption>One module, redrawn and translated from the original board. Every module went through the same requirements sessions.</figcaption>
+            <figcaption>A small part of one module, redrawn and translated from the original board. Every module went through sessions like this, with many more questions.</figcaption>
           </figure>
         </div>
 
