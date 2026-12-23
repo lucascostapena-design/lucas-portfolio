@@ -52,6 +52,8 @@ p,li,dd{text-wrap:pretty}
 .brand img{width:32px;height:32px;border-radius:50%;filter:grayscale(1)}
 .nav .mid{display:flex;gap:28px}
 .nav .end{justify-self:end}
+#about h2 .ln{display:block}
+@media (max-width:350px){h1{font-size:2.1rem!important}}
 
 
 /* hero */
@@ -115,9 +117,9 @@ a.work:hover h3 span{background-size:100% 1px}
 .shot .pic img{position:absolute;left:9%;top:11%;width:104%;box-shadow:0 30px 70px rgba(15,20,30,.14),0 2px 8px rgba(15,20,30,.06);border-radius:6px 0 0 0}
 .shot.full .pic img{left:0;top:0;width:100%;height:100%;object-fit:cover;box-shadow:none;border-radius:0}
 .tagsov{position:absolute;top:16px;left:16px;z-index:3;display:flex;flex-direction:column;align-items:flex-start;gap:4px;pointer-events:none}
-.tagsov span{font-size:11px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;background:rgba(255,255,255,.8);border-radius:999px;padding:.45em .9em;opacity:0;visibility:hidden;transform:translateY(20px);transition:opacity .35s cubic-bezier(.17,.17,.2,1),transform .35s cubic-bezier(.17,.17,.2,1),visibility .35s}
-.tagsov span:nth-child(2){transition-delay:50ms}.tagsov span:nth-child(3){transition-delay:.1s}
-.work:hover .tagsov span{opacity:1;visibility:visible;transform:none}
+.tagsov>span{font-size:11px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;background:rgba(255,255,255,.8);border-radius:999px;padding:.45em .9em;opacity:0;visibility:hidden;transform:translateY(20px);transition:opacity .35s cubic-bezier(.17,.17,.2,1),transform .35s cubic-bezier(.17,.17,.2,1),visibility .35s}
+.tagsov>span:nth-child(2){transition-delay:50ms}.tagsov>span:nth-child(3){transition-delay:.1s}
+.work:hover .tagsov>span{opacity:1;visibility:visible;transform:none}
 .cursor span{max-width:84px}
 .cursor{position:fixed;left:0;top:0;z-index:9999;width:120px;height:120px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;font-weight:500;line-height:1.3;letter-spacing:-.01em;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(0);transition:transform .4s var(--out),opacity .25s;will-change:left,top,transform}
 .cursor.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
@@ -198,6 +200,7 @@ footer{overflow:hidden}
 
 /* card image grows into the case hero (cross-document view transition; browsers without it just navigate) */
 @view-transition{navigation:auto}
+@media (pointer:coarse),(max-width:900px){.nav{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none}} /* solid nav */
 .nav{view-transition-name:nav}
 ::view-transition-group(*){animation-duration:.6s;animation-timing-function:cubic-bezier(.16,1,.3,1)}
 ::view-transition-group(case-sp),::view-transition-group(case-ep),::view-transition-group(case-bs){z-index:2;overflow:hidden}
@@ -210,7 +213,7 @@ footer{overflow:hidden}
 .work[href="services-portal.html"] .shot{view-transition-name:case-sp}
 .work[href="employee-portal.html"] .shot{view-transition-name:case-ep}
 .work[href="batch-selection.html"] .shot{view-transition-name:case-bs}
-@media (hover:none){.tagsov span{display:none}.tagsov span:last-child{display:block;opacity:1;visibility:visible;transform:none;background:rgba(255,255,255,.92)}}
+@media (hover:none){.tagsov>span{display:none}.tagsov>span:last-child{display:block;opacity:1;visibility:visible;transform:none;background:rgba(255,255,255,.92)}}
 @media (max-width:1180px){.jh{flex-wrap:wrap}.jh .role{white-space:normal;overflow:visible}}
 .nb{white-space:nowrap;display:inline!important;margin:0!important;padding:0!important;font:inherit!important;color:inherit!important}
 .again{max-width:20ch;margin:0 0 clamp(56px,6vw,88px);font-size:clamp(1.9rem,3.6vw,3.25rem);font-weight:500;line-height:1.05;letter-spacing:-.045em;color:var(--ink);text-wrap:balance}
@@ -258,9 +261,9 @@ footer{overflow:hidden}
       <div class="photo" data-curtain><img src="assets/me.webp" alt="Lucas Costa Pena" width="960" height="1200" loading="lazy"></div>
     </div>
     <div>
-      <h2 data-sr>What it does. How it’s built. How it looks. <span class="g" style="display:block">I&nbsp;care about all three.</span></h2>
-      <p class="lead" data-sr style="--d:.1s">Most of my projects start with an RFP, a public tender or a product that needs consolidating, and with people who each need something different. <b>My job is to find what users and the business need, get it signed off and stay with the developers until it’s built.</b></p>
-      <p class="lead" data-sr style="--d:.15s">I lead and manage design teams, run the client sessions and agree decisions with engineering. I’ve also worked on the proposals behind some of these projects, so I know what was promised before the design starts. Years of teaching made me good at explaining decisions to designers and to everyone else. I work in Portuguese, Spanish and English.</p>
+      <h2 data-sr><span class="ln">I start with what was&nbsp;promised.</span> <span class="ln">I stay&nbsp;until it’s&nbsp;built.</span> <span class="ln g">I lead the&nbsp;team in&nbsp;between.</span></h2>
+      <p class="lead" data-sr style="--d:.1s">Most of my projects start with an RFP, a public tender or a product that needs consolidating, and with people who each need something different. <b>My job is to find what users and the business need, and get it signed&nbsp;off.</b></p>
+      <p class="lead" data-sr style="--d:.15s">I lead and manage design teams, run the client sessions and agree decisions with engineering. I’ve also worked on the proposals behind some of these projects. Years of teaching made me good at explaining decisions to designers and to everyone else. I work in Portuguese, Spanish and English.</p>
       <img class="sig" src="assets/signature.webp" alt="Lucas Costa Pena’s signature" width="150" height="91">
       <div data-sr><ul class="tags"><li>Product design</li><li>Product ownership</li><li>Design leadership</li><li>Consultancy</li></ul><p class="for">For public services, internal platforms and enterprise tools.</p></div>
     </div>

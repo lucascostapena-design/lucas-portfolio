@@ -216,6 +216,7 @@ a:hover>.up{animation:hop .6s var(--out)}
 
 /* card image grows into the case hero (cross-document view transition; browsers without it just navigate) */
 @view-transition{navigation:auto}
+@media (pointer:coarse),(max-width:900px){.nav{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none}} /* solid nav */
 .nav{view-transition-name:nav}
 ::view-transition-group(*){animation-duration:.6s;animation-timing-function:cubic-bezier(.16,1,.3,1)}
 ::view-transition-group(case-sp),::view-transition-group(case-ep),::view-transition-group(case-bs){z-index:2;overflow:hidden}
@@ -354,7 +355,7 @@ a:hover>.up{animation:hop .6s var(--out)}
 
   <section aria-labelledby="trade">
     <div class="wrap">
-      <div class="grid"><p class="label">The trade-off</p><div class="body"><h3 id="trade" data-sr>We traded raw data <span class="g"><span class="nb">for ready-made</span> widgets.</span></h3><p data-sr>The dashboard depended on data from many government entities, and only about one in five of the APIs existed. The initial concept was <span class="nb">raw-data</span> dashboards. I proposed curated widgets designed from what employees needed, and defined with engineering how each API had to be built. <b>Engineering estimated more than 45% less integration effort. In exchange, employees build their dashboard from <span class="nb">ready-made</span> widgets, not from the data itself.</b></p></div></div>
+      <div class="grid"><p class="label">The trade-off</p><div class="body"><h3 id="trade" data-sr>We traded raw data <span class="g">for <span class="nb">ready-made widgets.</span></span></h3><p data-sr>The dashboard depended on data from many government entities, and only about one in five of the APIs existed. The initial concept was <span class="nb">raw-data</span> dashboards. I proposed curated widgets designed from what employees needed, and defined with engineering how each API had to be built. <b>Engineering estimated more than 45% less integration effort. In exchange, employees build their dashboard from <span class="nb">ready-made</span> widgets, not from the data itself.</b></p></div></div>
       <div class="pair even" style="margin-top:40px">
         <figure data-curtain><div class="frame"><img src="assets/ep/k-dash-empty.webp" alt="Empty dashboard inviting the employee to build it with widgets" width="1600" height="911" loading="lazy"></div><figcaption>It starts empty. Each employee chooses what goes in.</figcaption></figure>
         <figure data-curtain><div class="frame"><img src="assets/ep/k-widgets-top.webp" alt="Widget library grouped by source system: services portal and human resources" width="1600" height="1350" loading="lazy"></div><figcaption>The widgets to choose from, grouped by the system that feeds them.</figcaption></figure>

@@ -176,6 +176,8 @@ a:hover>.up{animation:hop .6s var(--out)}
 
 /* card image grows into the case hero (cross-document view transition; browsers without it just navigate) */
 @view-transition{navigation:auto}
+@media (pointer:coarse),(max-width:900px){.nav{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none}} /* solid nav */
+.sub{margin-top:72px}
 .nav{view-transition-name:nav}
 ::view-transition-group(*){animation-duration:.6s;animation-timing-function:cubic-bezier(.16,1,.3,1)}
 ::view-transition-group(case-sp),::view-transition-group(case-ep),::view-transition-group(case-bs){z-index:2;overflow:hidden}
@@ -247,6 +249,7 @@ h2.t .g{color:var(--gh)}
 .toc li{break-inside:avoid;padding:6px 0}
 .toc a{background-image:linear-gradient(var(--ink),var(--ink));background-size:0 1px;background-position:0 100%;background-repeat:no-repeat;transition:background-size .35s var(--out)}
 .toc a:hover{background-size:100% 1px}
+@media (pointer:coarse){.toc li{padding:2px 0}.toc a{display:inline-block;padding:10px 0}} /* toc-touch */
 .z{display:block;width:100%;padding:0;border:0;background:var(--panel);border-radius:4px;overflow:hidden;cursor:zoom-in;position:relative}
 .z img{width:100%}
 .z.p{padding:clamp(12px,2vw,28px)}
@@ -338,7 +341,7 @@ figcaption .k{color:var(--ink);font-weight:500}
   <header class="head">
     <div class="wrap">
       <p class="kind">Public sector · Full case</p>
-      <h1>One request, six products, 50+&nbsp;public entities</h1>
+      <h1>One request, six products, 50+&nbsp;public&nbsp;entities</h1>
       <p class="intro">The long version of the Services Portal: how I questioned the scope, what we settled in wireframes, one request followed from both sides, and how each entity publishes its own services.</p>
       <dl class="facts">
         <div><dt>Role</dt><dd>Lead Product Designer,<br>also acting as Product Owner</dd></div>

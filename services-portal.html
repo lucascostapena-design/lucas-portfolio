@@ -177,6 +177,7 @@ a:hover>.up{animation:hop .6s var(--out)}
 
 /* card image grows into the case hero (cross-document view transition; browsers without it just navigate) */
 @view-transition{navigation:auto}
+@media (pointer:coarse),(max-width:900px){.nav{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none}} /* solid nav */
 .nav{view-transition-name:nav}
 ::view-transition-group(*){animation-duration:.6s;animation-timing-function:cubic-bezier(.16,1,.3,1)}
 ::view-transition-group(case-sp),::view-transition-group(case-ep),::view-transition-group(case-bs){z-index:2;overflow:hidden}
