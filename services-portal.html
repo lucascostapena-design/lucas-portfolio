@@ -197,6 +197,10 @@ a:hover>.up{animation:hop .6s var(--out)}
 .ask .copy.done{color:#15803D}
 @media (max-width:900px){.ask{justify-items:start}}
 @media (pointer:coarse){.ask .copy{padding:12px 4px;margin:-12px -4px}}
+.lead-list{list-style:none;margin-top:28px;border-top:1px solid var(--line)}
+.lead-list li{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--body)}
+.lead-list b{color:var(--ink);font-weight:500}
+@media (max-width:600px){.lead-list li{grid-template-columns:1fr;gap:4px}}
 </style>
 <script>addEventListener('pagereveal',function(e){if(e.viewTransition)document.documentElement.classList.add('vt')})</script>
 
@@ -296,7 +300,7 @@ a:hover>.up{animation:hop .6s var(--out)}
         <h3 id="role" data-sr>What I was <span class="g">accountable for.</span></h3>
         <ul class="owned" data-sr>
           <li><b>Structure</b>Defined one request lifecycle, seven user profiles and how services are published.</li>
-          <li><b>Team</b>Decided which journeys each of the six designers took on, set the priorities, and turned the client’s feedback into next steps for the team.</li>
+          <li><b>Client</b>Ran the requirements sessions and reviewed every screen with the client.</li>
           <li><b>Backlog</b>Wrote the user stories, acceptance criteria and business rules, and prioritised them with the client.</li>
           <li><b>After <span class="nb">hand-over</span></b>Analysed and designed the client’s change requests, and stayed with the developers until the last ones were delivered in December&nbsp;2026.</li>
         </ul>
@@ -309,6 +313,21 @@ a:hover>.up{animation:hop .6s var(--out)}
         <li><p class="t">Design</p><b>8</b><span>co-creation sessions in high fidelity, on an accessible design system</span></li>
         <li><p class="t">Delivery</p><b>22</b><span>sprints and 60+ refinements with twelve developers</span></li>
       </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="team">
+    <div class="wrap">
+      <div class="grid"><p class="label">Running the team</p>
+      <div class="body">
+        <h3 id="team" data-sr>I was the link <span class="g" style="display:block">between the client and six&nbsp;designers.</span></h3>
+        <p data-sr>The client spoke to me first, so the team relied on me to know what to work on and what couldn’t wait.</p>
+        <ul class="lead-list" data-sr>
+          <li><b>Ownership</b><span>I decided which journeys each designer took on, and what each one was responsible for.</span></li>
+          <li><b>Priorities</b><span>I turned the client’s feedback into next steps for the team, with the urgent ones first.</span></li>
+          <li><b>Feedback</b><span>I answered to the client for the team’s work, and gave the designers direct feedback on it.</span></li>
+        </ul>
+      </div></div>
     </div>
   </section>
 
