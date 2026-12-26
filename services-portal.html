@@ -45,7 +45,8 @@ a:hover>.pl{transform:rotate(90deg)}
 
 /* header */
 .head{padding:clamp(56px,8vw,112px) 0 48px}
-.kind{font-size:14px;color:var(--soft);margin-bottom:24px}
+.kind{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:14px;color:var(--soft);margin-bottom:24px}
+.kind .len{font-size:13px;font-weight:500;line-height:1;color:var(--ink);background:var(--line);border-radius:999px;padding:8px 12px}
 h1{font-size:clamp(2.4rem,5.4vw,4.75rem);font-weight:500;line-height:1;letter-spacing:-.045em;max-width:17ch}
 .intro{max-width:640px;margin-top:28px;font-size:18px;color:var(--body)}
 .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
@@ -260,7 +261,7 @@ a:hover>.up{animation:hop .6s var(--out)}
   <span id="top"></span>
   <header class="head">
     <div class="wrap">
-      <p class="kind">Public sector · Short case, 5&nbsp;min&nbsp;read</p>
+      <p class="kind"><span class="len">Short case · 5&nbsp;min&nbsp;read</span> <span>Public sector</span></p>
       <h1>50+ public entities can launch a&nbsp;service without a&nbsp;developer</h1>
       <p class="intro">Each one had its own forms and its own process. I led the product and the design team, from the first requirements to client validation. Citizens request any service in one&nbsp;place.</p>
       <dl class="facts">

@@ -45,7 +45,8 @@ a:hover>.pl{transform:rotate(90deg)}
 
 /* header */
 .head{padding:clamp(56px,8vw,112px) 0 48px}
-.kind{font-size:14px;color:var(--soft);margin-bottom:24px}
+.kind{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:14px;color:var(--soft);margin-bottom:24px}
+.kind .len{font-size:13px;font-weight:500;line-height:1;color:var(--ink);background:var(--line);border-radius:999px;padding:8px 12px}
 h1{font-size:clamp(2.4rem,5.4vw,4.75rem);font-weight:500;line-height:1;letter-spacing:-.045em;max-width:17ch}
 .intro{max-width:640px;margin-top:28px;font-size:18px;color:var(--body)}
 .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
@@ -266,7 +267,7 @@ a:hover>.up{animation:hop .6s var(--out)}
   <span id="top"></span>
   <header class="head">
     <div class="wrap">
-      <p class="kind">Public sector · Short case, 5&nbsp;min&nbsp;read</p>
+      <p class="kind"><span class="len">Short case · 5&nbsp;min&nbsp;read</span> <span>Public sector</span></p>
       <h1>A regional government’s employee portal, designed in&nbsp;ten&nbsp;weeks</h1>
       <p class="intro">News, documents, search, requests and dashboards in one place, for a whole regional administration and a potential 18,000 civil servants. The client asked for me by name to lead it.</p>
       <dl class="facts">
@@ -289,6 +290,18 @@ a:hover>.up{animation:hop .6s var(--out)}
       <div><h2>The result</h2><p>Every sprint approved by the client and development finished in under three months. Engineering estimated more than 45% less integration effort. Awaiting <span class="nb">go-live.</span></p></div>
     </div>
   </div>
+
+  <section aria-labelledby="inside">
+    <div class="wrap">
+      <div class="grid"><p class="label">The product</p><div class="body"><h3 id="inside" data-sr>What an employee <span class="g">finds inside.</span></h3><p data-sr>The day starts in the workspace, with what needs their attention. From&nbsp;there they&nbsp;read the news, ask for an internal service and follow it until it’s closed.</p></div></div>
+      <div class="pair even" style="margin-top:40px">
+        <figure data-curtain><div class="frame"><img src="assets/ep/g-workspace.webp" alt="The employee workspace, with pending tasks, cases and notifications" width="1600" height="1844" loading="lazy"></div><figcaption>The workspace: pending tasks, cases and notifications.</figcaption></figure>
+        <figure data-curtain><div class="frame"><img src="assets/ep/g-feed.webp" alt="News feed with tabs for government, departments, entities and sub-entities" width="1600" height="1111" loading="lazy"></div><figcaption>News by level, with guidelines, FAQs and manuals.</figcaption></figure>
+        <figure data-curtain><div class="frame"><img src="assets/ep/g-services.webp" alt="Internal services directory, with filters by category and by entity" width="1600" height="1155" loading="lazy"></div><figcaption>Internal services, by category or by entity.</figcaption></figure>
+        <figure data-curtain><div class="frame"><img src="assets/ep/g-request.webp" alt="A request with its timeline and the current step explained" width="1600" height="911" loading="lazy"></div><figcaption>A request, with every step and what happens next.</figcaption></figure>
+      </div>
+    </div>
+  </section>
 
   <section aria-labelledby="setup">
     <div class="wrap">
@@ -328,18 +341,6 @@ a:hover>.up{animation:hop .6s var(--out)}
         <li><p class="w">Every evening · 30 min</p><b>Evening <span style="white-space:nowrap">Wrap-up</span></b><ol><li>What did I get done today that I’m proud of?</li><li>What will I pick up tomorrow?</li><li>Did we learn something worth sharing?</li></ol></li>
         <li><p class="w">Last day · 30 min</p><b>Sprint Review</b><ol><li>What did we actually deliver this sprint?</li><li>How did it bring value to users?</li><li>What feedback will make the next sprint sharper?</li></ol></li>
       </ul>
-    </div>
-  </section>
-
-  <section aria-labelledby="inside">
-    <div class="wrap">
-      <div class="grid"><p class="label">The product</p><div class="body"><h3 id="inside" data-sr>What an employee <span class="g">finds inside.</span></h3><p data-sr>The day starts in the workspace, with what needs their attention. From&nbsp;there they&nbsp;read the news, ask for an internal service and follow it until it’s closed.</p></div></div>
-      <div class="pair even" style="margin-top:40px">
-        <figure data-curtain><div class="frame"><img src="assets/ep/g-workspace.webp" alt="The employee workspace, with pending tasks, cases and notifications" width="1600" height="1844" loading="lazy"></div><figcaption>The workspace: pending tasks, cases and notifications.</figcaption></figure>
-        <figure data-curtain><div class="frame"><img src="assets/ep/g-feed.webp" alt="News feed with tabs for government, departments, entities and sub-entities" width="1600" height="1111" loading="lazy"></div><figcaption>News by level, with guidelines, FAQs and manuals.</figcaption></figure>
-        <figure data-curtain><div class="frame"><img src="assets/ep/g-services.webp" alt="Internal services directory, with filters by category and by entity" width="1600" height="1155" loading="lazy"></div><figcaption>Internal services, by category or by entity.</figcaption></figure>
-        <figure data-curtain><div class="frame"><img src="assets/ep/g-request.webp" alt="A request with its timeline and the current step explained" width="1600" height="911" loading="lazy"></div><figcaption>A request, with every step and what happens next.</figcaption></figure>
-      </div>
     </div>
   </section>
 
